@@ -188,7 +188,7 @@ function cardHtml(rec, prog){
 function view(){
   const S = window.state;
   return `<section class="page-hero"><p class="eyebrow">Scorecard</p><h1>🏅 Your Scorecard</h1>
-      <p class="lead">Every graded piece of the course in one place: each day's practice session, case work and process questions, against a pass mark of ${PASS}.</p></section>
+      <p class="lead">Every graded piece of the course in one place: each day's Practice Lab and Knowledge Check, against a pass mark of ${PASS}.</p></section>
     <section class="card sec sc-card">${cardHtml(S.trainee, S.progress)}</section>`;
 }
 
