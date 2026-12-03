@@ -1,0 +1,9 @@
+.git
+.github
+.assetsignore
+wrangler.json
+*.md
+scripts
+tools
+content
+node_modules

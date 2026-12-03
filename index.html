@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Family Law Training</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="artifact-thumbnail" href="assets/thumb.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: LSH course dashboard, the same system as the Case Management Training
+   IDEA the LSH course dashboard: navy hero panel with the LSH mark and gold completion seal, white day cards in the navy-to-gold frame
+   PICTURE the hero panel and the five day cards, with the stats band under them
+   COLOUR LSH navy #262B45/#1E2340, orange #DB8437, gold buttons, white cards over a soft office photo
+   TYPE League Spartan throughout (the LSH standard font)
+   LAYOUT top bar of pill buttons; hero; five cards across; stats band; stacked on phone */
+:root{color-scheme:light;
+  --navy:#262B45;--navy-deep:#1E2340;--navy-soft:#3C4268;--orange:#DB8437;--orange-deep:#B5651F;--kick:#9A3412;
+  --ink:#1B1E2E;--ink-soft:#4A4F66;--line:#DCE0EA;--tile:#F1F5F9;--tile-ink:#334155;--cream:#FFF7ED;--cream-line:#F3D3AE;
+  --page:#EEF0F6;--veil:rgba(238,240,246,.72);--foot:#1B1E2E;
+  --gold:linear-gradient(180deg,#fde7b0 0%,#f5c451 50%,#e0a43a 100%);--gold-h:linear-gradient(180deg,#ffefc4 0%,#f7cf6a 50%,#e8b04a 100%);
+  --frame:linear-gradient(180deg,#1E2340 0%,#2C3360 30%,#A8692F 78%,#DB8437 100%);
+  --hero:radial-gradient(900px 320px at 85% -20%,rgba(219,132,55,.28),transparent 60%),radial-gradient(600px 300px at -5% 120%,rgba(120,132,190,.25),transparent 60%),linear-gradient(135deg,#1F2440 0%,#2B3158 55%,#353C68 100%);
+  --g:#1F7A4D;--gf:#E3F4EA;--a:#8A5A00;--af:#FBF0D9;--r:#B83A30;--rf:#FBE6E3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--page:#141728;--veil:rgba(20,23,40,.80);--foot:#E4E6F0}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#141728;--veil:rgba(20,23,40,.80);--foot:#E4E6F0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:500 16px/1.5 "League Spartan",-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;position:relative}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--veil),var(--veil)),url(assets/bg-office.webp) right bottom/cover no-repeat}
+a{color:var(--orange-deep)}
+button,input,select,textarea{font-family:inherit}
+button{cursor:pointer}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.15}
+.wrap{max-width:1760px;margin:0 auto}
+.band{padding-block:clamp(12px,1.6vw,20px);padding-left:max(2.4vw,16px,env(safe-area-inset-left,0px));padding-right:max(2.4vw,16px,env(safe-area-inset-right,0px))}
+.muted{color:var(--ink-soft)}
+
+/* top bar */
+.bar{background:linear-gradient(135deg,#1E2340 0%,#262B45 55%,#3C4268 100%);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;box-shadow:inset 0 -1px 0 rgba(56,189,248,.38),0 2px 16px rgba(0,0,0,.18);padding:10px max(2.4vw,16px,env(safe-area-inset-right,0px)) 10px max(2.4vw,16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#1E2340;z-index:21}
+.bar .in{max-width:1760px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:.075em;text-transform:uppercase;white-space:nowrap;display:inline-flex;align-items:center;gap:12px}
+.brand img{width:62px;height:auto;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+nav.days .navb{flex:none;font:inherit;color:#fff;padding:8px 15px;border-radius:999px;font-weight:600;font-size:14.5px;white-space:nowrap;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);cursor:pointer}
+nav.days .navb:hover{background:rgba(255,255,255,.13)}
+nav.days{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+nav.days a{flex:none;color:#fff;text-decoration:none;padding:8px 15px;border-radius:999px;font-weight:600;font-size:14.5px;white-space:nowrap;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);display:inline-flex;gap:6px;align-items:center}
+nav.days a:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.4)}
+nav.days a[aria-current=page]{background:var(--gold);border-color:#e0a43a;color:var(--navy-deep);font-weight:700;box-shadow:0 4px 14px -6px rgba(245,196,81,.8)}
+nav.days a.sc{border-color:#f5c451;color:#FFE3A3}
+nav.days a.sc[aria-current=page]{color:var(--navy-deep)}
+nav.days a .lk{width:12px;height:12px;opacity:.75}
+
+/* hero panel (dashboard banner) */
+.hero{position:relative;overflow:hidden;border-radius:20px;padding:22px 30px;background:var(--hero);box-shadow:0 18px 40px -22px rgba(20,24,48,.65);color:#fff;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:22px;align-items:center}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:linear-gradient(rgba(255,255,255,.9) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.9) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 55%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 55%,transparent 100%)}
+.hero>*{position:relative;z-index:1}
+.hero .logo{width:150px;height:auto;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+.hero .seal{width:66px;height:auto;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+.eyebrow{display:inline-block;margin:0 0 8px;padding:4px 12px;border-radius:999px;background:rgba(219,132,55,.16);border:1px solid rgba(240,192,138,.45);color:#F5C99A;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-size:clamp(22px,2.2vw,32px);font-weight:700;letter-spacing:-.01em;line-height:1.18;color:#fff}
+.hero h1 .spark{color:#F0C08A;font-size:.7em;vertical-align:.12em;margin:0 .25em}
+.hero p{margin:6px 0 0;color:#C9CDE3;font-size:15px;line-height:1.5}
+.hero .act{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.hero .act .btn{white-space:nowrap}
+
+/* banner card under the hero (Know Your Tools style) */
+.tools{position:relative;display:flex;align-items:center;gap:22px;flex-wrap:wrap;border-radius:18px;padding:18px 30px;background:var(--hero);color:#fff;border-left:5px solid var(--orange);box-shadow:0 18px 40px -22px rgba(20,24,48,.65)}
+.tools .ic{font-size:36px;line-height:1}
+.tools .tx{flex:1 1 320px}
+.tools b{display:block;font-size:24px;font-weight:700}
+.tools span{display:block;color:#E4E6F0;font-size:15.5px;font-weight:500}
+.tools .btn{background:transparent;color:#fff;border:2px solid #fff;min-width:130px}
+.tools .btn:hover{background:rgba(255,255,255,.12)}
+
+/* day cards (Case Flow card format) */
+.daygrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.dcard{display:flex;flex-direction:column;background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:6px solid transparent;border-radius:22px;overflow:hidden;box-shadow:0 16px 30px -16px rgba(30,35,64,.45),0 4px 10px -6px rgba(30,35,64,.2);transition:transform .16s ease,box-shadow .2s ease}
+.dcard:hover{transform:translateY(-3px);box-shadow:0 22px 38px -18px rgba(30,35,64,.55),0 0 0 1px rgba(56,189,248,.38)}
+.dcard .kick{padding:18px 12px 0;text-align:center;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
+.dcard .icon{display:block;text-align:center;font-size:30px;line-height:1;margin:22px 0 14px}
+.dcard .theme{margin:0 14px;padding:8px 10px;min-height:62px;display:grid;place-items:center;text-align:center;background:#E9EBEF;border:2px solid #0F2148;border-radius:10px;color:#0F2148;font-size:17px;font-weight:800;line-height:1.2}
+.dcard .kcl{padding:22px 14px 12px;font-size:14.5px;color:var(--navy-deep);flex:1;display:flex;align-items:flex-end;gap:4px;flex-wrap:wrap}
+.dcard .kcl b{font-weight:800}
+.dcard .main{display:block;text-align:center;text-decoration:none;background:#0F2148;color:#FDBA74;font-size:16px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:13px 10px}
+.dcard .main:hover{background:#1E2F63;color:#FFD3A1}
+.dcard .main.off{background:#64748B;color:#E2E8F0;pointer-events:none}
+.dcard .two{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.dcard .two a,.dcard .vid{display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;text-decoration:none;background:var(--tile);color:var(--tile-ink);font-size:14px;font-weight:700;padding:10px 6px}
+.dcard .two a+a{box-shadow:inset 1px 0 0 #fff}
+.dcard .two a:hover{background:#E2E8F0;color:#0F2148}
+.dcard .vid{background:var(--cream);color:#0F2148;font-size:16px;font-weight:800;padding:12px 6px;border-top:1px solid #fff}
+.dcard .vid:hover{background:#FFEBD3}
+.dcard .off{color:#64748B;pointer-events:none}
+
+/* stats band */
+.statband{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;border-radius:16px;padding:12px;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-soft) 100%);box-shadow:0 12px 30px -18px rgba(20,24,48,.6)}
+.st{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 16px;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:center}
+.st .num{font-size:22px;font-weight:700;line-height:1.1}
+.st .lbl{font-size:12px;font-weight:600;color:#C9CCDD;text-transform:uppercase;letter-spacing:.07em;margin-top:3px}
+.st .lbl em{display:block;font-style:normal;text-transform:none;letter-spacing:0;color:#9EA3BD;font-weight:500}
+.st.hot{background:linear-gradient(135deg,rgba(219,132,55,.28),rgba(255,255,255,.06));border-color:rgba(240,192,138,.5)}
+a.st:hover{border-color:#F0C08A}
+
+/* page shell for days and other pages */
+.lc{display:grid;gap:14px}
+.lc-h{position:relative;overflow:hidden;border-radius:20px;padding:20px 30px;background:var(--hero);color:#fff;box-shadow:0 18px 40px -22px rgba(20,24,48,.65);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center}
+.lc-h .logo{width:110px;height:auto;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+.lc-h .t{display:flex;flex-direction:column;align-items:flex-start}
+.lc-h .sub{order:-1}
+.lc-h h1,.lc-h h2{font-size:clamp(22px,2.2vw,32px);font-weight:700;letter-spacing:-.01em;color:#fff}
+.lc-h .seal{width:62px;height:auto;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+.lc-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:8px;border-radius:16px;background:rgba(255,255,255,.85);border:1px solid var(--line);box-shadow:0 8px 20px -16px rgba(38,43,69,.35)}
+.lc-tabs a{flex:none;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--tile);color:var(--tile-ink);text-decoration:none;font-size:14.5px;font-weight:700;white-space:nowrap}
+.lc-tabs a:hover{background:#E2E8F0;color:#0F2148}
+.lc-tabs a[aria-current=page]{background:#0F2148;border-color:#0F2148;color:#FDBA74;font-weight:800;letter-spacing:.04em}
+.lc-tabs a em{font-style:normal;font-weight:600;opacity:.8;margin-left:5px}
+.lc-b{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 24px;border-radius:18px;background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:5px solid transparent;box-shadow:0 12px 26px -18px rgba(30,35,64,.45)}
+.lc-b .x{flex:1 1 320px}
+.lc-b .x b{display:block;font-size:20px;font-weight:700;line-height:1.25;color:var(--navy-deep)}
+.lc-b .x span{display:block;margin-top:3px;font-size:15px;color:var(--ink-soft)}
+.lc-body{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:14px;align-items:start}
+.lc-body.wide{grid-template-columns:minmax(0,1fr)}
+.lc-body.r{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
+.col,.wp{background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:5px solid transparent;border-radius:18px;padding:16px 18px 18px;box-shadow:0 12px 26px -18px rgba(30,35,64,.45);display:flex;flex-direction:column;gap:9px;color:var(--ink)}
+.lc-body.wide>.stack>.wp,.stack>.wp{}
+.lbl{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
+.lbl.k{color:var(--navy)}
+.wp ul,.wp ol{margin:4px 0 0;padding-left:20px;font-size:15px;line-height:1.45;color:var(--ink)}
+.wp li{margin:3px 0}
+.wp p{margin:4px 0 0;font-size:15.5px;color:var(--ink)}
+.wp hr{border:0;height:1px;background:var(--line);margin:2px 0}
+.focus{display:flex;gap:10px;align-items:flex-start;margin-top:5px}
+.focus::before{content:"";flex:none;width:10px;height:10px;margin-top:7px;background:var(--orange);border-radius:2px}
+.focus span{font-size:17px;font-weight:700;line-height:1.3;color:var(--navy-deep)}
+.fbox,.note{background:var(--cream);border:1px solid var(--cream-line);border-radius:10px;padding:10px 13px;font-size:14.5px;line-height:1.45;color:#5c3d17}
+.note b,.fbox b,.fbox strong{color:var(--navy-deep)}
+.wp a{color:var(--orange-deep);font-weight:700}
+
+/* numbered rows */
+.row{background:var(--tile);border:1px solid #E2E8F0;border-radius:12px;padding:10px 13px;display:flex;gap:12px;align-items:center;color:var(--navy-deep);text-decoration:none}
+a.row:hover,button.row:hover{border-color:var(--orange);background:#fff}
+button.row{width:100%;text-align:left;font:inherit}
+.row .n{flex:none;font-size:18px;font-weight:800;color:var(--orange-deep);font-variant-numeric:tabular-nums;min-width:24px}
+.row .tt{flex:1;min-width:0;font-size:15.5px;font-weight:700;line-height:1.25}
+.row .tt small{display:block;font-weight:500;font-size:13.5px;color:var(--ink-soft);margin-top:2px}
+.row.on{border-color:var(--orange);background:var(--cream)}
+.pill{flex:none;display:inline-block;padding:5px 11px;border-radius:999px;background:#E9EBEF;border:1px solid #CBD2DC;color:#0F2148;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.pill.hot{background:var(--gold);border-color:#e0a43a;color:var(--navy-deep)}
+.pill.lock{background:transparent;color:#64748B}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:9px 20px;border-radius:10px;border:1px solid #CBD2DC;background:var(--tile);color:var(--tile-ink);font-weight:700;font-size:15px;text-decoration:none}
+.btn:hover{background:#E2E8F0;color:#0F2148}
+.btn.pri{background:var(--gold);border-color:#e0a43a;color:var(--navy-deep);font-weight:800;box-shadow:0 4px 14px -8px rgba(224,164,58,.9)}
+.btn.pri:hover{background:var(--gold-h)}
+.btn.lt{background:#fff;color:var(--navy-deep);border-color:var(--line)}
+.btn.nv{background:#0F2148;border-color:#0F2148;color:#FDBA74;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.wp a.btn{color:var(--tile-ink)}.wp a.btn.pri{color:var(--navy-deep)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:focus-visible,a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.ctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* score chips */
+.chip{display:inline-block;min-width:54px;text-align:center;border-radius:999px;padding:3px 10px;font-weight:700;font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;background:#E9EBEF;color:#64748B}
+.chip.t-g{background:var(--gf);color:var(--g)}.chip.t-a{background:var(--af);color:var(--a)}.chip.t-r{background:var(--rf);color:var(--r)}
+.kv{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14.5px;color:var(--ink);border-bottom:1px dashed var(--line);padding:5px 0}
+.kv:last-child{border-bottom:0}
+
+/* slides */
+.deckw{display:grid;gap:10px;background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:5px solid transparent;border-radius:18px;padding:12px;box-shadow:0 12px 26px -18px rgba(30,35,64,.45)}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:10px;background:#11141F;aspect-ratio:16/9;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.deck figure{flex:0 0 100%;margin:0;scroll-snap-align:start;display:grid;place-items:center}
+.deck img{width:100%;height:100%;object-fit:contain;display:block}
+.count{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap;color:var(--navy)}
+.ctl input[type=range]{flex:1;accent-color:var(--orange);min-width:120px}
+.deckw .wp{border-width:0;box-shadow:none;padding:6px 4px 0;background:#fff}
+.secs{max-height:640px;overflow:auto;display:flex;flex-direction:column;gap:6px;padding-right:2px}
+
+/* lab + check */
+.dexh{background:var(--cream);border:1px solid var(--cream-line);border-radius:12px;padding:11px 14px}
+.dexh b{display:block;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick);margin-bottom:5px}
+.dexh pre{margin:0;white-space:pre-wrap;font:15px/1.5 "League Spartan",sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.brief{background:var(--tile);border:1px solid #E2E8F0;border-radius:12px;padding:11px 14px;font-size:15.5px;color:var(--navy-deep)}
+.q{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.q .qn{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
+.q .p{font-weight:700;font-size:17.5px;margin:6px 0 10px;color:var(--navy-deep);line-height:1.3}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:11px 13px;border:1px solid var(--line);border-radius:10px;margin-bottom:7px;cursor:pointer;color:var(--ink);font-size:16px;background:#fff}
+.opt:hover{border-color:var(--orange)}
+.opt input{margin-top:3px;accent-color:var(--orange-deep);width:18px;height:18px;flex:none}
+.opt.right{border-color:var(--g);background:var(--gf)}
+.opt.wrong{border-color:var(--r);background:var(--rf)}
+.fb{margin-top:8px;padding:10px 12px;border-radius:10px;background:var(--tile);font-size:15px;color:var(--ink)}
+.fb.ok{background:var(--gf)}.fb.no{background:var(--rf)}
+.ordl{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ordl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:6px 8px 6px 12px;background:#fff;color:var(--ink);font-size:16px}
+.ordl li .ix{font-weight:800;color:var(--orange-deep);min-width:18px}
+.ordl li .mv{display:flex;gap:4px}
+.ordl li .mv button{border:1px solid var(--line);background:var(--tile);color:#0F2148;border-radius:8px;width:44px;height:44px;font-size:17px}
+.ordl li.right{border-color:var(--g);background:var(--gf)}.ordl li.wrong{border-color:var(--r);background:var(--rf)}
+.ordl li small{display:block;color:var(--ink-soft);font-size:13px}
+textarea{width:100%;min-height:130px;font:16px/1.5 "League Spartan",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.rub label{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font-size:15px;color:var(--ink)}
+.rub input{accent-color:var(--g);width:18px;height:18px;margin-top:3px;flex:none}
+.big{font-size:clamp(46px,6vw,64px);font-weight:800;line-height:1;color:var(--orange-deep);font-variant-numeric:tabular-nums}
+.ladder{display:flex;flex-direction:column;gap:4px}
+.ladder .rung{display:flex;justify-content:space-between;align-items:center;padding:4px 12px;border-radius:8px;background:var(--tile);border:1px solid #E2E8F0;font-size:13.5px;font-weight:700;color:#64748B;font-variant-numeric:tabular-nums}
+.ladder .rung.cur{background:#0F2148;border-color:#0F2148;color:#FDBA74}
+.ladder .rung.ok{color:var(--g);background:var(--gf)}.ladder .rung.no{color:var(--r);background:var(--rf)}
+.ladder .gate{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-deep);padding:4px 12px 0;border-bottom:2px dashed var(--orange);margin-bottom:2px}
+.prog{height:8px;background:#E2E8F0;border-radius:4px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--orange)}
+.lockc{max-width:900px}
+
+/* lesson deck (VA Essentials deck pattern): navy frame, title with progress rule, Classroom Activity band, slide stage, nav bar */
+.dk{position:relative;border-radius:22px;padding:16px 18px 18px;background:linear-gradient(160deg,#2B3158 0%,#262B45 60%,#2E3560 100%);box-shadow:0 22px 44px -24px rgba(20,24,48,.75);color:#fff}
+.dk::before,.dk::after{content:"";position:absolute;width:70px;height:46px;pointer-events:none;border-color:var(--orange);border-style:solid;opacity:.9}
+.dk::before{top:10px;right:10px;border-width:1px 1px 0 0;border-radius:0 6px 0 0}
+.dk::after{bottom:10px;left:10px;border-width:0 0 1px 1px;border-radius:0 0 0 6px}
+.dk-t{padding:2px 4px 10px}
+.dk-tr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dk-tr h1{flex:1 1 auto}
+.dk-tr .lc-tabs{padding:4px;gap:6px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);box-shadow:none}
+.dk-tr .lc-tabs a{padding:6px 12px;font-size:13.5px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#E4E6F0}
+.dk-tr .lc-tabs a:hover{background:rgba(255,255,255,.16);color:#fff}
+.dk-tr .lc-tabs a[aria-current=page]{background:var(--gold);border-color:#e0a43a;color:var(--navy-deep)}
+.dk-t h1{font-size:clamp(24px,2.4vw,34px);font-weight:800;letter-spacing:-.01em;color:#fff;text-shadow:0 2px 0 rgba(219,132,55,.35)}
+.dk-bar{margin-top:8px;height:4px;border-radius:3px;background:rgba(255,255,255,.18);position:relative}
+.dk-bar::before{content:"";position:absolute;left:0;top:-1px;height:6px;width:120px;border-radius:3px;background:var(--orange)}
+.dk-bar i{position:absolute;left:0;top:0;height:4px;border-radius:3px;background:#F0C08A;transition:width .25s}
+.dk-band{background:#3C4268;border-bottom:3px solid var(--orange);border-radius:10px 10px 4px 4px;padding:9px 14px;text-align:center;font-size:15.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dk-stage{margin-top:14px;outline:none}
+.dk-slide{margin:0;display:grid;place-items:center;background:#11141F;border-radius:12px;border:1px solid rgba(255,255,255,.1);overflow:hidden}
+.dk-slide img{display:block;width:100%;height:auto;max-height:calc(100vh - 360px);min-height:200px;object-fit:contain;aspect-ratio:16/9}
+.dk-lc{font-size:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.25em;align-items:center;align-content:center;min-height:100%;background:rgba(20,24,48,.35);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:.85em 1em}
+.dk-seq{display:flex;flex-direction:column;gap:.36em}
+.dk-lbl{font-size:1.1em;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E4E6F0;margin:0 0 .2em}
+.lr{display:flex;align-items:center;gap:.75em;padding:.42em .8em;border-radius:.75em;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.lr:hover{border-color:#F0C08A;background:rgba(255,255,255,.11)}
+.lr .n{flex:none;font-size:1.4em;font-weight:800;color:var(--orange);font-variant-numeric:tabular-nums;min-width:1.3em}
+.lr .tt{flex:1;min-width:0;font-size:1.25em;font-weight:800;line-height:1.18}
+.lr .lp{flex:none;padding:.4em .9em;border-radius:999px;background:#4A5170;color:#fff;font-size:.8em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.lr .lp.as{background:#8A5A1F}
+.lr .chip{flex:none;font-size:.85em}
+.dk-focus{background:#fff;color:var(--ink);border-radius:1em;padding:1em 1.3em;display:flex;flex-direction:column;gap:.4em}
+.dk-focus .fl{font-size:.95em;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy-deep)}
+.dk-focus .fl.o{color:var(--orange-deep);margin-top:.25em}
+.dk-focus .focus::before{background:#2F5C92;width:.6em;height:.6em;margin-top:.45em}
+.dk-focus .focus span{font-size:1.35em;font-weight:800;line-height:1.2}
+.dk-focus hr{border:0;height:1px;background:var(--line);margin:.25em 0}
+.dk-focus .obj{margin:0;font-size:1.22em;font-weight:600;line-height:1.4;color:var(--ink)}
+.dk-focus .kt{margin:0;padding-left:1.25em;columns:2;column-gap:1.75em;font-size:1.1em;font-weight:700;color:var(--navy-deep)}
+.dk-focus .kt li{margin:0 0 .35em;break-inside:avoid}
+.dk-focus .fbox{font-size:.9em;padding:.5em .8em}
+.dk-nav{position:sticky;bottom:max(8px,env(safe-area-inset-bottom,0px));z-index:6;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px -16px rgba(30,35,64,.45)}
+.dk-nav .dots{display:flex;gap:5px;align-items:center;flex:1 1 120px}
+.dk-nav .dots i{width:8px;height:8px;border-radius:50%;background:#D6DAE4}
+.dk-nav .dots i.on{width:12px;height:12px;background:var(--orange)}
+.nextup{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;max-width:340px;padding:5px 16px;border-radius:10px;background:#1E2340;border:2px solid var(--orange);color:#fff;text-align:center}
+.nextup small{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#F0C08A}
+.nextup b{font-size:14px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[hidden]{display:none!important}
+.rm{position:fixed;inset:0;z-index:50;background:rgba(20,24,48,.6);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px 16px}
+.rm-c{width:min(1500px,100%);max-height:calc(100vh - 32px);display:flex;flex-direction:column;background:linear-gradient(#fff,#fff) padding-box,var(--frame) border-box;border:6px solid transparent;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.rm-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--hero);color:#fff}
+.rm-h h2{font-size:26px;font-weight:800}
+.rm-b{flex:1;min-height:0;overflow:auto;padding:14px 16px 16px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
+.rm-d{border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:5px;background:#fff}
+.rm-d.cur{border:2px solid var(--orange);background:var(--cream)}
+.rm-dh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:2px}
+.rm-dh b{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--kick)}
+.rm-dh>span:last-child{flex-basis:100%;font-size:15px;font-weight:700;color:var(--navy-deep);line-height:1.2}
+.rm-i{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-radius:8px;text-decoration:none;color:var(--navy-deep);font-size:13.5px;font-weight:600;line-height:1.25;background:var(--tile)}
+.rm-i:hover{background:#E2E8F0}
+.rm-i.on{background:#0F2148;color:#fff}
+.rm-i.on small{color:#C9CDE3}
+.rm-i .n{flex:none;min-width:20px;font-weight:800;color:var(--orange-deep)}
+.rm-i small{display:block;font-size:12px;font-weight:500;color:var(--ink-soft)}
+.rm-i.off{opacity:.5}
+@media(max-width:1100px){.rm-b{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.rm-b{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.dk-lc{grid-template-columns:minmax(0,1fr)}.dk-slide img{max-height:none}}
+@media(max-width:600px){.dk{padding:12px 10px 14px}.dk::before,.dk::after{display:none}.dk-lc{padding:10px}.dk-focus .kt{columns:1}.dk-nav{flex-wrap:nowrap;gap:6px;padding:8px}.dk-nav .dots,.dk-nav .count,.nextup{display:none}.dk-nav .btn{flex:1;padding:9px 10px}.lr .lp{display:none}.dk-band{white-space:normal}}
+
+/* AI grader */
+.aig{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.aig-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.aig-h b{font-size:17px;color:var(--navy)}
+.aig-h .pill{margin-left:auto}
+.aig textarea{min-height:150px}
+.aig textarea:disabled{background:var(--tile);color:var(--ink-soft)}
+.aig-r{border-radius:12px;background:var(--tile);padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.aig-top{display:flex;align-items:center;gap:14px}
+.aig-top .big{font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.aig-top .big.t-g{color:#15803D}.aig-top .big.t-a{color:#B45309}.aig-top .big.t-r{color:#B91C1C}
+.aig-top b{display:block;font-size:17px;color:var(--navy)}
+.aig-top span{font-size:14px;color:var(--ink-soft)}
+.dims{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.dim{font-size:13px;font-weight:700;color:var(--ink)}
+.dim i{display:block;height:7px;border-radius:9px;background:#E3E6EE;margin-top:4px;overflow:hidden}
+.dim i b{display:block;height:100%;background:var(--orange)}
+.aig-r ul{margin:4px 0 0;padding-left:20px}
+.gap{border-left:3px solid var(--orange);padding:4px 0 4px 10px;margin-top:6px;font-size:15px}
+.gap b{display:block;color:var(--navy)}
+.gap span{display:block;color:var(--ink)}
+.key{border-radius:12px;border:1px dashed var(--orange);padding:10px 14px}
+.key ol{margin:6px 0 0;padding-left:20px}
+.key li{margin:4px 0}
+.trv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;margin-top:6px}
+.trv input,.trv textarea{font:15px "League Spartan",sans-serif;padding:7px 9px;border:1px solid var(--line);border-radius:8px;min-height:0;width:100%}
+.trv textarea{height:58px;grid-column:1/-1;resize:vertical}
+.res{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.lc-b .x span.res{display:inline-block;margin:0 0 0 8px;vertical-align:middle;font-size:12px}
+.res.ok{background:#DCFCE7;color:#166534}.res.mid{background:#FEF3C7;color:#92400E}.res.no{background:#E5E7EB;color:#374151}
+details.wk{margin-top:6px}details.wk summary{cursor:pointer;font-weight:700;color:var(--navy)}
+details.wk p{white-space:pre-wrap;font-size:14px;margin:6px 0}
+/* scorecards */
+.systems{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;border-radius:16px;padding:12px;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-soft) 100%)}
+.sys{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;color:#fff}
+.sys .k{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#C9CCDD}
+.sys .v{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.sys .v.t-g{color:#8FD6AA}.sys .v.t-a{color:#F2C46B}.sys .v.t-r{color:#F19A90}
+.sys small{font-size:12.5px;color:#9EA3BD}
+.sys.ov{background:linear-gradient(135deg,rgba(219,132,55,.35),rgba(255,255,255,.06));border-color:rgba(240,192,138,.55)}
+.sys.ov .v{color:#FFE3A3}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px;color:var(--ink)}
+.tbl th,.tbl td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.tbl th{background:#0F2148;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#FDBA74}
+.tbl th button{all:unset;cursor:pointer}
+.tbl td.c,.tbl th.c{text-align:center}
+.tbl tr.rw{cursor:pointer}
+.tbl tr.rw:hover td,.tbl tr.rw.on td{background:var(--cream)}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.toolbar select,.toolbar input{font:inherit;font-size:15.5px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-height:44px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.dd{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}
+.dd h3{font-size:14px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px;color:var(--kick)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--ink);align-items:center}
+
+/* revision log */
+.upd{border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--ink);background:#fff}
+.upd .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--navy-deep);background:var(--gold);border-radius:999px;padding:3px 10px;margin-right:8px}
+.upd .tag.err{background:var(--r);color:#fff}.upd .tag.note{background:#0F2148;color:#FDBA74}
+.upd b{font-size:17px;color:var(--navy-deep)}
+.upd p{margin:6px 0 4px;font-size:15px}
+.upd .src{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.upd .sl{font-size:14px;color:var(--ink-soft);margin-left:6px}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.ba figure{margin:0}
+.ba img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:8px;border:1px solid var(--line);background:#11141F}
+.ba figcaption{font-size:13px;color:var(--ink-soft);margin-top:3px}
+dl.gl{display:grid;grid-template-columns:minmax(120px,230px) minmax(0,1fr);margin:0}
+dl.gl dt,dl.gl dd{margin:0;padding:8px 6px;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
+dl.gl dt{font-weight:700;color:var(--navy-deep)}
+.stack{display:grid;gap:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.foot{color:var(--foot);font-size:14px;text-align:center;font-weight:600}
+@media(max-width:1250px){.daygrid{grid-template-columns:repeat(3,minmax(0,1fr))}.statband,.systems{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{grid-template-columns:auto minmax(0,1fr)}.hero .seal{display:none}.hero .act{grid-column:1/-1;justify-content:flex-start}}
+@media(max-width:900px){.lc-body,.lc-body.r{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.daygrid{grid-template-columns:repeat(2,minmax(0,1fr))}.secs{max-height:none}nav.days{margin-left:0;width:100%;justify-content:flex-start}}
+@media(max-width:600px){nav.days{overflow-x:auto;flex-wrap:nowrap}.hero,.lc-h{grid-template-columns:minmax(0,1fr);padding:18px 16px;gap:12px}.hero .logo{width:110px}.lc-h .logo,.lc-h .seal{display:none}.lc-b,.col,.wp{padding-left:14px;padding-right:14px}.lc-tabs{flex-wrap:nowrap;overflow-x:auto}.daygrid,.statband,.systems{grid-template-columns:minmax(0,1fr)}.tools{padding:16px}dl.gl{grid-template-columns:minmax(0,1fr)}dl.gl dt{border-bottom:0;padding-bottom:0}.ordl li{grid-template-columns:auto minmax(0,1fr)}.ordl li .mv{grid-column:1/-1;justify-content:flex-end}.ba{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dcard{transition:none}}
+/* ONE SCREEN FITS ALL (laptops and up, as on the LSH courses): the window never scrolls. The top bar and footer keep their
+   place and <main> takes the height between them. The dashboard and the lesson deck fit it exactly; longer pages scroll inside it. */
+@media(min-width:1001px) and (min-height:480px){
+  html,body{height:100%;overflow:hidden}
+  body{display:flex;flex-direction:column}
+  .bar{flex:none;position:relative;padding-top:8px;padding-bottom:8px}
+  main#app{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+  footer.foot{flex:none;padding-block:6px;font-size:12.5px}
+  main.fit{overflow:hidden;display:flex}
+  main.fit>section{flex:1;display:flex;min-height:0;padding-block:12px}
+  main.fit>section>.wrap{flex:1;display:flex;flex-direction:column;min-height:0;width:100%}
+  /* dashboard */
+  main.fit .wrap.stack{gap:10px}
+  main.fit .hero{padding:10px 24px;gap:18px}
+  main.fit .hero .logo{width:min(120px,12vh)}
+  main.fit .hero .seal{width:min(56px,7vh)}
+  main.fit .hero h1{font-size:clamp(20px,3.1vh,30px)}
+  main.fit .hero p{font-size:clamp(13px,1.8vh,15px);margin-top:3px}
+  main.fit .eyebrow{margin-bottom:4px}
+  main.fit .tools{padding:8px 24px;gap:16px}
+  main.fit .lc-h{padding:10px 24px;gap:18px}
+  main.fit .lc-h .logo{width:min(110px,11vh)}
+  main.fit .lc-h .seal{width:min(52px,6.5vh)}
+  main.fit .lc-h h1{font-size:clamp(20px,3.1vh,30px)}
+  main.fit .tools .ic{font-size:clamp(22px,3.4vh,34px)}
+  main.fit .tools b{font-size:clamp(17px,2.4vh,23px)}
+  main.fit .tools span{font-size:clamp(13px,1.8vh,15px)}
+  main.fit .tools .btn{min-height:38px;padding:6px 18px}
+  main.fit .daygrid{flex:1;min-height:0}
+  main.fit .dcard{min-height:0}
+  main.fit .dcard .kick{padding-top:clamp(8px,1.6vh,18px)}
+  main.fit .dcard .icon{margin:clamp(6px,1.8vh,22px) 0 clamp(6px,1.4vh,14px);font-size:clamp(22px,3.2vh,30px)}
+  main.fit .dcard .theme{min-height:0;font-size:clamp(14px,2vh,17px);padding:6px 10px}
+  main.fit .dcard .kcl{padding:8px 14px}
+  main.fit .dcard .main{padding:clamp(8px,1.3vh,13px) 10px}
+  main.fit .dcard .two a{padding:clamp(6px,1vh,10px) 6px}
+  main.fit .dcard .vid{padding:clamp(7px,1.2vh,12px) 6px}
+  main.fit .statband{padding:8px;gap:10px}
+  main.fit .st{padding:7px 14px}
+  main.fit .st .num{font-size:clamp(17px,2.4vh,22px)}
+  main.fit .st .lbl em{display:none}
+  /* lesson deck */
+  main.fit .dk{flex:1;min-height:0;display:flex;flex-direction:column;padding:10px 16px 12px}
+  main.fit .dk-t{padding-bottom:6px}
+  main.fit .dk-t h1{font-size:clamp(20px,3vh,32px)}
+  main.fit .dk-stage{flex:1;min-height:0;margin-top:8px;overflow:auto}
+  main.fit .dk-slide{height:100%}
+  main.fit .dk-slide img{height:100%;max-height:none;min-height:0}
+  main.fit .dk-nav{position:static;margin-top:10px;padding:7px 10px}
+  main.fit .dk-nav .btn{min-height:38px}
+  main.fit .dk-band{padding:6px 14px;font-size:clamp(13px,1.8vh,15.5px)}
+}
+
+</style>
+
+<header class="bar">
+  <div class="in">
+    <a class="brand" href="#overview">Family Law Training</a>
+    <nav class="days" id="nav" aria-label="Course"></nav>
+  </div>
+</header>
+<main id="app"><section class="band"><div class="wrap"><p class="eyebrow">Loading course</p></div></section></main>
+<footer class="band foot"><div class="wrap">Legal Support Help · Family Law Training. Scores save to your scorecard as you work. Lab case files use fictional clients for practice.</div></footer>
+
+<script src="data/course.js"></script>
+<script>
+{
+const C = window.COURSE || {days: []};
+const D = C.days;
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const two = n => String(n).padStart(2, '0');
+const img = (d, n) => `assets/slides/day${d}/${n}.webp`;
+const PASS = 70;
+const LOCK = '<svg class="lk" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 7V5a4 4 0 0 1 8 0v2h1v8H3V7h1zm2 0h4V5a2 2 0 0 0-4 0v2z"/></svg>';
+
+/* ---------- state: this trainee's record ---------- */
+const KEY = 'lsh-family-progress-v1';
+let P = null;
+try { P = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+if (!P || typeof P !== 'object') {
+  P = {rev: 0, batch: '', days: {}, final: null};
+  try { const old = JSON.parse(localStorage.getItem('lsh-family-progress-v0') || '{}'); D.forEach(d => { if (old['d' + d.day]?.seen) P.days[d.day] = {seen: old['d' + d.day].seen}; }); } catch (e) {}
+}
+P.days ||= {};
+const dp = n => { const x = (P.days[n] ||= {}); x.seen ||= []; x.act ||= {}; x.tk ||= {}; return x; };
+let syncT = null;
+const save = () => { P.rev = (P.rev || 0) + 1; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} clearTimeout(syncT); syncT = setTimeout(sync, 1200); };
+
+/* ---------- grading systems (same model as the Case Management training) ---------- */
+const avg = a => a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
+const tint = v => v == null ? '' : v >= 85 ? 't-g' : v >= 70 ? 't-a' : 't-r';
+const chip = (v, txt) => `<span class="chip ${tint(v)}">${v == null ? '–' : esc(txt ?? v + '%')}</span>`;
+const fin = v => typeof v === 'number' && isFinite(v);
+const READY = 80, MAX_TRIES = 3;
+function systems(S, R) {
+  if (R === undefined && S === P) R = RT.myRev;
+  const days = D.map(d => S.days?.[d.day] || {});
+  const kc = days.map(x => x.kc?.best).filter(fin);
+  const tk = days.flatMap(x => Object.values(x.tk || {}).map(t => t.score)).filter(fin);
+  const act = days.flatMap(x => Object.values(x.act || {}).map(a => a.score)).filter(fin);
+  const aig = days.flatMap(x => Object.values(x.aig || {}).map(a => a.score)).filter(fin);
+  const tr = D.map(d => R?.days?.[d.day]?.score).filter(fin);
+  const s = {kc: avg(kc), tk: avg(tk), act: avg(act), aig: avg(aig), tr: avg(tr), final: fin(S.final?.best) ? S.final.best : null};
+  s.overall = avg(SYS.map(([k]) => s[k]).filter(fin));
+  s.passed = D.filter(d => (S.days?.[d.day]?.kc?.best ?? -1) >= PASS).length;
+  s.complete = s.passed === D.length;
+  s.result = s.overall == null ? 'Not started' : s.complete && s.overall >= READY ? 'Ready' : s.complete ? 'Below standard' : 'In progress';
+  return s;
+}
+const resChip = r => `<span class="res ${r === 'Ready' ? 'ok' : r === 'Below standard' ? 'mid' : 'no'}">${esc(r)}</span>`;
+const SYS = [
+  ['kc', 'Knowledge Checks', "Each day's 20-question check; 70% passes and opens the next day"],
+  ['tk', 'Takeaways', 'The written Knowledge Check answers, AI-graded against a rubric'],
+  ['act', 'Skill Activities', "Each activity's tasks on the day's case file, latest attempt"],
+  ['aig', 'AI Grader', "Each activity's written work note, graded against the case file; latest of 3 attempts"],
+  ['tr', 'Trainer Review', "Your trainer's score on each day's work, with their note"],
+  ['final', 'Final Assessment', 'Twenty-five questions across all five days, best attempt'],
+];
+
+/* ---------- runtime: identity, shared scorecards, AI grading ---------- */
+const RT = {user: null, db: null, uid: null, trainer: false, rows: [], names: {}, rev: {}, myRev: null};
+let chain = Promise.resolve();
+function sync() {
+  if (!RT.db || !RT.uid) return;
+  const s = systems(P);
+  const body = {rev: P.rev, batch: P.batch || '', state: JSON.parse(JSON.stringify(P)), summary: {...s, days: D.map(d => P.days[d.day]?.kc?.best ?? null)}, updatedAt: new Date().toISOString()};
+  chain = chain.then(() => RT.db.doc('scorecards/' + RT.uid).set(body)).catch(() => {});
+}
+async function boot() {
+  const cl = window.claude;
+  if (!cl?.use) return;
+  try {
+    RT.user = await cl.use('user');
+    if (RT.user) {
+      RT.trainer = !!((await RT.user.isOwner()) || (await RT.user.canEdit()));
+      RT.uid = await RT.user.id();
+    }
+    RT.db = await cl.use('db');
+    if (RT.db && RT.uid) {
+      const snap = await RT.db.doc('scorecards/' + RT.uid).get();
+      const r = snap.exists ? snap.data() : null;
+      if (r?.state && (r.rev || 0) > (P.rev || 0)) { P = JSON.parse(JSON.stringify(r.state)); P.days ||= {}; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} }
+      else if (P.rev) sync();
+      await loadMyReview();
+    }
+    if (RT.db && RT.trainer) {
+      RT.db.collection('scorecards').onSnapshot(q => { RT.rows = q.docs.map(x => ({id: x.id, ...x.data()})); if (location.hash === '#scorecards') scorecards(); }, () => {});
+      RT.db.collection('reviews').onSnapshot(q => { RT.rev = {}; q.docs.forEach(x => RT.rev[x.id] = x.data()); if (location.hash === '#scorecards' && !document.activeElement?.closest?.('.trv')) scorecards(); }, () => {});
+    }
+  } catch (e) {}
+  route();
+}
+
+async function loadMyReview() {
+  if (!RT.db || !RT.uid) return;
+  try { const r = await RT.db.doc('reviews/' + RT.uid).get(); RT.myRev = r.exists ? r.data() : null; } catch (e) {}
+}
+
+/* ---------- gating ---------- */
+const unlocked = day => day === 1 || RT.trainer || (dp(day - 1).kc?.best ?? -1) >= PASS;
+const seenPct = d => Math.round(100 * dp(d.day).seen.length / d.slides.length);
+const labPct = d => avg(Object.values(dp(d.day).act).map(a => a.score));
+
+/* ---------- top bar: the LSH course pattern (logo and course name, then the course's sections) ---------- */
+function nav(h) {
+  const r = resumeTarget() || D[0];
+  const on = k => ({lessons: /^day-\d(-s\d+|-slides|-notes)?$/.test(h), practice: h === 'practice' || /^day-\d-lab/.test(h), checks: h === 'checks' || h === 'final' || /^day-\d-quiz/.test(h)})[k] ?? h === k;
+  const items = [['overview', '📊 Dashboard', '#overview'], ['lessons', '📘 Lessons', '#day-' + r.day], ['practice', '🧪 Practice Lab', '#practice'], ['checks', '✅ Knowledge Checks', '#checks'], ['updates', '📜 Revision Log', '#updates']];
+  document.getElementById('nav').innerHTML = items.map(([k, t, href]) => `<a href="${href}" ${on(k) ? 'aria-current="page"' : ''}>${t}</a>`).join('') +
+    `<button type="button" class="navb" id="navrm">🗺 Roadmap</button><a class="sc" href="#scorecards" ${h === 'scorecards' ? 'aria-current="page"' : ''}>🏅 Scorecards</a>`;
+  document.getElementById('navrm').onclick = () => { const m = h.match(/^day-(\d)(?:-s(\d+))?$/); openRoadmap(m ? +m[1] : 0, m ? +(m[2] || 0) : -1); };
+}
+
+/* ---------- section pages: Practice Lab and Knowledge Checks, as day cards ---------- */
+function hub(kind) {
+  const isLab = kind === 'practice';
+  const cards = D.map(d => { const p = dp(d.day), u = unlocked(d.day), L = d.practiceLab, kb = p.kc?.best, lp = labPct(d);
+    const done = isLab ? Object.keys(p.act).length : null;
+    return `<div class="dcard"><div class="kick">Family Law Day ${d.day}</div><span class="icon" aria-hidden="true">${isLab ? '🧪' : '✅'}</span>
+      <div class="theme">${esc(isLab ? L.caseFile.client.split(' (')[0] + ' file' : d.title)}</div>
+      <div class="kcl">${!u ? `🔒 Pass the Day ${d.day - 1} Knowledge Check to open` : isLab ? `Skill Activities <b>${done}/5</b> done${lp != null ? ` · <b>${lp}%</b>` : ''}` : kb == null ? `20 questions · ${PASS}% to pass` : `Best <b>${kb}%</b> ${kb >= PASS ? '✓ passed' : `· ${PASS}% to pass`} · ${p.kc.attempts} attempt${p.kc.attempts > 1 ? 's' : ''}`}</div>
+      <a class="main ${u ? '' : 'off'}" href="#day-${d.day}-${isLab ? 'lab' : 'quiz'}" ${u ? '' : 'aria-disabled="true" tabindex="-1"'}>${!u ? 'Locked' : isLab ? (done ? 'Continue' : 'Start') : (kb == null ? 'Start' : kb >= PASS ? 'Review' : 'Retake')}</a>
+      <div class="two">${isLab ? `<a class="${u ? '' : 'off'}" href="#day-${d.day}-lab-1">01 First activity</a><a class="${u ? '' : 'off'}" href="#day-${d.day}-quiz">✅ Knowledge Check</a>` : `<a class="${u ? '' : 'off'}" href="#day-${d.day}-quiz-tk">✍ Takeaways</a><a class="${u ? '' : 'off'}" href="#day-${d.day}-lab">🧪 Practice Lab</a>`}</div>
+      <a class="vid ${u ? '' : 'off'}" href="#day-${d.day}">▶ Lesson Deck</a></div>`; }).join('');
+  const s = systems(P);
+  app.innerHTML = `<section class="band"><div class="wrap stack">
+    ${pageHead(isLab ? 'Practice Lab' : 'Knowledge Checks', isLab ? 'Skill Activities on a live client file · latest attempt counts' : `Twenty questions a day · ${PASS}% opens the next day`)}
+    <div class="daygrid">${cards}</div>
+    <div class="statband">${isLab
+      ? `<div class="st"><span class="num">${s.act ?? 0}%</span><span class="lbl">Skill Activities average</span></div><div class="st"><span class="num">${D.reduce((a, d) => a + Object.keys(dp(d.day).act).length, 0)} / 25</span><span class="lbl">Activities done</span></div><div class="st"><span class="num">5</span><span class="lbl">Client files</span></div>`
+      : `<div class="st"><span class="num">${s.kc ?? 0}%</span><span class="lbl">Knowledge Check average</span></div><div class="st"><span class="num">${s.passed} / ${D.length}</span><span class="lbl">Days passed</span></div><div class="st"><span class="num">${s.tk ?? 0}%</span><span class="lbl">Takeaways average</span></div><a class="st hot" href="#final"><span class="num">${P.final?.best ?? 0}%</span><span class="lbl">🎓 Final Assessment<em>25 questions · open it here</em></span></a>`}
+      <a class="st" href="#scorecards"><span class="num">${s.overall ?? 0}%</span><span class="lbl">My Score Card</span></a></div>
+  </div></section>`;
+}
+
+/* ---------- shared pieces: logo, completion seal, page header ---------- */
+const LOGO = '<img class="logo" src="assets/lsh-logo.png" alt="Legal Support Help" width="260" height="160">';
+function seal() {
+  const s = systems(P), pct = Math.round(100 * s.passed / D.length);
+  const n = 14, r1 = 48, r2 = 41, cx = 60, cy = 52; let path = '';
+  for (let i = 0; i < n * 2; i++) { const a = Math.PI * 2 * i / (n * 2) - Math.PI / 2, r = i % 2 ? r2 : r1; path += (i ? 'L' : 'M') + (cx + r * Math.cos(a)).toFixed(2) + ',' + (cy + r * Math.sin(a)).toFixed(2) + ' '; }
+  return `<svg class="seal" viewBox="0 0 120 160" role="img" aria-label="${pct}% of the course complete">
+    <defs><linearGradient id="sgS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E08A"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#A8841F"/></linearGradient>
+    <radialGradient id="sgF" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#FFF4C4"/><stop offset=".55" stop-color="#E7C458"/><stop offset="1" stop-color="#B8911F"/></radialGradient></defs>
+    <path d="M38,82 L22,152 L40,140 L50,158 L62,92 Z" fill="#D9B748"/><path d="M82,82 L98,152 L80,140 L70,158 L58,92 Z" fill="#A8841F"/>
+    <path d="${path}Z" fill="url(#sgS)" stroke="#8A6A12" stroke-width="1.2"/><circle cx="60" cy="52" r="35" fill="url(#sgF)" stroke="#8A6A12"/>
+    <text x="60" y="56" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="800" font-size="${String(pct).length > 2 ? 20 : 24}" fill="#3A2A05">${pct}%</text>
+    <text x="60" y="68" text-anchor="middle" font-family="League Spartan,sans-serif" font-weight="700" font-size="7.5" letter-spacing=".6" fill="#3A2A05">${pct >= 100 ? 'DONE' : 'COMPLETE'}</text></svg>`;
+}
+const pageHead = (title, eyebrow) => `<div class="lc-h">${LOGO}<div class="t"><h1>${title}</h1></div>${seal()}</div>`;
+const ICON = {1: '⚖️', 2: '👨‍👩‍👧', 3: '📑', 4: '🏛️', 5: '🗂️'};
+
+/* ---------- dashboard ---------- */
+const nRev = () => D.reduce((a, d) => a + new Set((d.updates || []).flatMap(u => u.slides)).size, 0);
+function resumeTarget() {
+  for (const d of D) { if (!unlocked(d.day)) break; const p = dp(d.day); if ((p.kc?.best ?? -1) < PASS) return d; }
+  return null;
+}
+function overview() {
+  const s = systems(P), pct = Math.round(100 * s.passed / D.length), r = resumeTarget();
+  const labAll = avg(D.map(labPct).filter(v => v != null));
+  app.innerHTML = `<section class="band"><div class="wrap stack">
+    <div class="hero">${LOGO}${seal()}
+      <div>
+      <h1><span class="spark" aria-hidden="true">✦</span>Family Law Professional Training Workshop<span class="spark" aria-hidden="true">✦</span></h1>
+      <p>Five days for family law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.</p></div>
+      <div class="act"><button class="btn lt" type="button" onclick="openRoadmap(0, -1)">🗺 Roadmap</button>${r ? `<a class="btn pri" href="#day-${r.day}">▶ ${dp(r.day).seen.length ? 'Continue' : 'Start'} Day ${r.day}</a>` : '<a class="btn pri" href="#final">🎓 Final Assessment</a>'}</div>
+    </div>
+    <div class="tools"><span class="ic" aria-hidden="true">📜</span><div class="tx"><b>Reviewed Against Current Law</b><span>${nRev()} slides were revised in the original deck design as of ${esc(C.reviewedOn || '')}, with sources for every change.</span></div><a class="btn" href="#updates">Review</a></div>
+    <div class="daygrid">${D.map(d => { const p = dp(d.day), u = unlocked(d.day), kb = p.kc?.best, passed = kb != null && kb >= PASS;
+      const word = !u ? 'Locked' : passed ? 'Review' : p.seen.length || kb != null ? 'Continue' : 'Start';
+      return `<div class="dcard"><div class="kick">Family Law Day ${d.day}</div><span class="icon" aria-hidden="true">${ICON[d.day] || '📘'}</span>
+        <div class="theme">${esc(d.title)}</div>
+        <div class="kcl">${!u ? `🔒 Pass the Day ${d.day - 1} Knowledge Check to open` : kb == null ? `Knowledge Check · ${PASS}% to pass` : `Knowledge Check <b>${kb}%</b> ${passed ? '✓ passed' : `· ${PASS}% to pass`}`}</div>
+        <a class="main ${u ? '' : 'off'}" href="#day-${d.day}" ${u ? '' : 'aria-disabled="true" tabindex="-1"'}>${word}</a>
+        <div class="two"><a class="${u ? '' : 'off'}" href="#day-${d.day}-quiz">👁 Review Score</a><a class="${u ? '' : 'off'}" href="#day-${d.day}-lab">🧪 Practice Lab</a></div>
+        <a class="vid ${u ? '' : 'off'}" href="#day-${d.day}-s1">▶ Lesson Deck</a></div>`; }).join('')}</div>
+    <div class="statband">
+      <div class="st"><span class="num">${pct}%</span><span class="lbl">Program complete</span></div>
+      <div class="st"><span class="num">${s.kc ?? 0}%</span><span class="lbl">Knowledge Check average</span></div>
+      <div class="st"><span class="num">${labAll ?? 0}%</span><span class="lbl">Skill Activities average</span></div>
+      <div class="st"><span class="num">${s.passed} / ${D.length}</span><span class="lbl">Days completed</span></div>
+      <div class="st"><span class="num">${P.final?.best ?? 0}%</span><span class="lbl">Final Assessment<em>Best attempt</em></span></div>
+      <a class="st hot" href="#scorecards"><span class="num">${s.overall ?? 0}%</span><span class="lbl">My Score Card<em>Your overall, the same one trainers see</em></span></a>
+    </div>
+  </div></section>`;
+}
+
+/* ---------- day shell (Key Points, Practice Lab, Knowledge Check) ---------- */
+const dayTabs = (d, tab) => { const p = dp(d.day), lp = labPct(d), kb = p.kc?.best;
+  return `<nav class="lc-tabs" aria-label="Day ${d.day}">${[['', 'Lesson Deck', seenPct(d) ? seenPct(d) + '%' : ''], ['notes', 'Key Points', ''], ['lab', 'Practice Lab', lp == null ? '' : lp + '%'], ['quiz', 'Knowledge Check', kb == null ? '' : kb + '%']]
+    .map(([k, l, s]) => `<a href="#day-${d.day}${k ? '-' + k : ''}" ${tab === k ? 'aria-current="page"' : ''}>${l}${s ? `<em>${s}</em>` : ''}</a>`).join('')}</nav>`; };
+function dayShell(d, tab, bandHTML, bodyHTML, bodyClass = '') {
+  return `<section class="band"><div class="wrap"><div class="lc">
+    ${pageHead(esc(d.title), `Family Law Day ${d.day} · Family Law`)}
+    ${dayTabs(d, tab)}
+    ${bandHTML ? `<div class="lc-b">${bandHTML}</div>` : ''}
+    <div class="lc-body ${bodyClass}">${bodyHTML}</div>
+  </div></div></section>`;
+}
+function lockedPage(d) {
+  app.innerHTML = `<section class="band"><div class="wrap"><div class="lc lockc">
+    ${pageHead(esc(d.title), `Family Law Day ${d.day} · Locked`)}
+    <div class="wp"><div class="lbl">How to open this day</div><div class="focus"><span>Pass the Day ${d.day - 1} Knowledge Check at 70% or more.</span></div>
+    <p>Your best Day ${d.day - 1} score so far: ${dp(d.day - 1).kc?.best != null ? dp(d.day - 1).kc.best + '%' : 'not taken yet'}.</p>
+    <div class="ctl" style="margin-top:6px"><a class="btn pri" href="#day-${d.day - 1}-quiz">Day ${d.day - 1} Knowledge Check</a><a class="btn lt" href="#day-${d.day - 1}">Day ${d.day - 1} Lesson Deck</a></div></div></div></div></section>`;
+}
+
+/* ---------- the lesson deck: the Lesson Card, then the original (updated) slides, in one deck ---------- */
+function lessonCardSlide(d) {
+  const L = d.practiceLab, p = dp(d.day), next = d.day < D.length ? `Day ${d.day + 1}` : 'course completion';
+  const rows = [
+    ['s1', `Classroom Discussion: ${d.title}`, 'Classroom'],
+    ...L.activities.map((a, i) => [`lab-${i + 1}`, a.title, 'Read & Do', p.act[a.id]?.score]),
+    ['quiz', `Knowledge Check · 70% opens ${next}`, 'Assessment', p.kc?.best, 1],
+    ['quiz-tk', 'Process Questions: Submit', 'Assessment', avg(Object.values(p.tk).map(t => t.score)), 1],
+  ];
+  const keys = d.sections.map(s => s.title).filter(t => !/^(overview|wrap-?up)$/i.test(t.trim()));
+  return `<div class="dk-lc">
+    <div class="dk-seq"><div class="dk-lbl">Activity &amp; Task Sequence</div>
+      ${rows.map(([h, t, pl, sc, hot], i) => `<a class="lr" href="#day-${d.day}-${h}"><span class="n">${two(i + 1)}</span><span class="tt">${esc(t)}</span>${sc != null ? chip(sc) : ''}<span class="lp ${hot ? 'as' : ''}">${pl}</span></a>`).join('')}
+    </div>
+    <div class="dk-focus">
+      <div class="fl">Today's Focus</div><div class="focus"><span>Focus on ${esc(d.title)}</span></div><hr>
+      <div class="fl o">🎯 Objective</div><p class="obj">${esc(d.objective)}</p>
+      <div class="fl o">Process Questions / Key Takeaways</div>
+      <ul class="kt">${keys.map(k => `<li>${esc(k)}</li>`).join('')}</ul>
+    </div></div>`;
+}
+/* ---------- 🗺 Roadmap: a pop-up of every day's topics, as on the LSH courses ---------- */
+function openRoadmap(curDay, curSlide) {
+  closeRoadmap();
+  const back = document.activeElement;
+  const w = document.createElement('div'); w.id = 'rm'; w.className = 'rm';
+  w.innerHTML = `<div class="rm-c" role="dialog" aria-modal="true" aria-labelledby="rmh">
+    <div class="rm-h"><div><h2 id="rmh">🗺 Roadmap</h2></div><button class="btn lt" id="rmx">✕ Close</button></div>
+    <div class="rm-b">${D.map(d => { const u = unlocked(d.day), p = dp(d.day), kb = p.kc?.best;
+      const it = (h, n, t, sm, on) => u ? `<a class="rm-i ${on ? 'on' : ''}" href="#day-${d.day}${h}"><span class="n">${n}</span><span>${esc(t)}${sm ? `<small>${esc(sm)}</small>` : ''}</span></a>` : `<div class="rm-i off"><span class="n">${n}</span><span>${esc(t)}</span></div>`;
+      return `<div class="rm-d ${d.day === curDay ? 'cur' : ''}"><div class="rm-dh"><b>Day ${d.day}</b>${u ? (kb != null ? chip(kb) : '') : '<span class="pill lock">🔒 Locked</span>'}<span>${esc(d.title)}</span></div>
+        ${it('', '00', 'Lesson Card', 'Task sequence and focus', d.day === curDay && curSlide === 0)}
+        ${d.sections.map((x, i) => it('-s' + x.start, two(i + 1), x.title, `Slides ${x.start}–${x.end}`, d.day === curDay && curSlide >= x.start && curSlide <= x.end)).join('')}
+        ${it('-lab', '🧪', 'Practice Lab', '5 Skill Activities')}${it('-quiz', '✅', 'Knowledge Check', '20 questions · 70% to pass')}</div>`; }).join('')}</div></div>`;
+  document.body.appendChild(w);
+  const close = () => { closeRoadmap(); back?.focus?.(); };
+  w.querySelector('#rmx').onclick = close;
+  w.onclick = e => { if (e.target === w || e.target.closest('a.rm-i')) closeRoadmap(); };
+  w._key = e => { if (e.key === 'Escape') close(); };
+  addEventListener('keydown', w._key);
+  w.querySelector('#rmx').focus();
+  w.querySelector('.rm-d.cur')?.scrollIntoView({block: 'nearest', inline: 'center'});
+}
+window.openRoadmap = openRoadmap;
+function closeRoadmap() { const w = document.getElementById('rm'); if (w) { removeEventListener('keydown', w._key); w.remove(); } }
+addEventListener('hashchange', closeRoadmap);
+
+function deckPage(d, start) {
+  const N = d.slides.length, secOf = n => d.sections.find(s => n >= s.start && n <= s.end);
+  const label = k => k === 0 ? 'Lesson Card' : `Slide ${k}: ${d.slides[k - 1].title}`;
+  app.innerHTML = `<section class="band"><div class="wrap lc">
+    <div class="dk" id="dk">
+      <div class="dk-t"><div class="dk-tr"><h1>${esc(d.title)}</h1>${dayTabs(d, '')}</div><div class="dk-bar"><i id="dkbar"></i></div></div>
+      <div class="dk-band" id="dkband"></div>
+      <div class="dk-stage" id="dkstage" tabindex="-1"></div>
+    </div>
+    <div class="dk-nav">
+      <button class="btn lt" id="dkprev">← Previous</button>
+      <button class="btn lt" id="dkmap" aria-haspopup="dialog">🗺 Roadmap</button>
+      <div class="dots" id="dkdots" aria-hidden="true"></div>
+      <span class="count" id="dkcnt"></span>
+      <div class="nextup" id="dknu"><small>Next up</small><b></b></div>
+      <button class="btn pri" id="dknext">Next →</button>
+    </div>
+  </div></section>`;
+  const $ = id => document.getElementById(id);
+  let cur = 0;
+  const show = k => {
+    cur = k = Math.max(0, Math.min(N, k));
+    const p = dp(d.day);
+    if (k === 0) { $('dkband').textContent = 'Classroom Activity'; $('dkstage').innerHTML = lessonCardSlide(d); fitCard(); }
+    else {
+      const s = d.slides[k - 1];
+      $('dkband').textContent = secOf(k)?.title || 'Classroom Discussion';
+      $('dkstage').innerHTML = `<figure class="dk-slide"><img src="${img(d.day, k)}" alt="${esc(s.title + '. ' + s.text)}" width="1920" height="1080"></figure>`;
+      [k + 1, k + 2].filter(x => x <= N).forEach(x => { const im = new Image(); im.src = img(d.day, x); });
+      if (!p.seen.includes(k)) { p.seen.push(k); save(); }
+    }
+    $('dkbar').style.width = Math.round(100 * k / N) + '%';
+    $('dkcnt').textContent = k === 0 ? `Lesson Card · ${N} slides` : `${k} / ${N}`;
+    $('dkprev').disabled = k === 0;
+    $('dknext').textContent = k === N ? 'Practice Lab →' : 'Next →';
+    $('dknu').querySelector('b').textContent = k === N ? `Practice Lab: ${d.practiceLab.caseFile.client.split(' (')[0]}` : label(k + 1);
+    const lo = Math.max(0, Math.min(k - 7, N - 14)), hi = Math.min(N, lo + 14);
+    $('dkdots').innerHTML = Array.from({length: hi - lo + 1}, (_, i) => `<i class="${lo + i === k ? 'on' : ''}"></i>`).join('');
+    try { history.replaceState(null, '', k === 0 ? `#day-${d.day}` : `#day-${d.day}-s${k}`); } catch (e) {}
+  };
+  /* the Lesson Card scales to fill the deck: the largest size at which it fits the stage (desktop) */
+  function fitCard() {
+    const st = $('dkstage'), lc = st.querySelector('.dk-lc'); if (!lc) return;
+    if (!app.classList.contains('fit') || innerWidth < 1001 || innerHeight < 480) { lc.style.fontSize = ''; return; }
+    let lo = 9.5, hi = 34;
+    for (let i = 0; i < 9; i++) { const m = (lo + hi) / 2; lc.style.fontSize = m + 'px'; if (st.scrollHeight <= st.clientHeight) lo = m; else hi = m; }
+    lc.style.fontSize = (lo - .15).toFixed(2) + 'px';
+  }
+  const ro = new ResizeObserver(() => { if (!document.getElementById('dk')) return ro.disconnect(); if (cur === 0) fitCard(); });
+  ro.observe($('dkstage'));
+  $('dkprev').onclick = () => show(cur - 1);
+  $('dknext').onclick = () => cur === N ? (location.hash = `day-${d.day}-lab`) : show(cur + 1);
+  $('dkmap').onclick = () => openRoadmap(d.day, cur);
+  const onKey = e => { if (!document.getElementById('dk')) return removeEventListener('keydown', onKey);
+    if (e.target.closest && e.target.closest('input,textarea,select')) return;
+    if (document.getElementById('rm')) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); } };
+  addEventListener('keydown', onKey);
+  let x0 = null; const st = $('dkstage');
+  st.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+  st.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60 && !st.querySelector('.dk-lc')) show(cur + (dx < 0 ? 1 : -1)); x0 = null; }, {passive: true});
+  window._go = show;
+  show(start);
+}
+
+/* ---------- key points ---------- */
+function notes(d) {
+  app.innerHTML = dayShell(d, 'notes', `<div class="x"><b>Key Points</b><span>Every section in brief, with the glossary for review.</span></div>`,
+    `<div class="stack"><div class="two">${d.sections.map((s, i) => `<div class="wp"><div class="lbl k">${two(i + 1)} · <a href="#day-${d.day}-s${s.start}">Slides ${s.start}–${s.end}</a></div><div class="focus"><span>${esc(s.title)}</span></div><p>${esc(s.summary)}</p><ul>${s.keyPoints.map(k => `<li>${esc(k)}</li>`).join('')}</ul></div>`).join('')}</div>
+    <div class="wp"><div class="lbl">Glossary</div><dl class="gl">${d.glossary.map(g => `<dt>${esc(g.term)}</dt><dd>${esc(g.definition)}</dd>`).join('')}</dl></div></div>`, 'wide');
+}
+
+/* ---------- task widgets ---------- */
+const ref = (d, n) => n ? ` <a href="#day-${d}-s${n}">Review slide ${n}</a>` : '';
+const optList = (name, q, multi) => q.options.map((o, i) => `<label class="opt" data-i="${i}"><input type="${multi ? 'checkbox' : 'radio'}" name="${name}" value="${i}"><span>${esc(o)}</span></label>`).join('');
+function shuffle(a, seed) { a = a.slice(); let s = seed || (Date.now() % 2147483646) + 1; for (let i = a.length - 1; i > 0; i--) { s = s * 16807 % 2147483647; const j = s % (i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function orderWidget(box, items, seed) {
+  let ord = items.map((_, i) => i); let tries = 0;
+  do { ord = shuffle(ord, seed + tries++); } while (ord.every((v, i) => v === i) && tries < 9);
+  const ul = box.querySelector('.ordl');
+  const draw = focus => { ul.innerHTML = ord.map((k, pos) => `<li data-k="${k}"><span class="ix">${pos + 1}</span><span>${esc(items[k])}</span><span class="mv"><button type="button" data-u="${pos}" aria-label="Move up" ${pos === 0 ? 'disabled' : ''}>&#8593;</button><button type="button" data-d="${pos}" aria-label="Move down" ${pos === ord.length - 1 ? 'disabled' : ''}>&#8595;</button></span></li>`).join(''); if (focus) ul.querySelector(focus)?.focus(); };
+  ul.onclick = e => { const b = e.target.closest('button'); if (!b || ul.dataset.done) return; const up = b.dataset.u != null; const i = +(up ? b.dataset.u : b.dataset.d), j = up ? i - 1 : i + 1; [ord[i], ord[j]] = [ord[j], ord[i]]; draw(`[data-${up ? 'u' : 'd'}="${j}"]:not([disabled])`); };
+  draw();
+  return () => { ul.dataset.done = 1; let right = 0; ul.querySelectorAll('li').forEach((li, pos) => { const ok = +li.dataset.k === pos; if (ok) right++; li.classList.add(ok ? 'right' : 'wrong'); if (!ok) li.children[1].insertAdjacentHTML('beforeend', `<small>Belongs in position ${+li.dataset.k + 1}</small>`); li.querySelectorAll('button').forEach(b => b.disabled = true); }); return right / items.length; };
+}
+function gradeChoice(box, q, multi) {
+  const picked = [...box.querySelectorAll('input:checked')].map(i => +i.value);
+  const ans = multi ? q.answer : [q.answer];
+  if (!picked.length) return null;
+  box.querySelectorAll('.opt').forEach(o => { const i = +o.dataset.i; o.classList.toggle('right', ans.includes(i)); o.classList.toggle('wrong', picked.includes(i) && !ans.includes(i)); });
+  box.querySelectorAll('input').forEach(i => i.disabled = true);
+  return picked.length === ans.length && ans.every(a => picked.includes(a)) ? 1 : 0;
+}
+
+/* ---------- practice lab ---------- */
+function labHome(d) {
+  const L = d.practiceLab, p = dp(d.day), lp = labPct(d);
+  app.innerHTML = dayShell(d, 'lab',
+    `<div class="x"><b>${esc(L.title)}</b><span>Five graded Skill Activities on one client file, each with an AI-graded work note. Latest attempt counts; all feed your Scorecard.</span></div>${lp == null ? '' : chip(lp, 'Lab ' + lp + '%')}`,
+    `<div class="col"><div class="lbl">Skill Activities</div>
+      ${L.activities.map((a, i) => { const r = p.act[a.id]; return `<a class="row" href="#day-${d.day}-lab-${i + 1}"><span class="n">${two(i + 1)}</span><span class="tt">${esc(a.title)}<small>${a.minutes || 10} min · ${a.tasks.length} tasks${r ? ` · ${r.attempts} attempt${r.attempts > 1 ? 's' : ''}` : ''}${p.aig?.[a.id]?.score != null ? ` · AI Grader ${p.aig[a.id].score}%` : ''}</small></span>${r ? chip(r.score) : '<span class="pill">Skill Activity</span>'}</a>`; }).join('')}
+      <a class="row" href="#day-${d.day}-quiz"><span class="n">${two(L.activities.length + 1)}</span><span class="tt">Knowledge Check<small>20 questions · 70% to pass</small></span><span class="pill hot">Next</span></a></div>
+    <div class="wp"><div><div class="lbl k">Case File</div><div class="focus"><span>${esc(L.caseFile.client)}: ${esc(L.caseFile.matter)}</span></div></div><hr>
+      <div><div class="lbl">Situation</div><p>${esc(L.caseFile.summary)}</p></div>
+      <div><div class="lbl">Your Role</div><p>${esc(L.role)}. Atty. Elena Whitmore supervises the file and makes every legal call.</p></div>
+      <div style="margin-top:auto"><div class="lbl">Scoring</div><ul><li>Each Skill Activity is scored on its latest attempt: the share of tasks you get right.</li><li>Then the AI Grader scores your written work note against the case file: accuracy, completeness, scope and writing. Three attempts; the latest counts.</li><li>Ordering tasks give partial credit for each step in the right place.</li><li>Scores are tinted green at 85% and up, amber 70 to 84%, red under 70%.</li></ul></div></div>`);
+}
+function activity(d, k) {
+  const L = d.practiceLab, a = L.activities[k - 1];
+  if (!a) return labHome(d);
+  const p = dp(d.day), r = p.act[a.id];
+  app.innerHTML = dayShell(d, 'lab',
+    `<div class="x"><b>Skill Activity ${two(k)} · ${esc(a.title)}</b><span>${esc(L.caseFile.client)} · ${esc(L.caseFile.matter)}</span></div><span class="pill">${a.minutes || 10} min</span>${r ? chip(r.score, 'Last ' + r.score + '%') : ''}`,
+    `<div class="col"><div class="lbl">Brief</div><div class="brief">${esc(a.brief)}</div>
+      ${(a.exhibits || []).map(x => `<div class="dexh"><b>${esc(x.label)}</b><pre>${esc(x.content)}</pre></div>`).join('')}
+      <div class="ctl"><a class="btn" href="#day-${d.day}-lab">All activities</a>${a.slideRefs?.length ? `<a class="btn" href="#day-${d.day}-s${a.slideRefs[0]}">Review slides</a>` : ''}</div></div>
+    <div class="wp" id="act"><div class="lbl k">Tasks · answer all, then submit</div>
+      ${a.tasks.map((t, i) => `<div class="q" data-i="${i}"><div class="qn"><span>Task ${i + 1} of ${a.tasks.length}</span><span>${t.type === 'multi' ? 'Select all that apply' : t.type === 'order' ? 'Put in order' : 'Choose one'}</span></div><div class="p">${esc(t.prompt)}</div>
+      ${t.type === 'order' ? '<ul class="ordl"></ul>' : optList(`t${i}`, t, t.type === 'multi')}<div class="out"></div></div>`).join('')}
+      <div class="ctl" id="actctl"><button class="btn pri" id="sub">Submit activity</button><span id="msg" style="color:var(--wlbl)"></span></div>
+      <div class="aig" id="aig"></div></div>`);
+  drawGrader(d, a);
+  const box = document.getElementById('act');
+  const graders = {};
+  a.tasks.forEach((t, i) => { if (t.type === 'order') graders[i] = orderWidget(box.querySelector(`.q[data-i="${i}"]`), t.items, 97 + i * 13 + k); });
+  document.getElementById('sub').onclick = () => {
+    const un = a.tasks.findIndex((t, i) => t.type !== 'order' && !box.querySelector(`.q[data-i="${i}"] input:checked`));
+    if (un >= 0) { document.getElementById('msg').textContent = `Answer task ${un + 1} first.`; box.querySelector(`.q[data-i="${un}"]`).scrollIntoView({block: 'center'}); return; }
+    let sum = 0;
+    a.tasks.forEach((t, i) => { const q = box.querySelector(`.q[data-i="${i}"]`); const v = t.type === 'order' ? graders[i]() : gradeChoice(q, t, t.type === 'multi'); sum += v;
+      q.querySelector('.out').innerHTML = `<div class="fb ${v === 1 ? 'ok' : 'no'}"><b>${v === 1 ? 'Correct.' : t.type === 'order' ? `${Math.round(v * 100)}% in the right place.` : 'Not quite.'}</b> ${esc(t.explanation)}${ref(d.day, t.slideRef)}</div>`; });
+    const sc = Math.round(100 * sum / a.tasks.length);
+    p.act[a.id] = {score: sc, attempts: (r?.attempts || 0) + 1, at: new Date().toISOString()}; save();
+    drawGrader(d, a);
+    const nx = k < L.activities.length ? `<a class="btn pri" href="#day-${d.day}-lab-${k + 1}">Next activity</a>` : `<a class="btn pri" href="#day-${d.day}-quiz">Knowledge Check</a>`;
+    document.getElementById('actctl').innerHTML = `<span class="chip ${tint(sc)}">${sc}%</span><button class="btn lt" id="again">Retry activity</button>${nx}<span style="color:var(--wlbl)">Saved to your Scorecard. Now write your work note for the AI Grader below.</span>`;
+    document.getElementById('again').onclick = () => { activity(d, k); window.scrollTo(0, 0); };
+  };
+}
+
+
+/* ---------- AI Grader: each Skill Activity's written work note ----------
+   The trainee writes the note they would leave on the file for the attorney. The grader is handed the activity's brief,
+   exhibits and every task's correct answer and explanation as its answer key, and scores four weighted dimensions;
+   the page works out the total. Three graded attempts, the latest counts. The answer key opens once no attempt is left
+   or the trainee chooses "I'm done", so it can't be copied into a resubmission. Saved on the trainee's record
+   (days[n].aig[activityId]) with their other scores, so the trainer sees it on the Scorecard. */
+const DIMS = [['accuracy', 'Accuracy', 35, 'Facts, dates, forms and categories match the file and the answer key'], ['completeness', 'Completeness', 30, 'Covers what every task in the activity required'], ['scope', 'Scope and escalation', 20, "Stays within a legal assistant's role and flags legal judgment for the attorney"], ['writing', 'File-ready writing', 15, 'Clear, organized, professional, ready to go on the file']];
+const tierOf = v => v >= 85 ? 'Strong work' : v >= 70 ? 'Meets the standard' : 'Needs another pass';
+const keyAnswer = t => t.type === 'order' ? t.items.map((x, i) => `${i + 1}. ${x}`).join('  ') : t.type === 'multi' ? t.answer.map(i => t.options[i]).join('; ') : t.options[t.answer];
+const aigBusy = {};
+function answerKeyHTML(d, a) {
+  return `<div class="key"><div class="lbl k">Answer key</div><ol>${a.tasks.map(t => `<li><b>${esc(keyAnswer(t))}</b><br>${esc(t.explanation)}${ref(d.day, t.slideRef)}</li>`).join('')}</ol></div>`;
+}
+function resultHTML(r) {
+  if (r.by === 'self') return `<div class="aig-r"><div class="aig-top"><span class="big ${tint(r.score)}">${r.score}%</span><div><b>Self-assessed</b><span>${esc(r.summary || '')}</span></div></div></div>`;
+  return `<div class="aig-r"><div class="aig-top"><span class="big ${tint(r.score)}">${r.score}%</span><div><b>${tierOf(r.score)}</b><span>Attempt ${r.tries} of ${MAX_TRIES} · your latest attempt counts</span></div></div>
+    <div class="dims">${DIMS.map(([k, l, w]) => `<div class="dim">${l} · ${r.dims?.[k] ?? '–'}%<small style="font-weight:500;color:var(--ink-soft)"> (${w}%)</small><i><b style="width:${r.dims?.[k] || 0}%"></b></i></div>`).join('')}</div>
+    ${r.summary ? `<div><div class="lbl">Coach's note</div><p style="margin:2px 0 0">${esc(r.summary)}</p></div>` : ''}
+    <div class="two" style="gap:14px">${r.strengths?.length ? `<div><div class="lbl">What went well</div><ul>${r.strengths.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+    ${r.gaps?.length ? `<div><div class="lbl">Challenges</div>${r.gaps.map(g => `<div class="gap"><b>${esc(g.what)}</b><span><i>Why it matters:</i> ${esc(g.why)}</span><span><i>How to fix it:</i> ${esc(g.fix)}</span></div>`).join('')}</div>` : ''}</div>
+    ${r.next ? `<div><div class="lbl">Next time</div><p style="margin:2px 0 0">${esc(r.next)}</p></div>` : ''}</div>`;
+}
+function drawGrader(d, a) {
+  const box = document.getElementById('aig'); if (!box) return;
+  const p = dp(d.day); p.aig ||= {};
+  const r = p.aig[a.id] || {tries: 0}, L = d.practiceLab;
+  const left = MAX_TRIES - (r.tries || 0), closed = r.done || left <= 0, taskDone = !!p.act[a.id];
+  box.innerHTML = `<div class="aig-h"><b>AI Grader · Work Note</b>${r.score != null ? chip(r.score) : ''}<span class="pill">${closed ? 'Closed' : `${left} of ${MAX_TRIES} attempts left`}</span></div>
+    <p style="margin:0">Write the note you would leave on the ${esc(L.caseFile.client)} file for Atty. Whitmore: what you checked, what you found for each task, and what needs her decision. 4 to 10 sentences. The AI Grader scores it against the case file.${taskDone ? '' : ' Submit the tasks above first for the best result.'}</p>
+    <textarea id="aigta" aria-label="Your work note" placeholder="Work note: ..." ${closed || aigBusy[a.id] ? 'disabled' : ''}>${esc(r.draft || '')}</textarea>
+    <div class="ctl">${closed ? '' : `<button class="btn pri" id="aiggo" ${aigBusy[a.id] ? 'disabled' : ''}>${aigBusy[a.id] ? 'Grading…' : r.score != null ? `Resubmit to AI Grader` : 'Submit to AI Grader'}</button>${r.score != null ? `<button class="btn lt" id="aigdone">I'm done · show the answer key</button>` : ''}`}<span id="aigmsg" style="color:var(--ink-soft)"></span></div>
+    ${r.score != null ? resultHTML(r) : ''}${closed ? answerKeyHTML(d, a) : ''}`;
+  const ta = document.getElementById('aigta'); let t;
+  ta.oninput = () => { clearTimeout(t); t = setTimeout(() => { (p.aig[a.id] ||= {tries: 0}).draft = ta.value; save(); }, 700); };
+  const done = document.getElementById('aigdone');
+  if (done) done.onclick = () => { p.aig[a.id].done = true; save(); drawGrader(d, a); };
+  const go = document.getElementById('aiggo');
+  if (go) go.onclick = () => gradeNote(d, a, ta.value.trim());
+}
+async function gradeNote(d, a, note) {
+  const msg = document.getElementById('aigmsg'), p = dp(d.day), L = d.practiceLab;
+  if (note.split(/\s+/).length < 25) { msg.textContent = 'Write at least a few full sentences (25 words or more) first.'; return; }
+  const rec = (p.aig[a.id] ||= {tries: 0}); rec.draft = note; save();
+  aigBusy[a.id] = true; drawGrader(d, a);
+  let g = null, why = '';
+  let sample = null; try { sample = await window.claude?.use?.('sample'); } catch (e) {}
+  if (sample?.json) {
+    try {
+      g = await sample.json(`You are the AI Grader for a family law firm's legal assistant training. Grade the trainee's work note for one Skill Activity against the answer key below. A legal assistant must not give legal advice or make legal decisions: a note that does loses Scope points, and flagging those items for the attorney earns them. Grade only what the note says; be fair and specific.
+Case file: ${L.caseFile.client}, ${L.caseFile.matter}. ${L.caseFile.summary}
+Trainee's role: ${L.role}. Atty. Elena Whitmore supervises and makes every legal call.
+Activity: ${a.title}
+Brief: ${a.brief}
+${(a.exhibits || []).map(x => `${x.label}:\n${String(x.content).slice(0, 1800)}`).join('\n\n')}
+Answer key (the correct result of each task):
+${a.tasks.map((t, i) => `${i + 1}. ${t.prompt}\n   Correct: ${keyAnswer(t)}\n   Why: ${t.explanation}`).join('\n')}
+The trainee's score on the auto-graded tasks: ${p.act[a.id] ? p.act[a.id].score + '%' : 'not submitted yet'}.
+Trainee's work note: """${note.slice(0, 4000)}"""
+Score each dimension 0-100:
+- accuracy (35%): ${DIMS[0][3]}
+- completeness (30%): ${DIMS[1][3]}
+- scope (20%): ${DIMS[2][3]}
+- writing (15%): ${DIMS[3][3]}
+Return JSON only: {"dims":{"accuracy":0,"completeness":0,"scope":0,"writing":0},"summary":"coach's note to the trainee, 2 sentences","strengths":["up to 3 short points"],"gaps":[{"what":"what happened","why":"why it matters on a real file","fix":"how to fix it"}],"next":"one thing to try next time"}`, {modelTier: 'default', cache: false});
+    } catch (e) { why = e?.code === 'rate_limited' ? 'The grading service is busy right now. Wait a minute and try again.' : e?.code === 'not_granted' ? 'AI grading was not allowed in this browser.' : 'The AI Grader could not be reached.'; g = null; }
+  }
+  aigBusy[a.id] = false;
+  const ok = g && g.dims && DIMS.every(([k]) => fin(+g.dims[k]));
+  if (ok) {
+    const dims = {}; DIMS.forEach(([k]) => dims[k] = Math.max(0, Math.min(100, Math.round(+g.dims[k]))));
+    const sc = Math.round(DIMS.reduce((x, [k, , w]) => x + dims[k] * w, 0) / 100);
+    const arr = (v, n) => (Array.isArray(v) ? v : []).slice(0, n);
+    Object.assign(rec, {score: sc, dims, by: 'ai', tries: (rec.tries || 0) + 1, at: new Date().toISOString(),
+      summary: String(g.summary || '').slice(0, 500), strengths: arr(g.strengths, 3).map(x => String(x).slice(0, 240)),
+      gaps: arr(g.gaps, 4).filter(x => x && x.what).map(x => ({what: String(x.what).slice(0, 240), why: String(x.why || '').slice(0, 300), fix: String(x.fix || '').slice(0, 300)})), next: String(g.next || '').slice(0, 300)});
+    save(); drawGrader(d, a); return;
+  }
+  drawGrader(d, a);
+  const m = document.getElementById('aigmsg');
+  if (sample?.json) { m.textContent = (why || 'The grade came back incomplete.') + ' Your note is saved and no attempt was used.'; return; }
+  // no AI here: mark the note against the answer key yourself
+  const box = document.getElementById('aig');
+  box.insertAdjacentHTML('beforeend', `<div class="fb"><b>AI grading isn't available here.</b> Mark your note against the answer key: tick each task your note gets right.<div class="rub">${a.tasks.map(t => `<label><input type="checkbox"> ${esc(keyAnswer(t))}</label>`).join('')}</div><button class="btn pri" style="margin-top:6px" id="aigself">Save my self-assessment</button></div>`);
+  document.getElementById('aigself').onclick = () => { const rb = [...box.querySelectorAll('.rub input')], n = rb.filter(x => x.checked).length;
+    Object.assign(rec, {score: Math.round(100 * n / rb.length), by: 'self', done: true, tries: (rec.tries || 0) + 1, summary: `${n} of ${rb.length} task results covered.`, at: new Date().toISOString()}); save(); drawGrader(d, a); };
+}
+
+/* ---------- knowledge check: one question at a time ---------- */
+function runCheck(o) {
+  const st = {i: 0, res: []};
+  const gateAt = Math.ceil(o.qs.length * PASS / 100);
+  const draw = () => {
+    const q = o.qs[st.i];
+    const ladder = o.qs.map((_, i) => { const r = st.res[i]; return `<div class="rung ${i === st.i ? 'cur' : r === 1 ? 'ok' : r === 0 ? 'no' : ''}" data-r="${i}"><span>Q${two(i + 1)}</span><span>${r === 1 ? 'Correct' : r === 0 ? 'Missed' : ''}</span></div>${i === gateAt - 1 ? `<div class="gate">${PASS}% pass line · ${gateAt} correct</div>` : ''}`; }).reverse().join('');
+    const right = st.res.filter(x => x === 1).length;
+    o.render(`<div class="x"><b>${esc(o.title)}</b><span>Question ${st.i + 1} of ${o.qs.length} · ${right} correct so far · ${PASS}% passes</span></div><div style="flex:0 1 240px" class="prog"><i style="width:${Math.round(100 * st.res.length / o.qs.length)}%"></i></div>`,
+      `<div class="col"><div class="lbl">Question Ladder</div><div class="ladder">${ladder}</div></div>
+      <div class="wp" id="kq"><div class="q" style="border:0;padding:0"><div class="qn"><span>Question ${st.i + 1}</span>${q.day ? `<span>Day ${q.day}</span>` : ''}</div><div class="p" style="font-size:19px">${esc(q.q)}</div>${optList('kq', q, false)}<div class="out"></div></div>
+      <div class="ctl"><button class="btn pri" id="lock">Lock in answer</button><span id="msg" style="color:var(--wlbl)"></span></div></div>`);
+    const box = document.getElementById('kq'), btn = document.getElementById('lock');
+    btn.onclick = () => {
+      if (st.res[st.i] == null) {
+        const v = gradeChoice(box, q, false);
+        if (v == null) { document.getElementById('msg').textContent = 'Choose an answer first.'; return; }
+        st.res[st.i] = v;
+        box.querySelector('.out').innerHTML = `<div class="fb ${v ? 'ok' : 'no'}"><b>${v ? 'Correct.' : 'Not this time.'}</b> ${esc(q.explanation)}${ref(q.day || o.day, q.slideRef)}</div>`;
+        btn.textContent = st.i === o.qs.length - 1 ? 'See my result' : 'Next question';
+        const rung = document.querySelector(`.rung[data-r="${st.i}"]`); if (rung) { rung.classList.remove('cur'); rung.classList.add(v ? 'ok' : 'no'); rung.lastElementChild.textContent = v ? 'Correct' : 'Missed'; }
+        btn.focus();
+      } else if (st.i < o.qs.length - 1) { st.i++; draw(); document.getElementById('kq').scrollIntoView({block: 'nearest'}); }
+      else { const r = st.res.filter(x => x === 1).length, s = Math.round(100 * r / o.qs.length); o.onDone(s, r); o.result(s, r, st.res); window.scrollTo(0, 0); }
+    };
+  };
+  draw();
+}
+function quizPage(d, focusTk) {
+  const p = dp(d.day);
+  const put = (band, body, cls) => { app.innerHTML = dayShell(d, 'quiz', band, body, cls); };
+  const run = () => runCheck({qs: d.knowledgeCheck, title: `Knowledge Check · Day ${d.day}`, day: d.day,
+    render: (b, x) => put(b, x),
+    onDone: s => { const k = p.kc || {best: 0, attempts: 0}; p.kc = {best: Math.max(k.best, s), last: s, attempts: k.attempts + 1, at: new Date().toISOString()}; save(); nav(location.hash.slice(1)); },
+    result: (s, right, res) => {
+      const pass = s >= PASS;
+      put(`<div class="x"><b>${pass ? 'Passed.' : 'Not yet passed.'} ${right} of ${d.knowledgeCheck.length} correct.</b><span>${pass ? (d.day < D.length ? `Day ${d.day + 1} is now open. Answer the two Takeaways below.` : 'All five days are done once each check is passed. Answer the two Takeaways below.') : `You need ${PASS}% to open the next day. Review the missed items and retake.`}</span></div><span class="big">${s}%</span>`,
+        `<div class="col"><div class="lbl">Missed Questions</div>${res.map((r, i) => r ? '' : `<a class="row" href="#day-${d.day}-s${d.knowledgeCheck[i].slideRef}"><span class="n">${two(i + 1)}</span><span class="tt">${esc(d.knowledgeCheck[i].q)}<small>Answer: ${esc(d.knowledgeCheck[i].options[d.knowledgeCheck[i].answer])}</small></span><span class="pill">Slide ${d.knowledgeCheck[i].slideRef}</span></a>`).join('') || '<div class="note">None. Every question correct.</div>'}
+          <div class="ctl"><button class="btn" id="again">Retake</button>${pass && d.day < D.length ? `<a class="btn pri" href="#day-${d.day + 1}">Go to Day ${d.day + 1}</a>` : pass ? '<a class="btn pri" href="#final">Final Assessment</a>' : ''}</div></div>
+        <div class="wp" id="tkw">${takeawaysHTML(d)}</div>`);
+      document.getElementById('again').onclick = () => run();
+      wireTakeaways(d);
+    }});
+  const kb = p.kc?.best;
+  put(`<div class="x"><b>Knowledge Check · Day ${d.day}</b><span>Twenty questions, about 10 to 15 minutes. 70% or more ${d.day < D.length ? `opens Day ${d.day + 1}` : 'passes the final day'}. Then answer two written Takeaways.</span></div>${p.kc ? chip(kb, 'Best ' + kb + '%') : '<span class="pill hot">20 questions</span>'}`,
+    `<div class="col"><div class="lbl">Your Record</div>
+      <div class="row"><span class="n">01</span><span class="tt">Knowledge Check<small>${p.kc ? `${p.kc.attempts} attempt${p.kc.attempts > 1 ? 's' : ''} · last ${p.kc.last}%` : 'Not taken yet'}</small></span>${chip(kb ?? null)}</div>
+      <div class="row"><span class="n">02</span><span class="tt">Takeaways<small>${Object.keys(p.tk).length} of ${d.takeaways.length} graded</small></span>${chip(avg(Object.values(p.tk).map(t => t.score)))}</div>
+      <div class="note"><b>Pass rule:</b> ${PASS}% on the Knowledge Check opens the next day. Retakes are allowed; your best score counts.</div>
+      <div class="ctl"><button class="btn pri" id="start">${p.kc ? 'Retake the check' : 'Start the check'}</button></div></div>
+    <div class="wp" id="tkw">${takeawaysHTML(d)}</div>`);
+  document.getElementById('start').onclick = () => { run(); window.scrollTo(0, 0); };
+  wireTakeaways(d);
+  if (focusTk) document.getElementById('tkw').scrollIntoView();
+}
+
+/* ---------- takeaways: written answers, AI-graded ---------- */
+function takeawaysHTML(d) {
+  const p = dp(d.day);
+  return `<div class="lbl k">Takeaways · written answers</div><p style="margin-top:0">Answer in 2 to 5 sentences. Claude grades each answer against the rubric. If AI grading is unavailable, you mark your answer against the model answer.</p>` +
+    d.takeaways.map((t, i) => { const r = p.tk[i]; return `<div class="q" data-t="${i}"><div class="qn"><span>Takeaway ${i + 1}</span>${r ? chip(r.score) : ''}</div><div class="p">${esc(t.prompt)}</div>
+      <textarea aria-label="Your answer to takeaway ${i + 1}" placeholder="Write your answer here.">${esc(r?.answer || '')}</textarea>
+      <div class="ctl" style="margin-top:8px"><button class="btn pri tkgo">${r ? 'Re-grade my answer' : 'Submit for grading'}</button></div><div class="out">${r?.feedback ? `<div class="fb ${r.score >= 70 ? 'ok' : 'no'}"><b>${r.by === 'ai' ? 'AI feedback' : 'Self-assessed'}:</b> ${esc(r.feedback)}</div>` : ''}</div></div>`; }).join('');
+}
+function wireTakeaways(d) {
+  const p = dp(d.day);
+  document.querySelectorAll('#tkw .q').forEach(box => {
+    const i = +box.dataset.t, t = d.takeaways[i], out = box.querySelector('.out'), btn = box.querySelector('.tkgo'), ta = box.querySelector('textarea');
+    btn.onclick = async () => {
+      const ans = ta.value.trim();
+      if (ans.length < 20) { out.innerHTML = '<div class="fb">Write at least a sentence or two first.</div>'; return; }
+      btn.disabled = true; out.innerHTML = '<div class="fb">Grading…</div>';
+      let g = null;
+      try {
+        const sample = await window.claude?.use?.('sample');
+        if (sample?.json) g = await sample.json(`You are grading a written answer from a trainee legal assistant at a family law firm. Grade ONLY against the rubric. A legal assistant must never give legal advice; an answer that does should lose credit.
+Question: ${t.prompt}
+Rubric points: ${t.rubric.map((x, k) => `(${k + 1}) ${x}`).join(' ')}
+Model answer (for reference): ${t.modelAnswer}
+Trainee answer: """${ans.slice(0, 2500)}"""
+Return JSON only: {"met":[true or false for each rubric point, in order],"score":integer 0-100 reflecting how well the rubric is met,"feedback":"2 sentences to the trainee: what was done well and what is missing"}`, {modelTier: 'quick', cache: false});
+      } catch (e) { g = null; }
+      if (g && typeof g.score === 'number') {
+        const sc = Math.max(0, Math.min(100, Math.round(g.score)));
+        p.tk[i] = {score: sc, answer: ans, feedback: String(g.feedback || '').slice(0, 600), by: 'ai', at: new Date().toISOString()}; save();
+        out.innerHTML = `<div class="fb ${sc >= 70 ? 'ok' : 'no'}"><b>AI feedback · ${sc}%:</b> ${esc(p.tk[i].feedback)}<div style="margin-top:6px"><b>Model answer:</b> ${esc(t.modelAnswer)}</div></div>`;
+        box.querySelector('.qn').innerHTML = `<span>Takeaway ${i + 1}</span>${chip(sc)}`;
+        btn.disabled = false; btn.textContent = 'Re-grade my answer';
+      } else {
+        out.innerHTML = `<div class="fb"><b>Model answer</b><p style="margin:4px 0 8px">${esc(t.modelAnswer)}</p><b>Tick each point your answer covers</b><div class="rub">${t.rubric.map(r => `<label><input type="checkbox"> ${esc(r)}</label>`).join('')}</div><button class="btn pri" style="margin-top:6px">Save my self-assessment</button></div>`;
+        out.querySelector('button').onclick = () => { const rb = [...out.querySelectorAll('.rub input')]; const n = rb.filter(x => x.checked).length, sc = Math.round(100 * n / rb.length); p.tk[i] = {score: sc, answer: ans, feedback: `${n} of ${rb.length} rubric points covered.`, by: 'self', at: new Date().toISOString()}; save(); box.querySelector('.qn').innerHTML = `<span>Takeaway ${i + 1}</span>${chip(sc)}`; out.innerHTML = `<div class="fb ${sc >= 70 ? 'ok' : 'no'}"><b>Self-assessed · ${sc}%</b></div>`; btn.disabled = false; };
+      }
+    };
+  });
+}
+
+/* ---------- final assessment ---------- */
+function finalPage() {
+  const pool = D.flatMap(d => d.knowledgeCheck.map(q => ({...q, day: d.day})));
+  const shell = (band, body, cls) => { app.innerHTML = `<section class="band"><div class="wrap"><div class="lc">${pageHead(`Final Assessment`, `All five days · 25 questions`)}<div class="lc-b">${band}</div><div class="lc-body ${cls || ''}">${body}</div></div></div></section>`; };
+  const f = P.final;
+  shell(`<div class="x"><b>Twenty-five questions drawn at random from all five Knowledge Checks.</b><span>${f ? `Best ${f.best}% · ${f.attempts} attempt${f.attempts > 1 ? 's' : ''}` : 'Pass all five days first for the best result.'}</span></div>${f ? chip(f.best, 'Best ' + f.best + '%') : '<span class="pill hot">25 questions</span>'}`,
+    `<div class="col"><div class="lbl">How it counts</div><div class="note">The Final Assessment is one of the four grading systems on your Scorecard. Your best attempt counts.</div><div class="ctl"><button class="btn pri" id="start">${f ? 'Retake' : 'Start'}</button></div></div>
+    <div class="wp"><div class="lbl k">Covers</div><ul>${D.map(d => `<li>Day ${d.day}: ${esc(d.title)}</li>`).join('')}</ul></div>`);
+  document.getElementById('start').onclick = () => runCheck({qs: shuffle(pool).slice(0, 25), title: 'Final Assessment',
+    render: (b, x) => shell(b, x),
+    onDone: s => { const k = P.final || {best: 0, attempts: 0}; P.final = {best: Math.max(k.best, s), last: s, attempts: k.attempts + 1, at: new Date().toISOString()}; save(); },
+    result: (s, right) => shell(`<div class="x"><b>${s >= PASS ? 'Passed.' : 'Not yet passed.'} ${right} of 25 correct.</b><span>Your best attempt counts on your Scorecard.</span></div><span class="big">${s}%</span>`, `<div class="col"><div class="ctl"><a class="btn pri" href="#scorecards">Open scorecard</a><button class="btn" id="back">Back</button></div></div><div></div>`) || (document.getElementById('back').onclick = finalPage)});
+}
+
+/* ---------- scorecards ---------- */
+let scSort = {k: 'batch', dir: 1}, scSel = null, scBatch = '';
+function personDetail(S, name, R, editId) {
+  if (R === undefined && S === P) R = RT.myRev;
+  const s = systems(S, R);
+  return `<div class="systems">${SYS.map(([k, t, x]) => `<div class="sys"><span class="k">${t}</span><span class="v ${tint(s[k])}">${s[k] == null ? '–' : s[k] + '%'}</span><small>${x}</small></div>`).join('')}<div class="sys ov"><span class="k">Overall · ${esc(s.result)}</span><span class="v">${s.overall == null ? '–' : s.overall + '%'}</span><small>Average of the grading systems that have a score · ${s.passed}/${D.length} days passed · Ready at ${READY}% with every day passed</small></div></div>
+  <div class="wp"><div class="lbl k">${esc(name)} · by day</div><div class="dgrid">${D.map(d => { const x = S.days?.[d.day] || {}, rv = R?.days?.[d.day];
+    return `<div class="dd"><h3>Day ${d.day}</h3><div class="kv">Knowledge Check ${chip(x.kc?.best ?? null)}</div><div class="kv">Attempts <span>${x.kc?.attempts || 0}</span></div>
+    ${d.practiceLab.activities.map((a, i) => `<div class="kv"><span>${two(i + 1)} ${esc(a.title)}</span><span style="display:flex;flex-direction:column;gap:3px;align-items:flex-end">${chip(x.act?.[a.id]?.score ?? null, x.act?.[a.id] ? 'Tasks ' + x.act[a.id].score + '%' : null)}${chip(x.aig?.[a.id]?.score ?? null, x.aig?.[a.id] ? (x.aig[a.id].by === 'self' ? 'Self ' : 'AI ') + x.aig[a.id].score + '%' : null)}</span></div>`).join('')}
+    ${d.takeaways.map((t, i) => `<div class="kv"><span>Takeaway ${i + 1}${x.tk?.[i]?.by === 'self' ? ' (self)' : ''}</span>${chip(x.tk?.[i]?.score ?? null)}</div>`).join('')}
+    <div class="kv"><span>Trainer Review</span>${chip(rv?.score ?? null)}</div>${rv?.note && !editId ? `<p style="font-size:14px;margin:4px 0 0"><b>Trainer:</b> ${esc(rv.note)}</p>` : ''}
+    ${editId ? `<div class="trv" data-day="${d.day}"><input type="number" min="0" max="100" inputmode="numeric" aria-label="Day ${d.day} trainer score" placeholder="Score 0–100" value="${rv?.score ?? ''}"><button class="btn pri" type="button">Save</button><textarea aria-label="Day ${d.day} trainer note" placeholder="Note to the trainee">${esc(rv?.note || '')}</textarea></div>` : ''}
+    ${Object.keys(x.aig || {}).length ? `<details class="wk"><summary>Graded work notes</summary>${d.practiceLab.activities.filter(a => x.aig?.[a.id]?.draft).map(a => { const g = x.aig[a.id]; return `<p><b>${esc(a.title)} · ${g.score ?? '–'}%</b>${g.summary ? `\n${esc(g.summary)}` : ''}\n<i>${esc(g.draft)}</i></p>`; }).join('')}</details>` : ''}</div>`; }).join('')}</div></div>`;
+}
+function wireReviews(id) {
+  document.querySelectorAll('.trv').forEach(box => {
+    const day = +box.dataset.day, inp = box.querySelector('input'), ta = box.querySelector('textarea'), btn = box.querySelector('button');
+    btn.onclick = async () => {
+      const v = inp.value.trim() === '' ? null : Math.max(0, Math.min(100, Math.round(+inp.value)));
+      if (v != null && !fin(v)) { inp.focus(); return; }
+      const cur = JSON.parse(JSON.stringify(RT.rev[id] || {days: {}})); cur.days ||= {};
+      if (v == null && !ta.value.trim()) delete cur.days[day]; else cur.days[day] = {score: v, note: ta.value.trim().slice(0, 1000), at: new Date().toISOString()};
+      btn.disabled = true; btn.textContent = 'Saving…';
+      try { await RT.db.doc('reviews/' + id).set(cur); RT.rev[id] = cur; btn.textContent = 'Saved'; setTimeout(() => scorecards(), 500); }
+      catch (e) { btn.disabled = false; btn.textContent = 'Not saved · retry'; }
+    };
+  });
+}
+async function scorecards() {
+  if (!RT.trainer && RT.db && RT.uid) await loadMyReview();
+  if (location.hash !== '#scorecards') return;
+  const head = (band, body) => { app.innerHTML = `<section class="band"><div class="wrap"><div class="lc">${pageHead(`Scorecards`, `Family Law · grading systems`)}<div class="lc-b">${band}</div><div class="lc-body wide"><div class="stack">${body}</div></div></div></div></section>`; };
+  const legend = `<div class="legend"><span class="chip t-g">85%+</span><span class="chip t-a">70–84%</span><span class="chip t-r">Under 70%</span><span>The overall is the average of the grading systems that have a score, so each counts the same.</span></div>`;
+  const sysTable = `<div class="wp"><div class="lbl k">Grading systems and graders</div><p style="margin-top:0">Knowledge Checks and Skill Activity tasks are graded automatically. Takeaways and work notes are graded by the AI Grader against a rubric and the case file. Your trainer adds a Trainer Review for each day. The overall is the average of the systems with a score; you are <b>Ready</b> at ${READY}% or more with all five days passed.</p><div class="tbl"><table><thead><tr><th>Grading system</th><th>What it counts</th></tr></thead><tbody>${SYS.map(([, t, x]) => `<tr><td><b>${t}</b></td><td style="white-space:normal">${x}</td></tr>`).join('')}</tbody></table></div>${legend}</div>`;
+  if (!RT.trainer) {
+    const ms = systems(P);
+    head(`<div class="x"><b>Your Scorecard · ${ms.overall == null ? "–" : ms.overall + "%"}${resChip(ms.result)}</b><span>${RT.db && RT.uid ? 'Saved to the course and visible to your trainer.' : 'Saved in this browser. Open the course from its shared link to send scores to your trainer.'}</span></div>
+      <label class="toolbar" style="color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Batch ID <input id="batch" value="${esc(P.batch || '')}" maxlength="24" placeholder="e.g. IMM-2026-12"></label>`,
+      personDetail(P, 'Your scores') + sysTable);
+    const b = document.getElementById('batch'); let bt; b.oninput = () => { clearTimeout(bt); bt = setTimeout(() => { P.batch = b.value.trim(); save(); }, 600); };
+    return;
+  }
+  const rows = RT.rows.filter(r => r.summary).map(r => ({...r, sys: systems(r.state || {days: {}}, RT.rev[r.id] || null)}));
+  const ids = rows.map(r => r.id).filter(id => !(id in RT.names));
+  if (ids.length && RT.user?.profiles) { try { const ps = await RT.user.profiles(ids); ids.forEach(id => RT.names[id] = ps[id]?.name || ''); } catch (e) {} }
+  if (location.hash !== '#scorecards') return;
+  const nm = r => RT.names[r.id] || (r.id === RT.uid ? 'You' : 'Trainee ' + r.id.slice(-4));
+  const batches = [...new Set(rows.map(r => r.batch || ''))].sort();
+  const list = rows.filter(r => !scBatch || (r.batch || '') === scBatch);
+  const val = (r, k) => k === 'name' ? nm(r).toLowerCase() : k === 'batch' ? (r.batch || '~') : /^d\d$/.test(k) ? (r.summary.days?.[+k.slice(1) - 1] ?? -1) : k === 'result' ? r.sys.result : (r.sys[k] ?? -1);
+  list.sort((a, b) => { const x = val(a, scSort.k), y = val(b, scSort.k); return ((x > y ? 1 : x < y ? -1 : 0) * scSort.dir) || nm(a).localeCompare(nm(b)); });
+  const cols = [['name', 'Trainee'], ['batch', 'Batch'], ...D.map(d => ['d' + d.day, 'KC D' + d.day]), ['kc', 'Knowledge Checks'], ['tk', 'Takeaways'], ['act', 'Skill Activities'], ['aig', 'AI Grader'], ['tr', 'Trainer'], ['final', 'Final'], ['overall', 'Overall'], ['passed', 'Days passed'], ['result', 'Result']];
+  const sel = list.find(r => r.id === scSel);
+  head(`<div class="x"><b>Every trainee in one sheet</b><span>${rows.length} trainee${rows.length === 1 ? '' : 's'} · updates live as they work. Click a trainee for the detail.</span></div>
+    <div class="toolbar"><select id="bsel" aria-label="Batch"><option value="">All batches</option>${batches.map(b => `<option value="${esc(b)}" ${b === scBatch ? 'selected' : ''}>${esc(b || 'No batch')}</option>`).join('')}</select><button class="btn pri" id="csv">Download .csv</button></div>`,
+    `<div class="wp"><div class="tbl"><table><thead><tr>${cols.map(([k, l]) => `<th class="${k === 'name' || k === 'batch' ? '' : 'c'}"><button data-k="${k}">${l}${scSort.k === k ? (scSort.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('')}</tr></thead>
+    <tbody>${list.map(r => { const s = {...r.sys, days: r.summary.days}; return `<tr class="rw ${r.id === scSel ? 'on' : ''}" data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(nm(r))}</b></td><td>${esc(r.batch || '–')}</td>${D.map((d, i) => `<td class="c">${chip(s.days?.[i] ?? null)}</td>`).join('')}<td class="c">${chip(s.kc)}</td><td class="c">${chip(s.tk)}</td><td class="c">${chip(s.act)}</td><td class="c">${chip(s.aig)}</td><td class="c">${chip(s.tr)}</td><td class="c">${chip(s.final)}</td><td class="c">${chip(s.overall)}</td><td class="c">${s.passed}/${D.length}</td><td class="c">${resChip(s.result)}</td></tr>`; }).join('') || `<tr><td colspan="${cols.length}" style="white-space:normal">No trainee scores yet. Trainees appear here once they open the course from its shared link and start working. Share it with them as Contributors so their scores can save.</td></tr>`}</tbody></table></div>${legend}</div>
+    ${sel ? `<div class="wp"><div class="lbl k">Trainer Review · ${esc(nm(sel))}</div><p style="margin:0">Score each day's work 0–100 and leave a note. It counts as the Trainer Review grading system and the trainee sees it on their Scorecard.</p></div>` + personDetail(sel.state || {days: {}}, nm(sel), RT.rev[sel.id] || null, sel.id) : ''}${sysTable}`);
+  if (sel) wireReviews(sel.id);
+  document.querySelectorAll('.tbl th button[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; scSort = {k, dir: scSort.k === k ? -scSort.dir : (k === 'name' || k === 'batch' ? 1 : -1)}; scorecards(); });
+  document.querySelectorAll('tr.rw').forEach(tr => { const f = () => { scSel = scSel === tr.dataset.id ? null : tr.dataset.id; scorecards(); }; tr.onclick = f; tr.onkeydown = e => { if (e.key === 'Enter') f(); }; });
+  document.getElementById('bsel').onchange = e => { scBatch = e.target.value; scorecards(); };
+  document.getElementById('csv').onclick = async () => {
+    const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const lines = [cols.map(c => q(c[1])).join(','), ...list.map(r => { const s = r.sys; return [nm(r), r.batch || '', ...D.map((d, i) => r.summary.days?.[i] ?? ''), s.kc ?? '', s.tk ?? '', s.act ?? '', s.aig ?? '', s.tr ?? '', s.final ?? '', s.overall ?? '', `${s.passed}/${D.length}`, s.result].map(q).join(','); })];
+    try { const dl = await window.claude?.use?.('downloads'); if (!dl) throw 0; await dl.save({filename: 'family-law-training-scorecards.csv', data: lines.join('\n')}); } catch (e) { const b = document.getElementById('csv'); if (e === 0) { b.textContent = 'Download unavailable here'; b.disabled = true; } }
+  };
+}
+
+/* ---------- revision log ---------- */
+const tagOf = k => k === 'Slide error' ? 'err' : k === 'Clarification' ? 'note' : '';
+const kindLabel = k => ({'Outdated': 'Rule updated', 'Slide error': 'Error corrected', 'Clarification': 'Context added'})[k] || k;
+const baHTML = (d, u) => u.slides.map(n => `<div class="ba"><figure><img src="assets/slides/original/day${d.day}/${n}.webp" alt="Original slide ${n}" loading="lazy"><figcaption><b>Before</b> · original slide ${n}</figcaption></figure><figure><a href="#day-${d.day}-s${n}"><img src="${img(d.day, n)}" alt="Revised slide ${n}" loading="lazy"></a><figcaption><b>After</b> · revised slide ${n}</figcaption></figure></div>`).join('');
+function updatesPage() {
+  app.innerHTML = `<section class="band"><div class="wrap"><div class="lc">${pageHead(`Revision Log`, `Reviewed against current law · ${esc(C.reviewedOn || '')}`)}
+  <div class="lc-b"><div class="x"><b>${nRev()} slides revised in the original deck design</b><span>Only the wording changed; the originals are archived in the course files. Re-check the linked sources before each new cohort.</span></div></div>
+  <div class="lc-body wide"><div class="stack">${D.map(d => `<div class="wp"><div class="lbl k">Day ${d.day} · ${esc(d.title)}</div>${(d.updates || []).map(u => `<div class="upd"><span class="tag ${tagOf(u.kind)}">${esc(kindLabel(u.kind))}</span><b>${esc(u.title)}</b><span class="sl">${u.slides.length > 1 ? 'Slides' : 'Slide'} ${u.slides.map(n => `<a href="#day-${d.day}-s${n}">${n}</a>`).join(', ')}</span><p>${esc(u.text)}</p>${baHTML(d, u)}${u.sources.length ? `<div class="src">Sources: ${u.sources.map(x => /^https:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>` : esc(x.label)).join('')}</div>` : ''}</div>`).join('') || '<p>No revisions.</p>'}</div>`).join('')}</div></div></div></div></section>`;
+}
+
+/* ---------- router ---------- */
+function route() {
+  const h = (location.hash || '#overview').slice(1);
+  app.classList.toggle('fit', /^(overview|practice|checks|day-\d(-slides|-s\d+)?)$/.test(h) || !/^(day-|final|scorecards|updates|practice|checks)/.test(h));
+  nav(h);
+  const m = h.match(/^day-(\d)(?:-(slides|notes|lab|quiz|quiz-tk|s(\d+)|lab-(\d)))?$/);
+  const d = m && D.find(x => x.day === +m[1]);
+  if (d) {
+    if (!unlocked(d.day)) { lockedPage(d); app.dataset.day = ''; window.scrollTo(0, 0); return; }
+    const t = m[2];
+    if (!t || t === 'slides' || m[3]) { const k = m[3] ? +m[3] : t === 'slides' ? 1 : 0; if (window._go && document.getElementById('dk') && app.dataset.day == d.day) { window._go(k); return; } deckPage(d, k); app.dataset.day = d.day; window.scrollTo(0, 0); return; }
+    app.dataset.day = '';
+    if (t === 'notes') notes(d);
+    else if (t === 'lab') labHome(d);
+    else if (m[4]) activity(d, +m[4]);
+    else if (t === 'quiz') quizPage(d);
+    else if (t === 'quiz-tk') { quizPage(d, true); return; }
+  } else if (h === 'final') { finalPage(); app.dataset.day = ''; }
+  else if (h === 'scorecards') { scorecards(); app.dataset.day = ''; }
+  else if (h === 'updates') { updatesPage(); app.dataset.day = ''; }
+  else if (h === 'practice' || h === 'checks') { hub(h); app.dataset.day = ''; }
+  else { overview(); app.dataset.day = ''; }
+  window.scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+route();
+if (window.claude?.use) boot(); else addEventListener('load', () => setTimeout(boot, 0));
+}
+</script>
+<!-- Opened from the LSH Training Portal: the Portal's one-time sign-in ticket isn't used by this course, so it comes out of the address -->
+<script>try{var u=new URL(location.href);if(u.searchParams.has("ticket")){u.searchParams.delete("ticket");history.replaceState(history.state,"",u.pathname+u.search+u.hash);}}catch(e){}</script>
+<!-- 🔄 Refresh everyone's Portal and programs: this page reloads the latest version when an LSH admin presses it in the Portal -->
+<script src="https://cm-training-activity.pages.dev/lsh-refresh.js" defer></script>
