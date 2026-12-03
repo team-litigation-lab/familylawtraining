@@ -1,0 +1,140 @@
+{
+ "day": 4,
+ "slides": [
+  {
+   "day": 4,
+   "n": 7,
+   "patches": [
+    {
+     "x": 761,
+     "y": 412,
+     "w": 1072,
+     "h": 190,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:53px;font-weight:700;color:#2b2d3f;letter-spacing:-0.035em;line-height:1.08",
+     "html": "<div>Temporary orders issued immediately to provide protection. In California an EPO lasts up to 5 court days or 7 calendar days.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 8,
+   "patches": [
+    {
+     "x": 752,
+     "y": 398,
+     "w": 1110,
+     "h": 180,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:53px;font-weight:700;color:#2b2d3f;letter-spacing:-0.035em;line-height:1.08",
+     "html": "<div style=\"position:relative;top:-4px\">Issued after a court hearing. In California these orders can last up to 5 years and can be renewed.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 12,
+   "patches": [
+    {
+     "x": 900,
+     "y": 992,
+     "w": 1010,
+     "h": 62,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:37px;font-weight:700;color:#2b2d3f;letter-spacing:-0.03em;line-height:1;padding-left:28px",
+     "html": "<div><span style=\"display:inline-block;transform:skewX(-11deg)\">E.g. - DVRO - Domestic Violence Restraining Order</span></div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 14,
+   "patches": [
+    {
+     "x": 746,
+     "y": 391,
+     "w": 1080,
+     "h": 262,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:47px;font-weight:700;color:#2b2d3f;letter-spacing:-0.035em;line-height:1.04",
+     "html": "<div>When domestic violence is involved, courts prioritize the child's safety. In California, abuse in the past 5 years creates a presumption against custody for the abuser (Fam. Code 3044). Visits may be supervised or denied.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 31,
+   "patches": [
+    {
+     "x": 680,
+     "y": 410,
+     "w": 1230,
+     "h": 560,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:43px;font-weight:700;color:#000000;letter-spacing:0.14em;line-height:1.5;padding-left:10px",
+     "html": "<div>In California, grandparents must show an existing bond with the child, and that the child's best interest in visits outweighs the parents' right to decide. If both parents object, visits are presumed not to be in the child's best interest (Fam. Code 3104).</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 44,
+   "patches": [
+    {
+     "x": 680,
+     "y": 725,
+     "w": 1230,
+     "h": 300,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:41px;font-weight:700;color:#2b2d3f;letter-spacing:0.11em;line-height:1.3;padding-left:10px",
+     "html": "<div>These contracts clarify expectations for all parties. In California, gestational carrier agreements must follow Family Code 7962: separate lawyers, notarized signatures, and signing before any embryo transfer.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 63,
+   "patches": [
+    {
+     "x": 690,
+     "y": 410,
+     "w": 1225,
+     "h": 610,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:36px;font-weight:700;color:#ffffff;letter-spacing:0.09em;line-height:1.85;padding-left:22px",
+     "html": "<div>In some states, couples who live together and present themselves as married may have a \"common-law marriage\" with rights similar to formally married couples. California does not create common-law marriages: a license and solemnization are required (Fam. Code 300). It does recognize one validly formed in another state (Fam. Code 308).</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 73,
+   "patches": [
+    {
+     "x": 680,
+     "y": 525,
+     "w": 1160,
+     "h": 495,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:43px;font-weight:700;color:#ffffff;letter-spacing:0.03em;line-height:1.67;padding-left:18px;justify-content:flex-start;padding-top:0px",
+     "html": "<div>In California, registered domestic partners file state tax returns using the married/RDP statuses. On federal returns they cannot file jointly: RDPs are not married for federal tax purposes.</div>"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "n": 98,
+   "patches": [
+    {
+     "x": 735,
+     "y": 478,
+     "w": 1150,
+     "h": 210,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:46px;font-weight:700;color:#ffffff;letter-spacing:-0.035em;line-height:1.07;justify-content:flex-start;padding-top:2px",
+     "html": "<div>Expand early intervention programs to support at-risk families. Provide parenting education and mental health services.</div>"
+    }
+   ]
+  }
+ ]
+}

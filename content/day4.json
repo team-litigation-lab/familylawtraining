@@ -1,0 +1,1639 @@
+{
+ "day": 4,
+ "title": "Specialized Areas of Family Law",
+ "subtitle": "Domestic violence and protective orders, grandparents' rights, surrogacy and reproductive law, cohabitation and domestic partnerships, and juvenile law and child welfare.",
+ "objective": "Provide Legal Assistants with knowledge of ethical challenges, specialized legal issues, and the effects of societal and technological changes on family law, while emphasizing their vital role in supporting attorneys and managing cases effectively.",
+ "learningOutcomes": [
+  "You will be able to recognize the forms of domestic violence (physical, emotional, sexual, economic and digital) and distinguish emergency, temporary and longer-term protective orders, including their California time limits.",
+  "You will be able to describe how a protective order is obtained and enforced, the remedies it can include, and how abuse affects custody and visitation.",
+  "You will be able to explain when grandparents can seek visitation, custody or guardianship, what courts weigh, and the limits that protect parents' rights.",
+  "You will be able to compare traditional and gestational surrogacy, outline the legal framework for surrogacy agreements and parentage, and identify related ART issues such as donation and embryo disposition.",
+  "You will be able to contrast cohabitation, domestic partnership and marriage and explain the property, support, tax, benefit and inheritance consequences of each.",
+  "You will be able to describe juvenile delinquency, status offenses and the child welfare system (CPS, foster care, dependency courts), and the rights of minors and parents within them."
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 4 title, the objective and the agenda. The day covers five specialized areas of family law that legal assistants regularly support.",
+   "keyPoints": [
+    "Objective: understand ethical challenges, specialized legal issues and the effects of social and technological change on family law.",
+    "Agenda: Domestic Violence and Protective Orders, Grandparents' Rights, Surrogacy and Reproductive Law, Cohabitation and Domestic Partnerships, Juvenile Law and Child Welfare.",
+    "The legal assistant's role is to support attorneys and manage cases effectively, not to give legal advice."
+   ]
+  },
+  {
+   "title": "Domestic Violence Defined",
+   "start": 4,
+   "end": 6,
+   "summary": "Domestic violence is a serious concern, and protective orders are essential to victims' safety. Abuse takes several forms beyond physical harm.",
+   "keyPoints": [
+    "Victims and legal professionals both need to understand how to obtain and enforce protective orders.",
+    "Physical abuse: hitting, slapping, choking or other physical harm used to assert control.",
+    "Emotional and psychological abuse: humiliation, constant criticism, isolation or gaslighting; sexual abuse: forced or coerced sexual activity.",
+    "Economic abuse controls money or employment; digital abuse uses technology to track, harass or manipulate."
+   ]
+  },
+  {
+   "title": "Types of Protective Orders and How to Obtain One",
+   "start": 7,
+   "end": 10,
+   "summary": "Protective orders range from emergency orders that last days to orders after hearing that can last years. Obtaining one starts with a petition and evidence and ends with a hearing.",
+   "keyPoints": [
+    "An Emergency Protective Order (EPO) is issued immediately; in California it lasts up to 5 court days or 7 calendar days, whichever comes first.",
+    "A Temporary Restraining Order (TRO) lasts a few weeks, until the court hearing.",
+    "An order issued after a hearing can last up to 5 years in California and can be renewed; no-contact orders bar contact in any form.",
+    "The victim files a petition describing the abuse and the risk, supported by police reports, witness statements, photos or medical records.",
+    "A judge can include safety provisions such as removing the abuser from the home or a stay-away distance."
+   ]
+  },
+  {
+   "title": "Remedies, Enforcement and Consequences",
+   "start": 11,
+   "end": 15,
+   "summary": "Protective orders can do more than bar contact: they can move the abuser out, affect custody, protect property and address support. Violations are enforced by police and can bring criminal consequences.",
+   "keyPoints": [
+    "Remedies include eviction of the abuser, custody and visitation orders, property and financial protection, and no-contact orders (in California, a DVRO).",
+    "Law enforcement enforces protective orders; violations can mean arrest, fines, jail or new charges.",
+    "In California, a finding of domestic violence in the past 5 years creates a rebuttable presumption against custody for the abuser (Fam. Code 3044).",
+    "Visitation may be supervised by a third party, restricted or denied.",
+    "Perpetrators may also face criminal prosecution, civil suits for damages and a permanent criminal record."
+   ]
+  },
+  {
+   "title": "Resources for Victims",
+   "start": 16,
+   "end": 17,
+   "summary": "Shelters, hotlines, legal aid and counseling help victims stay safe and rebuild.",
+   "keyPoints": [
+    "Shelters offer a safe place for victims and their children, often with counseling and legal help.",
+    "Hotlines provide confidential support and safety-planning information.",
+    "Legal aid organizations offer free or low-cost help with protective orders, divorce and custody.",
+    "Therapy and counseling help victims cope with trauma."
+   ]
+  },
+  {
+   "title": "Grandparents' Rights: Visitation, Custody and Guardianship",
+   "start": 18,
+   "end": 24,
+   "summary": "Grandparents' rights concern visitation, custody or guardianship of grandchildren, often after divorce, separation or a parent's death. Courts decide based on the child's best interests.",
+   "keyPoints": [
+    "Grandparents often seek visitation when denied contact during or after a divorce or family dispute.",
+    "Courts weigh the grandparent-child relationship, the parents' fitness, emotional and psychological impact, and the child's wishes if old enough.",
+    "Grandparents may seek custody or guardianship when parents cannot provide a safe home (substance abuse, mental health problems, neglect).",
+    "Legal custody gives decision-making rights; guardianship covers day-to-day care and may not include full decision-making power."
+   ]
+  },
+  {
+   "title": "When and How Grandparents Seek Rights",
+   "start": 25,
+   "end": 31,
+   "summary": "Grandparents usually seek rights after divorce or separation, a parent's death, parental unfitness, or with parental consent. They petition the family court and must meet a burden of proof.",
+   "keyPoints": [
+    "Triggering situations: divorce or separation, death of a parent, unfit parents, and parental consent or a history as primary caregivers.",
+    "Grandparents file a family court petition; the court may hold a hearing where both sides present evidence.",
+    "The child's emotional and physical well-being is at the center of the decision.",
+    "In California, grandparents must show an existing bond and that the child's best interest in visits outweighs the parents' right to decide; if both parents object, visits are presumed not in the child's best interest (Fam. Code 3104)."
+   ]
+  },
+  {
+   "title": "Limits on Grandparents' Rights and How Courts Decide",
+   "start": 32,
+   "end": 41,
+   "summary": "Grandparents' rights vary by state and are limited by parents' primary right to decide who sees their children. Courts weigh best interests, parental and child wishes, and any history of abuse; orders can be enforced and modified.",
+   "keyPoints": [
+    "State laws vary widely; parents have the primary right to decide contact, and fit parents' wishes are usually respected.",
+    "Grandparents generally cannot force visitation over parental objection without exceptional circumstances such as abuse or neglect.",
+    "A grandparent's own history of abuse or neglect weighs heavily against them.",
+    "A parent who violates a visitation order may be held in contempt; orders can be modified when circumstances change.",
+    "Keeping the focus on the child's well-being helps resolve emotional family disputes."
+   ]
+  },
+  {
+   "title": "Surrogacy: Types and Legal Framework",
+   "start": 42,
+   "end": 46,
+   "summary": "Reproductive law governs assisted reproductive technologies, including surrogacy and donation. Traditional and gestational surrogacy differ in the surrogate's genetic link, and contracts and parentage rules vary by jurisdiction.",
+   "keyPoints": [
+    "Traditional surrogacy: the surrogate is the biological mother; it is less common because of legal and emotional complexity.",
+    "Gestational surrogacy: the surrogate carries an IVF embryo and is not genetically related to the child; it is more common today.",
+    "Surrogacy contracts cover compensation, medical procedures and parental rights; in California they must meet Family Code 7962 (separate lawyers, notarized, signed before embryo transfer).",
+    "Intended parents may confirm rights through a pre-birth order in some jurisdictions.",
+    "Some jurisdictions allow commercial surrogacy; others allow only altruistic surrogacy."
+   ]
+  },
+  {
+   "title": "Surrogacy Issues, Surrogates and Intended Parents",
+   "start": 47,
+   "end": 55,
+   "summary": "Surrogacy raises issues of international recognition, parentage and birth certificates, and disputes. Surrogates have rights to medical care, compensation and support, and intended parents must secure parentage, define donor rights and arrange insurance.",
+   "keyPoints": [
+    "International surrogacy can create citizenship and recognition problems when the home country does not recognize the agreement.",
+    "Intended parents may need a court order or amended birth certificate to establish parentage.",
+    "Disputes can arise over medical decisions, the surrogate's health, changed circumstances or breach of the contract.",
+    "Surrogates receive medical care (usually paid by intended parents), compensation or reimbursement, and often counseling.",
+    "Donor rights must be clearly defined; donors typically give up parental rights, but rules differ by jurisdiction."
+   ]
+  },
+  {
+   "title": "Ethics and Other Assisted Reproductive Technologies",
+   "start": 56,
+   "end": 61,
+   "summary": "Surrogacy raises ethical concerns about exploitation, effects on the child and family dynamics. IVF, egg and sperm donation, and embryo disposition raise their own legal questions.",
+   "keyPoints": [
+    "A main ethical concern is the possible exploitation of economically disadvantaged women in commercial surrogacy.",
+    "There are concerns about the child's identity and relationship with the surrogate; a loving, supportive home is the priority.",
+    "IVF raises issues of donation rules, embryo storage and rights over embryos created outside the womb.",
+    "Unused embryos require decisions on storage, donation for research, or destruction."
+   ]
+  },
+  {
+   "title": "Cohabitation, Domestic Partnership and Marriage",
+   "start": 62,
+   "end": 68,
+   "summary": "Cohabitation, domestic partnership and marriage give couples very different legal protections. Registration and formal process make the difference.",
+   "keyPoints": [
+    "California does not create common-law marriages (a license and solemnization are required) but recognizes one validly formed in another state.",
+    "Cohabitation agreements can set out property, support, inheritance and asset division on breakup or death.",
+    "Cohabitation has no formal legal process and few automatic protections.",
+    "Domestic partnerships require government registration and give formal rights; recognition varies by jurisdiction.",
+    "Marriage is recognized at both state and federal levels with automatic legal protections."
+   ]
+  },
+  {
+   "title": "Rights and Responsibilities of Cohabiting Couples",
+   "start": 69,
+   "end": 75,
+   "summary": "Cohabiting couples' rights in property, children, support, benefits, taxes, Social Security and inheritance depend on agreements, registration and jurisdiction.",
+   "keyPoints": [
+    "Property rights on separation often depend on a cohabitation agreement.",
+    "Unmarried parents may need extra steps to establish parental rights, but child support and custody rules still apply.",
+    "Cohabiting partners have no automatic spousal support obligation.",
+    "California registered domestic partners file state taxes as married/RDP, but cannot file jointly on federal returns.",
+    "A will or estate plan is crucial so a surviving partner receives assets."
+   ]
+  },
+  {
+   "title": "Ending Relationships and Legal and Social Considerations",
+   "start": 76,
+   "end": 80,
+   "summary": "Ending cohabitation depends on any agreement, while ending a domestic partnership is usually a court process similar to divorce. Social views and legal recognition continue to change.",
+   "keyPoints": [
+    "Without a formal agreement, dividing a cohabiting couple's assets can be difficult and may involve litigation.",
+    "Dissolving a domestic partnership is usually similar to divorce: property division, support and custody.",
+    "Unmarried partners may not inherit unless a will says so.",
+    "Many jurisdictions are expanding recognition of domestic partnerships and cohabitation agreements."
+   ]
+  },
+  {
+   "title": "Juvenile Law",
+   "start": 81,
+   "end": 87,
+   "summary": "Juvenile law covers minors (typically under 18) in delinquency, status offense and dependency matters, with a focus on rehabilitation.",
+   "keyPoints": [
+    "Juvenile delinquency is crimes committed by minors; the focus is rehabilitation rather than punishment.",
+    "Diversion avoids formal prosecution through counseling, education or community service; juvenile court may impose probation, counseling or placement.",
+    "Status offenses (truancy, underage drinking, running away) are illegal only because of age and are usually handled with counseling or education.",
+    "Parents can be held accountable through fines or mandated parenting programs, and courts may order family-based interventions."
+   ]
+  },
+  {
+   "title": "Child Welfare",
+   "start": 88,
+   "end": 92,
+   "summary": "The child welfare system protects children from abuse and neglect through reporting, CPS investigation, foster care and dependency courts.",
+   "keyPoints": [
+    "Abuse is physical, emotional or sexual harm; neglect is failure to provide food, shelter and care.",
+    "Mandatory reporters are professionals legally required to report suspected abuse or neglect.",
+    "CPS investigates, provides family support services, places children in foster care or with relatives, and may seek termination of parental rights.",
+    "Foster care prioritizes reunification, with adoption as a secondary option.",
+    "Dependency hearings decide removal; the best interests standard guides decisions."
+   ]
+  },
+  {
+   "title": "Legal Considerations, Challenges and Reforms",
+   "start": 93,
+   "end": 101,
+   "summary": "Minors and parents both have rights in juvenile and child welfare matters, and the government acts as parens patriae. The deck closes with challenges, recommended reforms and a conclusion.",
+   "keyPoints": [
+    "Minors have rights to legal representation, to be heard, and to confidential juvenile records.",
+    "Parents have a constitutional right to raise their children, but it is not absolute.",
+    "The government acts as parens patriae; agencies like CPS can investigate and intervene.",
+    "Challenges include socioeconomic and racial disparities and balancing children's interests with parental autonomy.",
+    "Reforms: prevention, access to resources, rehabilitative approaches such as restorative justice, and collaboration among schools, social services and courts."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Emergency Protective Order (EPO)",
+   "definition": "An order issued immediately, usually at a police officer's request, that gives short-term protection. In California it lasts up to 5 court days or 7 calendar days, whichever comes first."
+  },
+  {
+   "term": "Temporary Restraining Order (TRO)",
+   "definition": "A short-term order issued by the court that lasts until the full court hearing, usually a few weeks."
+  },
+  {
+   "term": "Restraining order after hearing",
+   "definition": "A longer-term protective order (the deck calls it a 'permanent' order) issued after a court hearing; in California it can last up to 5 years and can be renewed."
+  },
+  {
+   "term": "Domestic Violence Restraining Order (DVRO)",
+   "definition": "California's protective order against abuse by a spouse, partner, family member or someone the person dated or lives with. It can include no-contact, move-out, custody, support and property orders."
+  },
+  {
+   "term": "No-contact order",
+   "definition": "An order that prohibits the restrained person from contacting the protected person by any means, including phone, text, email, social media, third parties or in person."
+  },
+  {
+   "term": "Economic abuse",
+   "definition": "Controlling or withholding financial resources, employment opportunities or access to money."
+  },
+  {
+   "term": "Digital abuse",
+   "definition": "Using technology to track, harass or manipulate a victim, including surveillance or threats online."
+  },
+  {
+   "term": "Supervised visitation",
+   "definition": "Visitation that takes place in the presence of a third party, such as a social worker or a family member, to keep the child safe."
+  },
+  {
+   "term": "Guardianship",
+   "definition": "A legal arrangement that lets someone (such as a grandparent) care for a child day to day; it may not include full decision-making power and can be temporary or long-term."
+  },
+  {
+   "term": "Best interests of the child",
+   "definition": "The standard courts use in custody, visitation and child welfare decisions, focused on the child's safety, stability and emotional and physical well-being."
+  },
+  {
+   "term": "Traditional surrogacy",
+   "definition": "Surrogacy in which the surrogate is inseminated and is the child's biological mother."
+  },
+  {
+   "term": "Gestational surrogacy",
+   "definition": "Surrogacy in which the surrogate carries an embryo created by IVF and is not genetically related to the child."
+  },
+  {
+   "term": "Pre-birth order",
+   "definition": "A court order or judgment, available in some jurisdictions including California, that confirms the intended parents' parentage before the child is born."
+  },
+  {
+   "term": "Common-law marriage",
+   "definition": "A marriage recognized in some states from cohabitation and holding out as married, without a license. California does not create them but recognizes one validly formed elsewhere."
+  },
+  {
+   "term": "Cohabitation agreement",
+   "definition": "A contract between unmarried partners setting out property, support, inheritance and asset division if they separate or one dies."
+  },
+  {
+   "term": "Domestic partnership",
+   "definition": "A government-registered relationship between two people who share a domestic life without marriage, giving formal legal rights that vary by jurisdiction."
+  },
+  {
+   "term": "Status offense",
+   "definition": "Conduct that is illegal only because of the person's age, such as truancy, underage drinking or running away."
+  },
+  {
+   "term": "Diversion program",
+   "definition": "An alternative to formal prosecution in which a minor completes counseling, education or community service."
+  },
+  {
+   "term": "Mandatory reporter",
+   "definition": "A professional, such as a teacher, doctor or social worker, who is legally required to report suspected child abuse or neglect."
+  },
+  {
+   "term": "Parens patriae",
+   "definition": "The government's role as guardian of those who cannot protect themselves, the basis for state intervention in child welfare cases."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Family Law - Training Day 4",
+   "text": "Title slide: 'Family Law, Training Day 4' with the Legal Support Help logo, beside a photo of wooden family figures, scales of justice and a gavel."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: provide Legal Assistants with knowledge of ethical challenges, specialized legal issues, and the effects of societal and technological changes on family law, while emphasizing their vital role in supporting attorneys and managing cases effectively. Photo of hands sheltering a paper family."
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Agenda: Domestic Violence and Protective Orders; Grandparents' Rights; Surrogacy and Reproductive Law; Cohabitation and Domestic Partnerships; Juvenile Law and Child Welfare."
+  },
+  {
+   "n": 4,
+   "title": "Domestic Violence and Protective Orders: Definition",
+   "text": "Domestic violence is a serious concern, and protective orders are essential for the safety of victims. Both victims and legal professionals need to understand how to obtain and enforce these orders. The legal system offers vital support through protective orders and other remedies, helping individuals escape abuse."
+  },
+  {
+   "n": 5,
+   "title": "Understanding Domestic Violence (1)",
+   "text": "Physical abuse: hitting, slapping, choking, or any other form of physical harm used to assert control. Emotional and psychological abuse: behaviors designed to manipulate or belittle the victim, such as humiliation, constant criticism, isolation, or gaslighting. Sexual abuse: forcing or coercing sexual activity without consent."
+  },
+  {
+   "n": 6,
+   "title": "Understanding Domestic Violence (2)",
+   "text": "Economic abuse: controlling or withholding financial resources, employment opportunities, or access to money. Digital abuse: using technology to track, harass, or manipulate the victim, including surveillance or threatening behavior online."
+  },
+  {
+   "n": 7,
+   "title": "Protective Orders (Restraining Orders): EPO and TRO",
+   "text": "Emergency Protective Orders (EPO): temporary orders issued immediately to provide protection. In California an EPO lasts up to 5 court days or 7 calendar days (whichever comes first). Temporary Restraining Orders (TRO): issued by the court for a short period, usually lasting a few weeks until the next court date; designed to provide immediate relief to victims."
+  },
+  {
+   "n": 8,
+   "title": "Protective Orders (Restraining Orders): Longer-Term and No-Contact Orders",
+   "text": "Permanent Restraining Orders: issued after a court hearing. In California these orders can last up to 5 years and can be renewed. No Contact Orders: an order that prohibits the abuser from contacting the victim in any form, whether by phone, email, or in person."
+  },
+  {
+   "n": 9,
+   "title": "Process of Obtaining a Protective Order (1)",
+   "text": "Filing a petition: victims seeking protection must file a petition with the court, explaining why they are at risk and describing the abuse they have experienced. Court hearing: a judge reviews the evidence (testimony, medical records, photos, or police reports) and decides whether to issue a temporary or permanent order."
+  },
+  {
+   "n": 10,
+   "title": "Process of Obtaining a Protective Order (2)",
+   "text": "Evidence of abuse: victims may need documentation such as police reports, witness statements, photographs of injuries, or medical records to support their case. Safety plan: a judge may include provisions for the victim's immediate safety, including removing the abuser from the home or ordering them to stay a certain distance away."
+  },
+  {
+   "n": 11,
+   "title": "Legal Remedies for Domestic Violence Victims (1)",
+   "text": "Eviction of the abuser: a protective order may require the abuser to vacate the shared residence, giving the victim a safe place to live. Custody and visitation: where children are involved, protective orders may also affect custody and visitation; the victim may be awarded sole custody, or supervised visitation may be ordered for the abuser."
+  },
+  {
+   "n": 12,
+   "title": "Legal Remedies for Domestic Violence Victims (2)",
+   "text": "Property and financial protection: the court may order the abuser not to sell or damage property, or may address financial issues such as spousal or child support. No contact or communication: a judge may order the abuser not to contact the victim by any means, including phone, text, social media, or third parties. Example: DVRO - Domestic Violence Restraining Order."
+  },
+  {
+   "n": 13,
+   "title": "Enforcement of Protective Orders",
+   "text": "Law enforcement involvement: protective orders are enforceable by law enforcement agencies; if the abuser violates the order, they can be arrested and face criminal charges. Consequences for violating protective orders: arrest, fines, jail time, or additional criminal charges, depending on the severity of the violation."
+  },
+  {
+   "n": 14,
+   "title": "Impact on Custody and Visitation",
+   "text": "Child custody: when domestic violence is involved, courts prioritize the child's safety. In California, abuse in the past 5 years creates a presumption against custody for the abuser (Fam. Code 3044). Visits may be supervised or denied. Supervised visitation: where visitation is allowed, it may be supervised by a third party (such as a social worker or a family member) to ensure the child's safety."
+  },
+  {
+   "n": 15,
+   "title": "Legal Consequences for Perpetrators",
+   "text": "Criminal prosecution: besides protective orders, the abuser may face criminal charges for assault, battery, or other crimes associated with domestic violence. Civil penalties: victims may file civil suits for damages, including medical costs, lost wages, or emotional distress. Criminal conviction: a domestic violence conviction can lead to a permanent criminal record affecting employment, housing, and other aspects of the abuser's life."
+  },
+  {
+   "n": 16,
+   "title": "Resources for Victims of Domestic Violence (1)",
+   "text": "Shelters and support services: domestic violence shelters offer a safe space for victims and their children to escape abusive situations; many also provide counseling and legal assistance. Hotlines and advocacy: national and local hotlines provide confidential support, safety-planning information, and resources."
+  },
+  {
+   "n": 17,
+   "title": "Resources for Victims of Domestic Violence (2)",
+   "text": "Legal aid: many organizations provide free or low-cost legal help to victims seeking protective orders or dealing with divorce and custody issues. Therapy and counseling: therapy can help victims cope with the trauma of abuse and begin rebuilding their lives."
+  },
+  {
+   "n": 18,
+   "title": "Grandparents' Rights: Definition",
+   "text": "Grandparents' rights are legal entitlements concerning custody, visitation, or guardianship of grandchildren, often arising when parents are unable to care for them because of divorce, separation, or death. In some areas, grandparents can petition the court for such rights."
+  },
+  {
+   "n": 19,
+   "title": "Grandparents' Rights to Visitation: General Principles",
+   "text": "In many cases, grandparents seek visitation rights when they have been denied contact with their grandchildren, especially during or after a divorce or family dispute."
+  },
+  {
+   "n": 20,
+   "title": "Grandparents' Rights to Visitation: Court-Ordered Visitation",
+   "text": "Grandparents can petition for visitation if they believe it benefits their grandchildren's well-being, with courts prioritizing the child's best interests in these decisions."
+  },
+  {
+   "n": 21,
+   "title": "Grandparents' Rights to Visitation: Factors Considered by Courts",
+   "text": "When deciding on visitation, courts consider: the grandparent-child relationship; the parents' fitness to care for the child; potential emotional and psychological impacts on the child; and the child's wishes if the child is old enough to express them."
+  },
+  {
+   "n": 22,
+   "title": "Grandparents' Rights to Custody and Guardianship: Definition",
+   "text": "Grandparents may seek custody or guardianship of grandchildren when parents cannot provide a safe environment because of issues such as substance abuse, mental health problems, or neglect."
+  },
+  {
+   "n": 23,
+   "title": "Grandparents' Rights to Custody and Guardianship: Custody",
+   "text": "Legal custody involves decision-making rights about a child's upbringing, such as education and healthcare. Grandparents can seek custody if the parents are considered unfit or unable to provide care."
+  },
+  {
+   "n": 24,
+   "title": "Grandparents' Rights to Custody and Guardianship: Guardianship",
+   "text": "Guardianship allows grandparents to care for a child day to day but may not include full decision-making powers like custody. It can be temporary or long-term depending on the circumstances."
+  },
+  {
+   "n": 25,
+   "title": "When Can Grandparents Seek Custody or Visitation? Divorce or Separation",
+   "text": "Grandparents can seek visitation rights if their child is divorcing or separating, especially to prevent family alienation."
+  },
+  {
+   "n": 26,
+   "title": "When Can Grandparents Seek Custody or Visitation? Death of a Parent",
+   "text": "If a parent dies, grandparents may pursue custody or visitation to maintain a relationship with the child if it is in the child's best interest."
+  },
+  {
+   "n": 27,
+   "title": "When Can Grandparents Seek Custody or Visitation? Unfit Parents",
+   "text": "If a parent is deemed unfit because of substance abuse, neglect, or domestic violence, grandparents may seek custody or guardianship."
+  },
+  {
+   "n": 28,
+   "title": "When Can Grandparents Seek Custody or Visitation? Parental Consent",
+   "text": "In certain situations grandparents can obtain custody or visitation if the parents agree, particularly when parents are open to sharing responsibilities or the grandparents have been primary caregivers."
+  },
+  {
+   "n": 29,
+   "title": "Legal Process for Grandparents Seeking Rights: Petitioning the Court",
+   "text": "Grandparents must file a family court petition for visitation, custody, or guardianship. The court reviews the case and may hold a hearing where grandparents and parents present evidence and arguments."
+  },
+  {
+   "n": 30,
+   "title": "Legal Process for Grandparents Seeking Rights: Best Interests of the Child",
+   "text": "Courts generally prioritize the child's best interests, meaning the child's emotional and physical well-being is at the center of the decision."
+  },
+  {
+   "n": 31,
+   "title": "Legal Process for Grandparents Seeking Rights: Burden of Proof",
+   "text": "In California, grandparents must show an existing bond with the child, and that the child's best interest in visits outweighs the parents' right to decide. If both parents object, visits are presumed not to be in the child's best interest (Fam. Code 3104)."
+  },
+  {
+   "n": 32,
+   "title": "Legal Limitations on Grandparents' Rights: State Laws Vary",
+   "text": "State laws vary: grandparents' rights differ significantly between states and countries. Some states have strong laws supporting grandparents' rights, while others place more restrictions on them."
+  },
+  {
+   "n": 33,
+   "title": "Legal Limitations on Grandparents' Rights: Parental Rights Overlap",
+   "text": "Parental rights overlap: in many cases parents have the primary right to decide who can have contact with their children, and grandparents' rights can be limited if they conflict with the parents' wishes."
+  },
+  {
+   "n": 34,
+   "title": "Legal Limitations on Grandparents' Rights: Parental Consent Is Key",
+   "text": "Parental consent is key: in most cases grandparents cannot force visitation or custody if the parents object, unless there are exceptional circumstances such as abuse or neglect."
+  },
+  {
+   "n": 35,
+   "title": "How Courts Determine Grandparents' Rights: The Child's Best Interests",
+   "text": "The child's best interests: the child's well-being is the top priority in any legal decision. Courts evaluate the nature of the grandparent-child relationship and the potential impact of granting or denying the request."
+  },
+  {
+   "n": 36,
+   "title": "How Courts Determine Grandparents' Rights: Parental Wishes",
+   "text": "Parental wishes: courts often respect the wishes of fit parents unless there is evidence that the parents' decisions harm the child's well-being."
+  },
+  {
+   "n": 37,
+   "title": "How Courts Determine Grandparents' Rights: Child's Wishes",
+   "text": "Child's wishes: if the child is old enough, the court may also consider the child's preferences about visitation or living arrangements."
+  },
+  {
+   "n": 38,
+   "title": "How Courts Determine Grandparents' Rights: History of Abuse or Neglect",
+   "text": "History of abuse or neglect: if a grandparent has been involved in any form of abuse or neglect, it can significantly hurt their ability to obtain custody or visitation."
+  },
+  {
+   "n": 39,
+   "title": "Legal Consequences for Violating Grandparents' Rights: Contempt of Court",
+   "text": "Contempt of court: if a parent violates a court-ordered visitation schedule or prevents grandparents from seeing their grandchildren, the parent may be held in contempt of court."
+  },
+  {
+   "n": 40,
+   "title": "Legal Consequences for Violating Grandparents' Rights: Modification of Orders",
+   "text": "Modification of orders: grandparents may ask to modify visitation or custody orders if circumstances change or the parent's behavior changes in a way that harms the child."
+  },
+  {
+   "n": 41,
+   "title": "Practical Considerations: Family Dynamics",
+   "text": "Family dynamics: disputes between grandparents and parents can be highly emotional. Keeping the focus on the child's well-being can help resolve conflicts more effectively."
+  },
+  {
+   "n": 42,
+   "title": "Surrogacy and Reproductive Law: Definition",
+   "text": "Surrogacy and reproductive law covers the legal side of assisted reproductive technologies (ART), such as surrogacy agreements and sperm or egg donation. These laws address complex issues about the rights of intended parents, surrogates, donors, and children born through these methods."
+  },
+  {
+   "n": 43,
+   "title": "Types of Surrogacy",
+   "text": "Traditional surrogacy: the surrogate is inseminated with sperm from the intended father or a donor, making her the biological mother; after birth she usually gives up parental rights to the intended parents. It is less common because of the legal and emotional complexities of her genetic link. Gestational surrogacy: the surrogate carries an embryo created through IVF using the eggs and sperm of the intended parents or donors, so she is not biologically related to the child. It is more common today because it separates the surrogate's genetic link from the child."
+  },
+  {
+   "n": 44,
+   "title": "Legal Framework of Surrogacy: Surrogacy Contracts",
+   "text": "Surrogacy contracts are legally binding agreements between surrogates and intended parents covering compensation, medical procedures, and parental rights and responsibilities. These contracts clarify expectations for all parties. In California, gestational carrier agreements must follow Family Code 7962: separate lawyers, notarized signatures, and signing before any embryo transfer."
+  },
+  {
+   "n": 45,
+   "title": "Legal Framework of Surrogacy: Parental Rights",
+   "text": "Parental rights can be complex, especially for intended parents in gestational surrogacy. Legal recognition often requires a process, such as obtaining a pre-birth order in some jurisdictions, to confirm rights before the child's birth."
+  },
+  {
+   "n": 46,
+   "title": "Legal Framework of Surrogacy: Compensation and Ethics",
+   "text": "Compensation and ethical issues in surrogacy vary by jurisdiction. Some allow commercial surrogacy; others permit only altruistic surrogacy. Ethical debates focus on exploitation and consent."
+  },
+  {
+   "n": 47,
+   "title": "Legal Issues and Challenges in Surrogacy: International Surrogacy",
+   "text": "International surrogacy can create legal issues about citizenship, parental rights, and recognition of agreements. Intended parents may have trouble bringing a child home if their country does not recognize a surrogacy agreement made in another jurisdiction."
+  },
+  {
+   "n": 48,
+   "title": "Legal Issues and Challenges in Surrogacy: Parentage and Birth Certificates",
+   "text": "Parentage and birth certificates: after birth, intended parents must establish legal parentage, which may require a court order or an amended birth certificate. In some jurisdictions the surrogate's name may first appear on the birth certificate, and the intended parents must petition the court to amend it."
+  },
+  {
+   "n": 49,
+   "title": "Legal Issues and Challenges in Surrogacy: Disputes",
+   "text": "Disputes between intended parents and surrogates: conflicts may arise during pregnancy, such as disagreements over medical procedures, the surrogate's health, or changes in the intended parents' circumstances. Disputes can also arise if one party refuses to follow the terms of the surrogacy contract."
+  },
+  {
+   "n": 50,
+   "title": "Rights and Responsibilities of Surrogates: Medical Care",
+   "text": "Medical care: surrogates receive medical care during pregnancy, typically funded by the intended parents. Their health and well-being are crucial, and surrogacy agreements often cover insurance and treatment."
+  },
+  {
+   "n": 51,
+   "title": "Rights and Responsibilities of Surrogates: Compensation",
+   "text": "Compensation: surrogates in commercial surrogacy are paid, while in altruistic surrogacy they are reimbursed only for medical expenses. Compensation varies by jurisdiction and the complexity of the arrangement."
+  },
+  {
+   "n": 52,
+   "title": "Rights and Responsibilities of Surrogates: Psychological Support",
+   "text": "Psychological support: many surrogacy agreements require counseling for the surrogate, the intended parents, and sometimes the child after birth, to address emotional and psychological issues arising from the arrangement."
+  },
+  {
+   "n": 53,
+   "title": "Legal Considerations for Intended Parents: Establishing Parental Rights",
+   "text": "Establishing parental rights: intended parents must legally establish their rights to the child. This may require a court order, especially in gestational surrogacy. Courts may review whether the surrogacy agreement was made voluntarily and in good faith."
+  },
+  {
+   "n": 54,
+   "title": "Legal Considerations for Intended Parents: Rights of Donors",
+   "text": "Rights of donors: the rights of egg and sperm donors in surrogacy agreements must be clearly defined. Typically donors give up their rights to the child after donation and the intended parents are recognized as the legal parents, but laws on donor anonymity and parental rights differ by jurisdiction."
+  },
+  {
+   "n": 55,
+   "title": "Legal Considerations for Intended Parents: Insurance and Health Coverage",
+   "text": "Insurance and health coverage: intended parents typically need health insurance for the surrogate covering pregnancy-related complications. Some regions have specific insurance requirements for surrogacy to ensure complete medical care for the surrogate."
+  },
+  {
+   "n": 56,
+   "title": "Ethical and Social Implications: Exploitation Concerns",
+   "text": "Exploitation concerns: a main ethical concern, especially in commercial surrogacy, is the possible exploitation of economically disadvantaged women who may not fully understand the emotional, physical, and psychological consequences of surrogacy."
+  },
+  {
+   "n": 57,
+   "title": "Ethical and Social Implications: Impact on the Child",
+   "text": "Impact on the child: there are concerns about the long-term psychological effects on children born through surrogacy, particularly about identity and their relationship with the surrogate. Raising the child in a loving, supportive environment is a priority for both the surrogate and the intended parents."
+  },
+  {
+   "n": 58,
+   "title": "Ethical and Social Implications: Surrogacy and Family Dynamics",
+   "text": "Surrogacy and family dynamics: surrogacy can have a significant emotional impact on the surrogate's family, the intended parents' families, and the child. Clear expectations and open communication help reduce relational stress."
+  },
+  {
+   "n": 59,
+   "title": "Reproductive Law and Other ART: In Vitro Fertilization (IVF)",
+   "text": "In vitro fertilization (IVF): a common reproductive method linked to legal issues such as egg and sperm donation rules, embryo storage, and parental rights over embryos created outside the womb."
+  },
+  {
+   "n": 60,
+   "title": "Reproductive Law and Other ART: Egg and Sperm Donation",
+   "text": "Egg and sperm donation: involves legal questions about donor rights and intended parents, with differences by jurisdiction in compensation and in the donor's legal status toward the child."
+  },
+  {
+   "n": 61,
+   "title": "Reproductive Law and Other ART: Embryo Disposition",
+   "text": "Embryo disposition: questions about unused embryos arise after IVF, requiring intended parents to decide on storage, donation for research, or destruction."
+  },
+  {
+   "n": 62,
+   "title": "Cohabitation and Domestic Partnerships: Definition",
+   "text": "Cohabitation and domestic partnerships are legal relationships that give rights to couples living together without marriage. Their importance has grown with changing views of family. Rights differ by jurisdiction and often cover property, healthcare, inheritance, and other matters related to marriage."
+  },
+  {
+   "n": 63,
+   "title": "Cohabitation: Common-Law Marriage",
+   "text": "In some states, couples who live together and present themselves as married may have a 'common-law marriage' with rights similar to formally married couples. California does not create common-law marriages: a license and solemnization are required (Fam. Code 300). It does recognize one validly formed in another state (Fam. Code 308)."
+  },
+  {
+   "n": 64,
+   "title": "Cohabitation: Cohabitation Agreements",
+   "text": "Cohabiting couples can make a cohabitation agreement setting out their rights and responsibilities on breakup, death, and other significant events, covering property ownership, financial support, inheritance, and division of assets."
+  },
+  {
+   "n": 65,
+   "title": "Domestic Partnerships: Definition",
+   "text": "Domestic partnerships are legal relationships in which two people live together and share a domestic life without marriage. They are recognized in many jurisdictions, especially for same-sex couples but also for opposite-sex couples."
+  },
+  {
+   "n": 66,
+   "title": "Differences Between Cohabitation, Domestic Partnerships, and Marriage: Cohabitation",
+   "text": "Cohabitation: couples live together without a formal legal process and often lack the legal protections of married couples or domestic partners. Their rights usually depend on individual negotiation or a cohabitation agreement."
+  },
+  {
+   "n": 67,
+   "title": "Differences Between Cohabitation, Domestic Partnerships, and Marriage: Domestic Partnerships",
+   "text": "Domestic partnerships require government registration and provide formal legal rights in inheritance, healthcare, and tax benefits. Recognition varies by jurisdiction and is not universal."
+  },
+  {
+   "n": 68,
+   "title": "Differences Between Cohabitation, Domestic Partnerships, and Marriage: Marriage",
+   "text": "Marriage is a legally recognized union with specific rights and duties, such as property division, spousal support, inheritance, and tax benefits. It differs from domestic partnership and cohabitation because it is recognized at both state and federal levels, giving automatic legal protections."
+  },
+  {
+   "n": 69,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Property Rights",
+   "text": "Property rights: in many places cohabiting couples may be entitled to property rights or division of assets if they separate, but this often depends on the length of cohabitation and whether they have a cohabitation agreement."
+  },
+  {
+   "n": 70,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Children and Custody",
+   "text": "Children and custody: cohabiting couples may have rights to custody, visitation, and child support, especially if both are listed as parents on the birth certificate. Unmarried parents may need to take extra steps to establish parental rights."
+  },
+  {
+   "n": 71,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Support Obligations",
+   "text": "Support obligations: unlike married couples, cohabiting partners may not have automatic spousal support (alimony) obligations, but they may have duties related to shared expenses or support of dependent children."
+  },
+  {
+   "n": 72,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Healthcare and Benefits",
+   "text": "Healthcare and benefits: many employers offer healthcare benefits to domestic partners as they do for spouses. Domestic partners may also have the right to visit each other in hospital or make medical decisions if one partner is incapacitated."
+  },
+  {
+   "n": 73,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Taxes",
+   "text": "Taxes: in California, registered domestic partners file state tax returns using the married/RDP statuses. On federal returns they cannot file jointly: RDPs are not married for federal tax purposes."
+  },
+  {
+   "n": 74,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Social Security and Pensions",
+   "text": "Social Security and pensions: some jurisdictions extend Social Security benefits and pension rights to domestic partners, especially in states or countries with marriage equality laws."
+  },
+  {
+   "n": 75,
+   "title": "Rights and Responsibilities of Cohabiting Couples: Inheritance Rights",
+   "text": "Inheritance rights: domestic partners often have inheritance rights under the law, but extra steps may be needed so the surviving partner is legally recognized. A will or estate plan can be crucial to make sure the surviving partner receives assets."
+  },
+  {
+   "n": 76,
+   "title": "Termination of Cohabitation and Domestic Partnerships: Ending Cohabitation",
+   "text": "Ending cohabitation: if a cohabiting couple separates, division of property and assets depends on the terms of any agreement they made. Without a formal agreement, dividing assets may be harder and could involve litigation."
+  },
+  {
+   "n": 77,
+   "title": "Termination of Cohabitation and Domestic Partnerships: Dissolution of Domestic Partnerships",
+   "text": "Dissolution of domestic partnerships: usually a legal process that may involve a court proceeding, often similar to divorce, including property division, support obligations, and child custody decisions if applicable."
+  },
+  {
+   "n": 78,
+   "title": "Legal and Social Considerations: Cultural and Social Views",
+   "text": "Cultural and social views: recognition of domestic partnerships and cohabitation varies widely between cultures and legal systems. Some societies are more accepting of non-marital relationships, while others still see marriage as the preferred form of union."
+  },
+  {
+   "n": 79,
+   "title": "Legal and Social Considerations: Legal Risks for Cohabiting Couples",
+   "text": "Legal risks for cohabiting couples: cohabiting couples may face legal challenges that married couples do not. For example, inheritance laws in some places may not automatically pass property or assets to an unmarried partner unless a will says so."
+  },
+  {
+   "n": 80,
+   "title": "Legal and Social Considerations: Expanding Legal Recognition",
+   "text": "Expanding legal recognition: many jurisdictions are expanding legal recognition of domestic partnerships and cohabitation agreements to give more protection to couples who live together without marrying."
+  },
+  {
+   "n": 81,
+   "title": "Juvenile Law: Definition",
+   "text": "Juvenile law mainly addresses issues involving minors (typically under 18), including juvenile delinquency, status offenses, and dependency cases."
+  },
+  {
+   "n": 82,
+   "title": "Juvenile Law: 1. Juvenile Delinquency",
+   "text": "Juvenile delinquency refers to crimes or offenses committed by minors. The focus is on rehabilitation rather than punishment, recognizing the potential for behavioral reform."
+  },
+  {
+   "n": 83,
+   "title": "Juvenile Law: 1. Juvenile Delinquency - Common Legal Proceedings",
+   "text": "Common legal proceedings: diversion programs avoid formal prosecution by placing the minor in counseling, education, or community service. Juvenile court handles cases with a rehabilitative approach, often imposing probation, counseling, or placement in juvenile facilities."
+  },
+  {
+   "n": 84,
+   "title": "Juvenile Law: 2. Status Offenses",
+   "text": "Status offenses are non-criminal behaviors that are illegal only because of the offender's age (for example truancy, underage drinking, running away)."
+  },
+  {
+   "n": 85,
+   "title": "Juvenile Law: 2. Status Offenses - Interventions",
+   "text": "Status offenses are typically addressed with interventions such as family counseling or educational programs."
+  },
+  {
+   "n": 86,
+   "title": "Juvenile Law: 3. Parental and Guardian Responsibilities",
+   "text": "Parents may be held accountable for their child's actions, for example through fines or mandated parenting programs."
+  },
+  {
+   "n": 87,
+   "title": "Juvenile Law: 3. Parental and Guardian Responsibilities - Family Interventions",
+   "text": "Courts may order family-based interventions to address underlying issues."
+  },
+  {
+   "n": 88,
+   "title": "Juvenile Law: Child Welfare",
+   "text": "Child welfare includes the systems and laws that protect children from abuse and neglect, providing services to support families and keep children safe."
+  },
+  {
+   "n": 89,
+   "title": "Juvenile Law: 1. Child Abuse and Neglect",
+   "text": "Abuse: physical, emotional, or sexual harm to a child. Neglect: failure to provide basic needs such as food, shelter, and care. Mandatory reporters: professionals legally required to report suspected abuse or neglect."
+  },
+  {
+   "n": 90,
+   "title": "Juvenile Law: 2. Child Protective Services (CPS)",
+   "text": "CPS investigates reports of abuse or neglect and intervenes as needed. Actions include providing family support services, placing children in foster care or with relatives, and pursuing legal action to terminate parental rights if necessary."
+  },
+  {
+   "n": 91,
+   "title": "Juvenile Law: 3. Foster Care System",
+   "text": "Foster care provides temporary homes for children who cannot remain with their families because of safety concerns. It prioritizes reunification with biological families when possible, with adoption as a secondary option."
+  },
+  {
+   "n": 92,
+   "title": "Juvenile Law: 4. Court Involvement in Child Welfare",
+   "text": "Dependency hearings determine whether a child should be removed from the home. Termination of parental rights occurs if a parent is deemed unfit, allowing the child to be placed for adoption. The best interests of the child standard guides court decisions, prioritizing the child's safety, stability, and emotional needs."
+  },
+  {
+   "n": 93,
+   "title": "Legal Considerations: 1. Rights of Minors",
+   "text": "Rights of minors: the right to legal representation in juvenile and dependency proceedings; the right to be heard in court (for example in custody disputes or abuse cases); and confidentiality protections for juvenile records."
+  },
+  {
+   "n": 94,
+   "title": "Legal Considerations: 2. Parental Rights",
+   "text": "Parents have a constitutional right to raise their children, but these rights are not absolute. Courts may intervene if the child's welfare is at risk."
+  },
+  {
+   "n": 95,
+   "title": "Legal Considerations: 3. Role of the Government",
+   "text": "The government acts as 'parens patriae' (guardian of those unable to protect themselves) in child welfare cases. Agencies like CPS have authority to investigate and intervene in cases of suspected abuse or neglect."
+  },
+  {
+   "n": 96,
+   "title": "Challenges in Juvenile Law and Child Welfare: Disparities",
+   "text": "Disparities: socioeconomic and racial disparities can affect outcomes in juvenile and child welfare cases."
+  },
+  {
+   "n": 97,
+   "title": "Challenges in Juvenile Law and Child Welfare: Balancing Rights",
+   "text": "Balancing rights: ensuring the child's best interests while respecting parental autonomy can be complex."
+  },
+  {
+   "n": 98,
+   "title": "Reforms and Recommendations (1)",
+   "text": "Focus on prevention: expand early intervention programs to support at-risk families; provide parenting education and mental health services. Improve access to resources: ensure families have access to housing, healthcare, and education to reduce instances of neglect."
+  },
+  {
+   "n": 99,
+   "title": "Reforms and Recommendations (2)",
+   "text": "Rehabilitative approaches: strengthen juvenile justice systems to prioritize alternatives to incarceration, such as restorative justice programs. Strengthen collaboration: foster cooperation among schools, social services, and legal systems to address children's needs comprehensively."
+  },
+  {
+   "n": 100,
+   "title": "Conclusion",
+   "text": "Juvenile law and child welfare systems protect children's rights by addressing abuse, neglect, and delinquency. They emphasize rehabilitation and family support for minors' safety. Continuous reforms are needed to address systemic disparities, improve access to resources, and strengthen preventive measures."
+  },
+  {
+   "n": 101,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help logo and a photo of wooden family figures, scales of justice and a gavel."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    7
+   ],
+   "kind": "Clarification",
+   "title": "California EPOs last up to 5 court days or 7 calendar days",
+   "text": "The slide said an EPO is 'typically valid for a few days until a full hearing'. In California an Emergency Protective Order (form EPO-001) expires at whichever comes first: close of court business on the fifth court day, or the seventh calendar day after it is issued. It does not last until a hearing: the protected person must ask the court for a temporary restraining order before it expires. The slide now gives the California limit.",
+   "sources": [
+    {
+     "label": "Judicial Council of California: Emergency Protective Order bench guide (Duration of EPOs)",
+     "url": "https://courts.ca.gov/system/files/2024-10/emergency-protective-order-bench-guide.pdf"
+    }
+   ]
+  },
+  {
+   "slides": [
+    8
+   ],
+   "kind": "Clarification",
+   "title": "'Permanent' orders are orders after hearing: up to 5 years, renewable",
+   "text": "California does not issue open-ended 'permanent' orders at the first hearing. A domestic violence restraining order after hearing can last up to 5 years. The protected person can ask to renew it (form DV-700) before it expires, for 5 or more years or permanently, without proving new abuse. The slide text now states the California duration.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Domestic violence restraining orders",
+     "url": "https://selfhelp.courts.ca.gov/DV-restraining-order"
+    },
+    {
+     "label": "California Courts Self-Help: Ask to renew a restraining order",
+     "url": "https://selfhelp.courts.ca.gov/renew-DV-restraining-order"
+    }
+   ]
+  },
+  {
+   "slides": [
+    12
+   ],
+   "kind": "Slide error",
+   "title": "'DODRI - Domestic Relations Injuction' is not a California order",
+   "text": "The example misspelled 'Injunction' and named an order ('DODRI') that California does not use. The California order that bars contact and can include move-out, custody, support and property orders is the Domestic Violence Restraining Order (DVRO), requested on form DV-100. The example now reads 'DVRO - Domestic Violence Restraining Order'.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Domestic violence restraining orders",
+     "url": "https://selfhelp.courts.ca.gov/DV-restraining-order"
+    }
+   ]
+  },
+  {
+   "slides": [
+    14
+   ],
+   "kind": "Clarification",
+   "title": "Family Code 3044 presumption against custody for an abuser",
+   "text": "California goes further than the slide's general statement. When a court finds that a parent seeking custody committed domestic violence against the other parent, the child or the child's siblings within the previous five years, there is a rebuttable presumption that giving that parent sole or joint legal or physical custody is detrimental to the child (Fam. Code 3044). The parent can rebut it only by a preponderance of the evidence, using the factors in the statute. The slide now mentions the presumption.",
+   "sources": [
+    {
+     "label": "Superior Court of Los Angeles County: Domestic Violence and Child Custody (Family Code 3044)",
+     "url": "https://www.lacourt.ca.gov/fcs/pdf/DVandChildCustody.pdf"
+    },
+    {
+     "label": "Superior Court of Solano County: Family Code section 3044",
+     "url": "https://solano.courts.ca.gov/system/files/3044_english.pdf"
+    }
+   ]
+  },
+  {
+   "slides": [
+    31
+   ],
+   "kind": "Clarification",
+   "title": "California's grandparent visitation test (Fam. Code 3104)",
+   "text": "The slide said grandparents 'in some areas' must show visits benefit the child. California sets a specific test: the judge can order reasonable visitation only if there is an existing bond between grandparent and grandchild, and the child's best interest in the visits outweighs the parents' right to make decisions. If the parents are married and live together, grandparents generally cannot file at all, unless an exception applies (for example the parents live apart, a parent joins the petition, or a stepparent adopted the child). If both parents agree the grandparent should not visit, there is a rebuttable presumption that visits are not in the child's best interest. The slide now states the California rule.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Grandparent visitation in California",
+     "url": "https://selfhelp.courts.ca.gov/grandparent-visitation"
+    }
+   ]
+  },
+  {
+   "slides": [
+    44
+   ],
+   "kind": "Clarification",
+   "title": "California requirements for gestational carrier agreements",
+   "text": "California enforces gestational carrier agreements that meet Family Code 7962: the surrogate and the intended parents must each have separate, independent lawyers; the agreement must be signed by all parties and notarized; and no embryo transfer (or injectable medication for it) may begin until it is fully signed. The parties can then ask the court for a judgment of parentage before or after birth, lodging the agreement with the court (Cal. Rules of Court, rule 5.78). The slide now notes these California requirements.",
+   "sources": [
+    {
+     "label": "California Rules of Court, rule 5.78 (gestational carrier agreements)",
+     "url": "https://courts.ca.gov/cms/rules/index/five/rule5_78"
+    },
+    {
+     "label": "Cal. Family Code 7962 (California Public Law)",
+     "url": "https://california.public.law/codes/family_code_section_7962"
+    }
+   ]
+  },
+  {
+   "slides": [
+    63
+   ],
+   "kind": "Clarification",
+   "title": "California does not recognize common-law marriages formed in California",
+   "text": "The slide describes common-law marriage without saying that California does not allow it. In California, consent alone does not create a marriage: it must be followed by a license and solemnization (Fam. Code 300). However long a couple lives together, they are not married. California does recognize a common-law marriage validly formed in a state that allows them (Fam. Code 308). The slide now says so.",
+   "sources": [
+    {
+     "label": "Cal. Family Code 300 (California Public Law)",
+     "url": "https://california.public.law/codes/family_code_section_300"
+    },
+    {
+     "label": "Cal. Family Code 308 (California Public Law)",
+     "url": "https://california.public.law/codes/family_code_section_308"
+    }
+   ]
+  },
+  {
+   "slides": [
+    73
+   ],
+   "kind": "Clarification",
+   "title": "Domestic partners can file jointly on state returns only, not federal",
+   "text": "The slide suggested domestic partners may file joint tax returns. That is true only for state returns: California registered domestic partners must use the married/RDP filing statuses on their California return. For federal taxes, RDPs are not married and must file as single or head of household. The slide now states both rules.",
+   "sources": [
+    {
+     "label": "IRS Publication 555, Community Property (registered domestic partners)",
+     "url": "https://www.irs.gov/publications/p555"
+    },
+    {
+     "label": "California Franchise Tax Board: Registered domestic partner filing status",
+     "url": "https://www.ftb.ca.gov/file/personal/filing-status/registered-domestic-partner.html"
+    }
+   ]
+  },
+  {
+   "slides": [
+    98
+   ],
+   "kind": "Slide error",
+   "title": "Repeated sentence removed",
+   "text": "The first bullet repeated 'Expand early intervention programs to support at-risk families' twice. The duplicate has been removed.",
+   "sources": []
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Navarro File",
+  "role": "Family law legal assistant at Whitmore Family Law Group",
+  "caseFile": {
+   "client": "Daniela Navarro (protected party and mother), with children Mateo (15) and Lily (9); other party Marcus Hale; paternal grandmother Gloria Hale",
+   "matter": "Domestic violence restraining order with custody orders, a grandparent visitation demand, cohabitation property questions, and a juvenile truancy referral",
+   "summary": "Daniela Navarro, 36, lives in Los Angeles with her children Mateo (15) and Lily (9). She and Marcus Hale, the children's father, lived together for eight years but never married or registered as domestic partners, and they have no written agreement. Late on Saturday, November 28, 2026, Marcus shoved and choked Daniela during an argument; police arrested him and an officer obtained an Emergency Protective Order by phone. Marcus is out on bail. Marcus's mother, Gloria Hale, is now demanding to see the children, Marcus says he is Daniela's 'common-law husband' and owns half of the house titled in her name, and Mateo's school has referred him for truancy. Atty. Elena Whitmore is handling the matter. Today is Thursday, December 3, 2026. Your job is to organize the facts, calendar deadlines, prepare draft documents and flag issues for Atty. Whitmore. You do not give Daniela, Gloria or anyone else legal advice; every judgment call goes to the attorney."
+  },
+  "activities": [
+   {
+    "id": "d4a1",
+    "title": "Intake Screening and the EPO Deadline",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "brief": "Atty. Whitmore wants the intake screened and the protective order timeline confirmed before she calls Daniela at noon. Read Exhibits 1 and 2. Identify the forms of abuse Daniela describes, work out when the EPO ends, and explain which order must be requested next. Flag anything urgent; do not tell Daniela what the court will do.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Client intake notes",
+      "content": "WHITMORE FAMILY LAW GROUP - INTAKE NOTES\nClient: Daniela Navarro\nOther party: Marcus Hale (father of both children; never married; not registered domestic partners)\nResponsible attorney: Atty. Elena Whitmore\nIntake date: 12/02/2026\n\nIncident 11/28/2026, about 11:15 p.m.: Marcus shoved Daniela into a wall and put his hands around her neck for several seconds. Lily (9) saw it from the hallway. Daniela called 911; LAPD arrested Marcus.\n\nOther history Daniela reports:\n- For two years Marcus has kept her debit card and gives her a weekly 'allowance'. He made her quit a job offer in 2025.\n- He installed a location-tracking app on her phone and texts her screenshots of where she is.\n- He calls her 'worthless' in front of the children and has cut her off from her sister.\n\nEvidence available: LAPD incident report no. 26-1128-0441, photos of neck bruising (taken 11/29), urgent care record 11/29, screenshots of tracking texts."
+     },
+     {
+      "label": "Exhibit 2 - Emergency Protective Order summary",
+      "content": "EMERGENCY PROTECTIVE ORDER (EPO-001) - SUMMARY\nProtected person: Daniela Navarro; also protected: Mateo Hale (15), Lily Hale (9)\nRestrained person: Marcus Hale\nIssued: Saturday, 11/28/2026, 11:52 p.m., by judicial officer by phone at LAPD request\nOrders: no contact; stay 100 yards away; move out of 2217 Larchmont Ave.; temporary custody of children to Daniela\n\nCourt calendar note: Thursday 11/26 and Friday 11/27 were court holidays (Thanksgiving). Courts are open Monday 11/30 through Friday 12/04."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Select ALL forms of abuse described in Daniela's intake notes.",
+      "options": [
+       "Physical abuse",
+       "Economic abuse",
+       "Digital abuse",
+       "Emotional and psychological abuse",
+       "Sexual abuse"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Shoving and choking are physical abuse; keeping her debit card and stopping her from working is economic abuse; the tracking app is digital abuse; name-calling and isolating her from her sister are emotional and psychological abuse. Nothing in the notes describes sexual abuse, so do not add it.",
+      "slideRef": 6
+     },
+     {
+      "type": "mc",
+      "prompt": "The EPO was issued on Saturday, November 28. Using the California rule, when does it expire?",
+      "options": [
+       "At the full court hearing, whenever it is scheduled",
+       "Saturday, December 5 (the seventh calendar day)",
+       "Close of court business on Friday, December 4 (the fifth court day), because that comes first",
+       "Monday, December 28, thirty days after issuance"
+      ],
+      "answer": 2,
+      "explanation": "A California EPO expires at whichever comes first: close of court business on the fifth court day, or the seventh calendar day after issuance. Court days after Saturday 11/28 are 11/30, 12/1, 12/2, 12/3 and 12/4, so it ends Friday 12/4, before the seventh calendar day (12/5). Calendar it, check it against the expiration printed on the order, and flag it as urgent for the attorney.",
+      "slideRef": 7
+     },
+     {
+      "type": "mc",
+      "prompt": "Daniela will need protection after the EPO ends. Which order does the attorney ask the court for next?",
+      "options": [
+       "A Temporary Restraining Order, which lasts until the court hearing",
+       "Another EPO from the police",
+       "A permanent order with no hearing",
+       "A juvenile diversion order"
+      ],
+      "answer": 0,
+      "explanation": "An EPO is a short emergency order. The next step is a request to the court for a temporary restraining order, which lasts a few weeks until the hearing. A longer order is decided only after the hearing.",
+      "slideRef": 7
+     },
+     {
+      "type": "mc",
+      "prompt": "Daniela asks you how long the 'real' restraining order will last if the judge grants it. What is the correct information to pass on through the attorney?",
+      "options": [
+       "It lasts forever once granted",
+       "In California, an order after hearing can last up to 5 years and can be renewed",
+       "It ends automatically after 21 days",
+       "It lasts only until Marcus's criminal case ends"
+      ],
+      "answer": 1,
+      "explanation": "An order after hearing can last up to 5 years in California and can be renewed. Note her question for Atty. Whitmore, who decides what to request and explains it to Daniela.",
+      "slideRef": 8
+     }
+    ]
+   },
+   {
+    "id": "d4a2",
+    "title": "Assembling the DVRO Request",
+    "minutes": 10,
+    "slideRefs": [
+     9,
+     10,
+     11,
+     12,
+     14
+    ],
+    "brief": "Atty. Whitmore will file Daniela's Domestic Violence Restraining Order request tomorrow morning, before the EPO expires. Use her email in Exhibit 3 to put the steps in order, identify the remedies she wants included, and pull the evidence together. You prepare drafts and exhibits; the attorney decides what is requested.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Email from Atty. Whitmore",
+      "content": "From: Elena Whitmore\nTo: Legal Assistant\nDate: 12/03/2026, 9:05 a.m.\nRe: Navarro - DVRO request\n\nWe file the DV-100 tomorrow at 8:30 a.m. Please assemble: the LAPD report, the urgent care record, the neck photos and the tracking screenshots. I want to ask for: a move-out order for 2217 Larchmont, a stay-away and no-contact order covering Daniela and both kids (including through third parties and social media), temporary sole custody to Daniela with no visits or professionally supervised visits only, an order that Marcus not sell or damage the car or furniture, and child support. Do not promise Daniela any outcome; she is anxious and keeps asking whether she will 'win'."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the steps of Daniela's protective order case in the correct order.",
+      "items": [
+       "Gather the evidence of abuse (police report, photos, medical records, screenshots)",
+       "File the petition explaining why Daniela is at risk and describing the abuse",
+       "The judge reviews the request and decides on temporary orders",
+       "Marcus is served and both sides attend the court hearing",
+       "The judge decides whether to grant an order after hearing"
+      ],
+      "explanation": "The victim supports the petition with evidence, files the petition describing the abuse, receives temporary orders, and then the court holds a hearing where the judge reviews testimony, records, photos and reports before deciding on the longer order.",
+      "slideRef": 9
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL remedies in Atty. Whitmore's email that a protective order can include.",
+      "options": [
+       "Requiring Marcus to move out of the shared residence",
+       "Custody orders and supervised or no visitation",
+       "An order not to sell or damage property",
+       "Child support",
+       "No contact through third parties or social media"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "All five are remedies covered in the deck: eviction of the abuser, custody and visitation, property and financial protection (including support), and no contact by any means, including third parties and social media.",
+      "slideRef": 12
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Whitmore asks you to note the California rule on custody when a parent has committed domestic violence. Which is correct?",
+      "options": [
+       "Courts must always order 50/50 custody",
+       "Abuse is irrelevant unless there is a criminal conviction",
+       "A finding of domestic violence within the past 5 years creates a rebuttable presumption against custody for that parent (Fam. Code 3044)",
+       "The abusive parent automatically loses all parental rights"
+      ],
+      "answer": 2,
+      "explanation": "Family Code 3044 creates a rebuttable presumption that sole or joint custody to a parent found to have committed domestic violence within the past five years is detrimental to the child. It is a presumption, not an automatic loss of rights, so the outcome is for the court and the attorney to address.",
+      "slideRef": 14
+     },
+     {
+      "type": "mc",
+      "prompt": "Daniela calls and asks, 'Will I win?' What do you do?",
+      "options": [
+       "Tell her yes, the evidence is strong",
+       "Tell her the 3044 presumption means she will get sole custody",
+       "Explain you cannot predict the outcome or give legal advice, confirm the filing time, and pass her question to Atty. Whitmore",
+       "Suggest she drop the case to avoid conflict"
+      ],
+      "answer": 2,
+      "explanation": "A legal assistant does not predict outcomes or give legal advice. Confirm logistics, reassure her that the attorney will speak with her, and route the question to Atty. Whitmore, as her email instructs.",
+      "slideRef": 11
+     }
+    ]
+   },
+   {
+    "id": "d4a3",
+    "title": "Gloria Hale's Grandparent Visitation Demand",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     28,
+     31,
+     34,
+     38
+    ],
+    "brief": "Marcus's mother, Gloria, has emailed the firm demanding to see Mateo and Lily. Read Exhibit 4 and prepare a short issues note for Atty. Whitmore: whether California lets Gloria file, what she would have to show, and what facts matter. Do not reply to Gloria with any legal opinion.",
+    "exhibits": [
+     {
+      "label": "Exhibit 4 - Email from Gloria Hale",
+      "content": "From: Gloria Hale\nTo: Whitmore Family Law Group\nDate: 12/02/2026\nSubject: My grandchildren\n\nI have picked up Mateo and Lily from school every Wednesday for six years and they stay with me every other weekend. Since Saturday Daniela will not let me see them. I am their grandmother and I have rights. If I do not hear back by Friday I will go to court. Marcus says I can bring the kids to visit him at my house, so please tell Daniela to send them this weekend.\n\nGloria Hale"
+     },
+     {
+      "label": "Exhibit 5 - File note",
+      "content": "File note 12/03/2026: Daniela and Marcus were never married. EPO (and the DVRO we are requesting) protects the children and bars Marcus from contact, including through third parties. Daniela objects to Gloria having the children while the case is pending because Marcus could see them at Gloria's house. Daniela says Gloria has never harmed the children."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Can Gloria file a grandparent visitation petition in California?",
+      "options": [
+       "No, grandparents can never file in California",
+       "Yes, the bar on filing applies when the parents are married; Daniela and Marcus were never married",
+       "Only if Daniela agrees in writing",
+       "Only after Mateo turns 18"
+      ],
+      "answer": 1,
+      "explanation": "California generally bars a grandparent visitation petition while the parents are married (with exceptions). Daniela and Marcus never married, so Gloria may file. Whether she would succeed is a different question for the attorney.",
+      "slideRef": 31
+     },
+     {
+      "type": "mc",
+      "prompt": "What would Gloria have to show to get court-ordered visitation in California?",
+      "options": [
+       "Only that she is the children's grandmother",
+       "That Daniela is an unfit parent",
+       "An existing bond with the children, and that their best interest in visits outweighs the parent's right to decide",
+       "That Marcus consents"
+      ],
+      "answer": 2,
+      "explanation": "Under Family Code 3104 the court needs a preexisting grandparent-grandchild bond and must balance the child's best interest in visits against the parent's right to make decisions. Gloria's weekly pickups and weekends are facts relevant to the bond.",
+      "slideRef": 31
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL facts from Exhibits 4 and 5 that you should highlight for Atty. Whitmore because courts consider them.",
+      "options": [
+       "Gloria's long-standing weekly pickups and weekend stays (the grandparent-child relationship)",
+       "Daniela, the custodial parent, objects to the visits",
+       "Marcus could see the children at Gloria's house despite the no-contact order (safety and impact on the children)",
+       "Gloria's age and income"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Courts weigh the grandparent-child relationship, the parents' wishes (fit parents' decisions get weight), and the emotional and safety impact on the children. Gloria's plan to let Marcus see the children also raises a protective order concern. Her age and income were not listed as factors.",
+      "slideRef": 21
+     },
+     {
+      "type": "mc",
+      "prompt": "How should the firm respond to Gloria's email?",
+      "options": [
+       "Tell her she has no rights and should stop calling",
+       "Tell her to bring the children to Marcus as he asked",
+       "Acknowledge receipt, explain that you cannot give her legal advice and that the firm represents Daniela, and pass the email to Atty. Whitmore",
+       "Send her a copy of Daniela's file so she understands"
+      ],
+      "answer": 2,
+      "explanation": "Gloria is not the client and the firm cannot advise her. A neutral acknowledgment routed to the attorney is correct; sharing the client file would breach confidentiality, and the attorney decides any substantive response.",
+      "slideRef": 34
+     }
+    ]
+   },
+   {
+    "id": "d4a4",
+    "title": "Marcus's 'Common-Law Husband' Claim and the House",
+    "minutes": 10,
+    "slideRefs": [
+     63,
+     66,
+     69,
+     71,
+     73,
+     76
+    ],
+    "brief": "Marcus's criminal defense lawyer has sent a letter claiming Marcus is Daniela's common-law husband and owns half of 2217 Larchmont Ave. Read Exhibit 6 and the property note, then prepare background points for Atty. Whitmore. Note the legal questions; do not answer the letter.",
+    "exhibits": [
+     {
+      "label": "Exhibit 6 - Letter from Marcus's counsel (excerpt)",
+      "content": "Date: 12/01/2026\nRe: Marcus Hale / Daniela Navarro\n\nMr. Hale has lived with Ms. Navarro for eight years and they have always held themselves out as husband and wife. He is therefore her common-law husband under California law and entitled to one half of the residence at 2217 Larchmont Ave., spousal support, and to be listed as her spouse on their joint federal tax return for 2026."
+     },
+     {
+      "label": "Exhibit 7 - Property and records note",
+      "content": "2217 Larchmont Ave.: grant deed (2019) in the name of Daniela Navarro only. Down payment from Daniela's inheritance from her grandmother. Marcus paid about half of the monthly mortgage since 2020 (bank statements in file).\nNo marriage license or certificate found. No registered domestic partnership on file with the Secretary of State. No written cohabitation agreement. Both children's birth certificates list both parents.\nThe couple has never lived outside California."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Can Marcus be Daniela's common-law husband under California law?",
+      "options": [
+       "Yes, after seven years of living together",
+       "No. California does not create common-law marriages; a license and solemnization are required. It recognizes only those validly formed in another state, and they never lived elsewhere",
+       "Yes, because they told friends they were married",
+       "Only if they had children together"
+      ],
+      "answer": 1,
+      "explanation": "Under Family Code 300, consent must be followed by a license and solemnization. California recognizes a common-law marriage only if it was validly formed in another state (Fam. Code 308), and this couple has always lived in California. Flag the point for the attorney; do not respond to opposing counsel.",
+      "slideRef": 63
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL statements that accurately describe Daniela and Marcus's position as unmarried, unregistered cohabitants.",
+      "options": [
+       "There is no automatic spousal support obligation between them",
+       "Any property claim depends largely on agreements between them, so the mortgage payments and any oral promises need review by the attorney",
+       "Marcus still owes child support for the children, whose birth certificates list both parents",
+       "They can file a joint federal tax return as spouses"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Cohabiting partners have no automatic spousal support, and property division on separation depends on any agreement they made. Support of their children is a separate duty. Unmarried partners cannot file a joint federal return as spouses; even registered domestic partners cannot file jointly on federal returns.",
+      "slideRef": 71
+     },
+     {
+      "type": "mc",
+      "prompt": "What should you do with the 'joint federal tax return' point in the letter?",
+      "options": [
+       "Ignore it",
+       "Note for Atty. Whitmore that only married couples can file jointly federally; even registered domestic partners file as single or head of household on federal returns",
+       "Tell Daniela to file jointly to keep the peace",
+       "Ask Marcus's lawyer for the return"
+      ],
+      "answer": 1,
+      "explanation": "Federal joint filing is limited to married couples, and registered domestic partners are not married for federal tax purposes. Record the point for the attorney; advising Daniela on her tax filing is not the legal assistant's role.",
+      "slideRef": 73
+     },
+     {
+      "type": "mc",
+      "prompt": "If Marcus pursues a claim to the house, how will it most likely be resolved, based on the deck?",
+      "options": [
+       "Automatically split 50/50 like a divorce",
+       "By the terms of any agreement between them; without a formal agreement, division may be harder and may involve litigation",
+       "Marcus has no way to make any claim",
+       "By the Secretary of State"
+      ],
+      "answer": 1,
+      "explanation": "When cohabitants separate, division of property depends on any agreement they made; without a formal agreement it can be difficult and may lead to litigation. Gather the deed, payment records and any written or text communications for Atty. Whitmore.",
+      "slideRef": 76
+     }
+    ]
+   },
+   {
+    "id": "d4a5",
+    "title": "Mateo's Truancy Referral and the DCFS Contact",
+    "minutes": 10,
+    "slideRefs": [
+     83,
+     84,
+     85,
+     89,
+     90,
+     93
+    ],
+    "brief": "Mateo's school has sent a truancy notice, and Lily's teacher has made a report to the county child welfare agency (DCFS) after Lily described the incident. Read Exhibits 8 and 9. Classify Mateo's matter, set out the child welfare steps the family may face, and list the children's rights for Atty. Whitmore. Child welfare strategy is the attorney's decision.",
+    "exhibits": [
+     {
+      "label": "Exhibit 8 - School notice",
+      "content": "LOS ANGELES UNIFIED SCHOOL DISTRICT - NOTICE OF TRUANCY\nStudent: Mateo Hale, grade 10\nDate: 12/01/2026\nMateo has 9 unexcused absences since 10/15/2026. He is referred to the school attendance review team. The family is invited to an attendance meeting on 12/10/2026 to discuss a counseling and attendance improvement plan in place of a referral to court."
+     },
+     {
+      "label": "Exhibit 9 - Phone message",
+      "content": "Phone message 12/03/2026, 10:20 a.m.\nFrom: Social worker, LA County DCFS\nFor: Daniela Navarro / Atty. Whitmore\nMessage: Lily's teacher made a report after Lily told her she saw her dad hurt her mom. DCFS is opening an investigation and would like a home visit next week. The social worker says the agency's goal is to keep the children safely at home with support services if possible."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How should Mateo's truancy be classified?",
+      "options": [
+       "Juvenile delinquency (a crime)",
+       "A status offense: conduct illegal only because of his age",
+       "Child abuse",
+       "A dependency case"
+      ],
+      "answer": 1,
+      "explanation": "Truancy is a status offense: non-criminal behavior that is an offense only because of the minor's age. Status offenses are usually handled with interventions such as counseling or educational programs, as the school proposes.",
+      "slideRef": 84
+     },
+     {
+      "type": "mc",
+      "prompt": "Why did Lily's teacher make the report?",
+      "options": [
+       "Teachers are mandatory reporters, legally required to report suspected abuse",
+       "Daniela asked her to",
+       "Only police can report, so this was improper",
+       "Teachers report only truancy"
+      ],
+      "answer": 0,
+      "explanation": "Mandatory reporters are professionals legally obligated to report suspected abuse or neglect. A child witnessing domestic violence prompted the report.",
+      "slideRef": 89
+     },
+     {
+      "type": "order",
+      "prompt": "Put the child welfare steps the family could face in the order described in the training.",
+      "items": [
+       "A mandatory reporter makes a report",
+       "CPS (DCFS) investigates the report",
+       "CPS provides family support services or, if needed, places the children with relatives or in foster care",
+       "If the case goes to court, a dependency hearing decides whether the children should be removed from the home",
+       "Termination of parental rights is pursued only if reunification fails and a parent is found unfit"
+      ],
+      "explanation": "The process starts with a report, then CPS investigation and intervention. The court decides removal at a dependency hearing. Foster care prioritizes reunification, and termination of parental rights is a last resort. Here DCFS says its goal is to keep the children home with services.",
+      "slideRef": 90
+     },
+     {
+      "type": "order",
+      "prompt": "Mateo's school offers an alternative to court. Put the typical path for a status offense handled outside formal court in order.",
+      "items": [
+       "The school identifies the unexcused absences and sends a truancy notice",
+       "The family attends the attendance review meeting",
+       "The family agrees to an intervention plan such as counseling or an attendance program",
+       "Mateo's progress is monitored, and a court referral is avoided if he complies"
+      ],
+      "explanation": "Status offenses are typically addressed with interventions like family counseling or educational programs, and diversion avoids formal court action when the minor takes part. Calendar the 12/10 meeting and ask Atty. Whitmore whether she or Daniela will attend.",
+      "slideRef": 85
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A client says her partner keeps her paycheck, controls all the money and stopped her from taking a job. Which type of abuse is this?",
+   "options": [
+    "Digital abuse",
+    "Sexual abuse",
+    "Economic abuse",
+    "Physical abuse"
+   ],
+   "answer": 2,
+   "explanation": "Economic abuse is controlling or withholding financial resources, employment opportunities or access to money.",
+   "slideRef": 6
+  },
+  {
+   "q": "Which statement about a California Emergency Protective Order is correct?",
+   "options": [
+    "It lasts until the full court hearing, however long that takes",
+    "It expires at the earlier of 5 court days or 7 calendar days after it is issued",
+    "It lasts 5 years",
+    "It can only be issued after a hearing"
+   ],
+   "answer": 1,
+   "explanation": "A California EPO is issued immediately and expires at whichever comes first: close of court business on the fifth court day or the seventh calendar day.",
+   "slideRef": 7
+  },
+  {
+   "q": "How long can a California domestic violence restraining order issued after a hearing last?",
+   "options": [
+    "Up to 5 years, and it can be renewed",
+    "Exactly 21 days",
+    "Until the next court date only",
+    "It is always permanent and can never be changed"
+   ],
+   "answer": 0,
+   "explanation": "An order after hearing can last up to 5 years in California and can be renewed before it expires.",
+   "slideRef": 8
+  },
+  {
+   "q": "Atty. Whitmore asks what supporting documents a victim typically provides with a protective order request. Which list fits the training?",
+   "options": [
+    "Tax returns and pay stubs only",
+    "Police reports, witness statements, photographs of injuries and medical records",
+    "A cohabitation agreement",
+    "School attendance records only"
+   ],
+   "answer": 1,
+   "explanation": "Evidence of abuse may include police reports, witness statements, photos of injuries or medical records.",
+   "slideRef": 10
+  },
+  {
+   "q": "Which of these can a protective order require?",
+   "options": [
+    "That the abuser vacate the shared residence",
+    "That the victim pay the abuser's legal fees",
+    "That the abuser receive sole custody",
+    "That the parties marry"
+   ],
+   "answer": 0,
+   "explanation": "A protective order may require the abuser to vacate the shared residence, giving the victim a safe place to live.",
+   "slideRef": 11
+  },
+  {
+   "q": "In California, what is the effect of a finding that a parent committed domestic violence against the other parent within the past five years?",
+   "options": [
+    "No effect on custody",
+    "The parent automatically loses parental rights",
+    "The other parent must move out of state",
+    "A rebuttable presumption that custody to that parent is detrimental to the child"
+   ],
+   "answer": 3,
+   "explanation": "Family Code 3044 creates a rebuttable presumption against awarding sole or joint custody to a parent found to have committed domestic violence within the previous five years.",
+   "slideRef": 14
+  },
+  {
+   "q": "A restrained person texts the protected person in violation of a no-contact order. What can happen?",
+   "options": [
+    "Nothing, because texts are not contact",
+    "Arrest, fines, jail time or additional criminal charges",
+    "The order is automatically cancelled",
+    "Only a civil warning letter"
+   ],
+   "answer": 1,
+   "explanation": "Protective orders are enforced by law enforcement, and violations can lead to arrest, fines, jail or additional criminal charges.",
+   "slideRef": 13
+  },
+  {
+   "q": "What is the difference between legal custody and guardianship as described in the training?",
+   "options": [
+    "They are the same thing",
+    "Guardianship always includes full decision-making power; custody does not",
+    "Legal custody involves decision-making rights; guardianship covers day-to-day care and may not include full decision-making power",
+    "Only parents can have guardianship"
+   ],
+   "answer": 2,
+   "explanation": "Legal custody involves decisions about the child's upbringing, such as education and healthcare. Guardianship lets a grandparent care for the child daily but may not include full decision-making powers.",
+   "slideRef": 24
+  },
+  {
+   "q": "Under California's grandparent visitation statute, which pair of findings must the judge make before ordering visits?",
+   "options": [
+    "The grandparent is retired and lives nearby",
+    "The parents are married and agree",
+    "The child is over 12 and asks for visits",
+    "An existing grandparent-grandchild bond, and the child's best interest in visits outweighs the parents' right to decide"
+   ],
+   "answer": 3,
+   "explanation": "Family Code 3104 requires a preexisting bond and a balance of the child's best interest against the parents' right to make decisions.",
+   "slideRef": 31
+  },
+  {
+   "q": "Which factor did the training list as one courts consider when deciding grandparent visitation?",
+   "options": [
+    "The grandparent's income",
+    "The parents' fitness to care for the child",
+    "The grandparent's religion",
+    "Which parent the grandparent prefers"
+   ],
+   "answer": 1,
+   "explanation": "Courts consider the grandparent-child relationship, the parents' fitness, emotional and psychological impacts, and the child's wishes if old enough.",
+   "slideRef": 21
+  },
+  {
+   "q": "A parent repeatedly refuses to follow a court-ordered grandparent visitation schedule. What consequence did the training describe?",
+   "options": [
+    "The parent may be held in contempt of court",
+    "The grandparent automatically gets custody",
+    "The order expires",
+    "The parent must pay the grandparent's mortgage"
+   ],
+   "answer": 0,
+   "explanation": "A parent who violates a court-ordered visitation schedule may be held in contempt of court.",
+   "slideRef": 39
+  },
+  {
+   "q": "In which type of surrogacy is the surrogate NOT genetically related to the child?",
+   "options": [
+    "Traditional surrogacy",
+    "Altruistic traditional surrogacy",
+    "Gestational surrogacy",
+    "Any surrogacy using donor sperm"
+   ],
+   "answer": 2,
+   "explanation": "In gestational surrogacy the surrogate carries an embryo created through IVF and has no genetic link to the child.",
+   "slideRef": 43
+  },
+  {
+   "q": "Which requirement applies to a California gestational carrier agreement under Family Code 7962?",
+   "options": [
+    "One lawyer may represent both the surrogate and the intended parents",
+    "It may be signed after the embryo transfer",
+    "It does not need to be notarized",
+    "The surrogate and intended parents must each have separate, independent lawyers"
+   ],
+   "answer": 3,
+   "explanation": "California requires separate independent lawyers, notarized signatures, and full signing before any embryo transfer.",
+   "slideRef": 44
+  },
+  {
+   "q": "What is the difference between commercial and altruistic surrogacy?",
+   "options": [
+    "In commercial surrogacy the surrogate is paid; in altruistic surrogacy she is reimbursed only for medical expenses",
+    "Altruistic surrogacy is always international",
+    "Commercial surrogacy uses only traditional surrogates",
+    "There is no difference"
+   ],
+   "answer": 0,
+   "explanation": "Surrogates in commercial surrogacy receive compensation, while altruistic surrogates are reimbursed only for medical expenses.",
+   "slideRef": 51
+  },
+  {
+   "q": "After IVF, a couple must decide whether to store, donate for research, or destroy unused embryos. What is this issue called?",
+   "options": [
+    "Donor anonymity",
+    "Embryo disposition",
+    "Pre-birth order",
+    "Parentage petition"
+   ],
+   "answer": 1,
+   "explanation": "Embryo disposition concerns decisions about unused embryos after IVF: storage, donation for research, or destruction.",
+   "slideRef": 61
+  },
+  {
+   "q": "A couple has lived together in Los Angeles for 12 years and calls each other husband and wife, but never got a marriage license. Are they married under California law?",
+   "options": [
+    "Yes, after 7 years",
+    "Yes, if they have children",
+    "No. California does not create common-law marriages; a license and solemnization are required",
+    "Only if they file taxes jointly"
+   ],
+   "answer": 2,
+   "explanation": "California does not create common-law marriages. A marriage requires a license and solemnization (Fam. Code 300); California recognizes only common-law marriages validly formed in another state.",
+   "slideRef": 63
+  },
+  {
+   "q": "What distinguishes a domestic partnership from cohabitation?",
+   "options": [
+    "Domestic partnerships require government registration and give formal legal rights",
+    "Cohabitation requires a court order",
+    "Domestic partners must be married",
+    "There is no difference"
+   ],
+   "answer": 0,
+   "explanation": "Domestic partnerships require government registration and provide formal rights, while cohabitation involves no formal legal process.",
+   "slideRef": 67
+  },
+  {
+   "q": "California registered domestic partners ask how they file income taxes. Which statement is accurate?",
+   "options": [
+    "They file jointly on both state and federal returns",
+    "They use married/RDP statuses on the California return but cannot file jointly on the federal return",
+    "They cannot file state returns",
+    "They must file as married filing jointly federally"
+   ],
+   "answer": 1,
+   "explanation": "California requires RDPs to use married/RDP filing statuses on state returns, but RDPs are not married for federal tax purposes and file as single or head of household.",
+   "slideRef": 73
+  },
+  {
+   "q": "A 15-year-old is cited for running away from home. How is this classified?",
+   "options": [
+    "A felony",
+    "Juvenile delinquency",
+    "A dependency case",
+    "A status offense"
+   ],
+   "answer": 3,
+   "explanation": "Status offenses are behaviors illegal only because of the offender's age, such as truancy, underage drinking or running away.",
+   "slideRef": 84
+  },
+  {
+   "q": "What does the term 'parens patriae' describe in child welfare?",
+   "options": [
+    "The parents' right to raise their children without limits",
+    "The government's role as guardian of those unable to protect themselves",
+    "A type of juvenile diversion",
+    "A grandparent's right to visitation"
+   ],
+   "answer": 1,
+   "explanation": "The government acts as parens patriae, guardian of those unable to protect themselves, which allows agencies like CPS to investigate and intervene.",
+   "slideRef": 95
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Daniela Navarro calls and asks you directly: 'Since Marcus choked me, I'll get full custody, right?' Explain how you respond to Daniela and what you put in your note to Atty. Whitmore, using the correct terms from the training.",
+   "modelAnswer": "I would tell Daniela kindly that I understand how important this is, but that I cannot give legal advice or predict what the court will decide, and that I will pass her question to Atty. Whitmore today. In my note to the attorney I would summarize the facts: on November 28 Marcus shoved and choked Daniela while Lily watched, he was arrested, and an EPO is in place that expires at close of court business on December 4. I would note that the evidence includes the LAPD report, the urgent care record, photos and the tracking screenshots. I would mention that under Family Code 3044 a finding of domestic violence within the past five years creates a rebuttable presumption against custody for that parent, and that the court can order supervised visits, restricted contact or no visits. I would ask how she wants to respond to Daniela.",
+   "rubric": [
+    "Declines to give legal advice or predict the outcome, and routes the question to the attorney",
+    "Summarizes the key facts (choking incident, child witness, EPO and its expiration) for the attorney",
+    "Correctly describes the Family Code 3044 rebuttable presumption, not an automatic result",
+    "Mentions possible custody and visitation outcomes (supervised visits, restricted contact or denial) only as things the court may order"
+   ],
+   "slideRef": 14
+  },
+  {
+   "prompt": "Marcus claims he is Daniela's 'common-law husband'. Explain the differences between cohabitation, domestic partnership and marriage, and say which one describes Daniela and Marcus and why.",
+   "modelAnswer": "Cohabitation means a couple lives together without any formal legal process; they usually lack the protections of married couples or domestic partners, and their rights depend on negotiation or a cohabitation agreement. A domestic partnership requires government registration and gives formal rights in areas such as inheritance, healthcare and taxes, though recognition varies by jurisdiction. Marriage is a legally recognized union with rights such as property division, spousal support and inheritance, recognized at both state and federal levels. California does not create common-law marriages: a license and solemnization are required, and only a common-law marriage validly formed in another state is recognized. Daniela and Marcus never married, never registered as domestic partners, have no cohabitation agreement and have always lived in California, so they are cohabitants. Any property claim would depend on agreements between them, and I would flag the issue for Atty. Whitmore rather than respond to Marcus's lawyer.",
+   "rubric": [
+    "Correctly defines cohabitation as living together without a formal legal process",
+    "Correctly describes domestic partnership as requiring registration and giving formal rights",
+    "Describes marriage as recognized at state and federal levels with automatic protections, and states that California does not create common-law marriages",
+    "Concludes that Daniela and Marcus are cohabitants, with reasons (no license, no registration, always in California)"
+   ],
+   "slideRef": 66
+  }
+ ]
+}
