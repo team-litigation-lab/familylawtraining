@@ -25,6 +25,7 @@ COURSE = {
     "track": "Family Law Track",
     "headline": "Family Law Professional Training Workshop",
     "role": "Family Law Legal Assistant",
+    "strapline": "Five days for family law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
 }
 # The Day card's short theme and icon, per day.
 THEME = {

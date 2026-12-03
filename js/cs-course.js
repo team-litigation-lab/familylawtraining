@@ -19,6 +19,7 @@ window.LN_COURSE = {
  "track": "Family Law Track",
  "headline": "Family Law Professional Training Workshop",
  "role": "Family Law Legal Assistant",
+ "strapline": "Five days for family law legal assistants: the lesson deck, a Practice Lab on a live client file, and a Knowledge Check that opens the next day.",
  "days": [
   {
    "day": 1,

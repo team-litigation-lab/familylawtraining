@@ -43,7 +43,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     assert.match(await p.textContent('.dash-top h1'), /Family Law Professional Training Workshop/);
     assert.match(await p.getAttribute('.completion-ribbon', 'aria-label'), /^0% /);
     assert.equal(await p.locator('.dash-roadmap-btn').count(), 0, 'the banner has no Roadmap button');
-    assert.deepEqual(await p.$$eval('.day-card .mh-title', (els) => els.map((e) => e.textContent.trim().split(' · ')[0])), ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5'], 'the dashboard is Day cards');
+    assert.deepEqual(await p.$$eval('.day-card .mh-day', (els) => els.map((e) => e.textContent.trim())), ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5'], 'the dashboard is Day cards');
     await noSideScroll(p, `${tag} dashboard`);
 
     // ☰ Topics opens the day's outline.
@@ -131,6 +131,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
     await p.click('.stage-bar .btn-primary'); await p.waitForSelector('.stage');
     await p.click('text=Slide Map'); await p.click('#overlay .map-list li:nth-child(3) button');
     await p.waitForSelector('.stage-module'); assert.match(await p.textContent('.step-count'), /Step \d+ of/, 'the Slide Map jumps to a step');
+    if(await p.locator('.mobile-menu-btn').isVisible()) await p.click('.mobile-menu-btn');
     await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');
     await p.waitForTimeout(600);   // the save is debounced
     await p.reload();

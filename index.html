@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&family=League+Spartan:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 /* The base tokens and building blocks are the CM course's (Case-Management-Training/index.html), so the two
    programs look the same; the classes keep their names there (.topbar, .card, .module-card, .page-hero). */
@@ -509,16 +509,32 @@ body::before{opacity:.40;}
   main.main-player .obj-wrap{flex:1;max-height:none;min-height:0;}
   main.main-player .obj-list li,main.main-player .outline{font-size:14.5px;}
   main.main-player ~ .footer-note{padding:6px 24px 10px;}
+  html:root body:not(#a):not(#b) main.main-player ~ .footer-note{padding:6px 24px 10px !important;}
+  html:root body:not(#a):not(#b) main.main-player{padding:16px 24px 10px !important;}
 }
 .sl-upd{position:absolute;left:10px;bottom:10px;z-index:3;border:0;cursor:pointer;font:inherit;font-size:13.5px;font-weight:800;color:#fff;
   background:linear-gradient(180deg,#C8662A,#A4501A);border-radius:999px;padding:6px 14px;box-shadow:0 6px 14px -6px rgba(0,0,0,.55);}
 .sl-upd:hover{filter:brightness(1.08);}
 .upd-text{font-size:17px;line-height:1.5;font-weight:600;color:#1E2340;margin:0 0 12px;}
 .upd-note{font-size:13.5px;color:#4A5070;margin:12px 0 0;}
+/* the track's name in the top bar, as the Case Management course draws it: gold gradient lettering, spaced capitals */
+html:root body:not(#a):not(#b) .dash-main .module-card.mc-clean .mh-day{background-color:#fff !important;}
+/* EA PA phone menu */
+.mobile-menu-btn{display:none;}
+@media(max-width:760px){
+  html body .topbar.nav-open .topbar-inner{flex-wrap:wrap !important;}
+  html:root body:not(#a):not(#b) .topbar.nav-open .topbar-right{display:flex !important;flex-direction:column !important;align-items:stretch !important;width:100% !important;gap:10px !important;padding:4px 0 8px !important;}
+  html:root body:not(#a):not(#b) .topbar.nav-open .nav{flex-direction:column !important;align-items:stretch !important;gap:2px !important;}
+  html:root body:not(#a):not(#b) .topbar.nav-open .nav > *{text-align:left !important;padding:12px !important;font-size:15px !important;margin-left:0 !important;}
+}
+html:root body:not(#a):not(#b) .topbar .brand{display:flex !important;flex:0 0 auto !important;min-width:auto !important;width:auto !important;overflow:visible !important;gap:12px !important;align-items:center !important;}
+html:root body:not(#a):not(#b) .topbar .brand-text{display:flex !important;flex:0 0 auto !important;width:auto !important;overflow:visible !important;}
+html:root body:not(#a):not(#b) .topbar .brand-text b{font-family:'League Spartan','Inter',sans-serif !important;font-size:16px !important;font-weight:900 !important;letter-spacing:.09em !important;
+  background:linear-gradient(180deg,#fff 0%,#fde7b0 45%,#f5c451 75%,#e0a43a 100%) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;color:#f5c451 !important;}
 /* ---------- the day's Objectives page, the EA / PA "Before you start" way: one card, centered, big type ---------- */
 .obj-wrap.di-center{display:flex;align-items:center;justify-content:center;padding:clamp(10px,2vh,24px);}
 .di-card{width:min(1180px,100%);margin:auto;text-align:left;}
-.di-kicker{font-family:var(--font-mono,monospace);font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B4581A;text-align:center;}
+.di-kicker{font-family:var(--font-mono,monospace);font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9A3412;text-align:center;}
 .di-title{font-size:clamp(28px,3.1vw,42px) !important;font-weight:900;color:var(--navy,#1E2340);text-align:center;margin:6px 0 clamp(10px,2vh,20px);line-height:1.1;letter-spacing:-.01em;}
 .di-theme{text-align:center;font-size:clamp(17px,1.5vw,21px);font-weight:700;color:#4A5070;margin:0 0 clamp(10px,2vh,20px);}
 .di-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(12px,1.6vw,22px);}
@@ -620,8 +636,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 </script>
 <link rel="stylesheet" href="/css/ln-deck.css?v=2026.11.26">
 <link rel="stylesheet" href="/css/cs-elite.css?v=2026.11.27b">
-<link rel="stylesheet" href="/css/cs-dash.css?v=2026.11.27i-gold">
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
+<link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.03a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
@@ -729,8 +745,17 @@ async function logout(){
   state.trainee = null; state.traineeId = ""; state.isAdmin = false; state.admin.rows = null;
   state.view = "login"; render();
 }
+// The phone Menu button, as EA PA draws it: below 760px the nav folds behind it.
+function toggleMobileNav(){
+  state.mobileNavOpen = !state.mobileNavOpen;
+  const tb = document.querySelector(".topbar");
+  if(tb) tb.classList.toggle("nav-open", state.mobileNavOpen);
+  const btn = document.querySelector(".mobile-menu-btn");
+  if(btn){ btn.setAttribute("aria-expanded", state.mobileNavOpen ? "true" : "false"); btn.firstChild.textContent = state.mobileNavOpen ? "✕" : "☰"; }
+}
 function goto(view, arg){
   closeOverlay();
+  state.mobileNavOpen = false;
   state.view = view;
   if(view === "day") state.dayNum = Number(arg) || state.dayNum;
   if((view === "day" || view === "player") && !dayByNum(state.dayNum)) state.view = "dashboard";
@@ -845,16 +870,17 @@ function recordStep(d, from, to){
 function topbar(){
   const nav = [];
   if(state.isAdmin || state.traineeId){
-    nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">Dashboard</button>`);
+    nav.push(`<button class="${state.view === "dashboard" ? "active" : ""}" onclick="goto('dashboard')">📚 Dashboard</button>`);
     if(HAS_DESK()) nav.push(`<button class="${state.view === "desk" ? "active" : ""}" onclick="goto('desk')">🗂 Lien Desk</button>`);
     nav.push(state.isAdmin ? `<button onclick="CSScore.openAdmin()">🏅 Scorecards</button>` : `<button class="${state.view === "scorecard" ? "active" : ""}" onclick="goto('scorecard')">🏅 Scorecard</button>`);
     if(state.isAdmin) nav.push(`<button class="${state.view === "admin" ? "active" : ""}" onclick="goto('admin')">🛡 Admin</button>`);
-    nav.push(`<a class="nav-out" href="${PORTAL_HOME}">← 🎓 LSH Academy Index</a>`);
+    nav.push(`<a class="nav-out nav-portal" href="${PORTAL_HOME}">🎓 LSH Academy Index</a>`);
     nav.push(`<button onclick="logout()">Sign out</button>`);
   }
   const who = state.isAdmin ? "Trainer" : (state.trainee && state.trainee.name) || "";
-  return `<header class="topbar"><div class="topbar-inner">
-    <button class="brand" onclick="goto('dashboard')" aria-label="Dashboard"><img class="brand-mark" src="/js/lsh-logo-dark.png" alt="Legal Support Help"><span class="brand-text"><b>${esc(COURSE.track || "Closing Specialist Track")}</b></span></button>
+  return `<header class="topbar ${state.mobileNavOpen ? "nav-open" : ""}"><div class="topbar-inner">
+    <div class="brand" role="button" tabindex="0" onclick="goto('dashboard')" aria-label="Dashboard"><img class="brand-mark brand-logo" src="/js/lsh-logo-dark.png" alt="Legal Support Help"><div class="brand-text"><b>${esc((COURSE.track || "").toUpperCase())}</b></div></div>
+    ${nav.length ? `<button type="button" class="mobile-menu-btn" aria-label="Menu" aria-expanded="${state.mobileNavOpen ? "true" : "false"}" onclick="toggleMobileNav()">${state.mobileNavOpen ? "✕" : "☰"}<span>Menu</span></button>` : ""}
     <div class="topbar-right">${who ? `<span class="who">${esc(who)}</span>` : ""}${nav.length ? `<nav class="nav">${nav.join("")}</nav>` : ""}</div>
   </div></header>`;
 }
@@ -901,13 +927,15 @@ function resumeDay(){ const r = resumeTarget(); if(r){ state.dayNum = r.day; sta
 function dashBanner(){
   const done = state.isAdmin ? 0 : COURSE.days.filter((d) => dayProg(d).done).length;
   const pct = Math.round(done / COURSE.days.length * 100), r = resumeTarget();
+  // the EA / PA Track's hero: the LSH logo, the track as an eyebrow pill, the headline between sparks and its strapline, the completion seal
   return `<div class="dash-top">
-    <div class="dash-hero">
-      <div class="dash-hero-ribbon">${completionRibbonSvg(pct)}</div>
+    <div class="dash-hero has-lsh-logo"><img class="lsh-hero-logo" alt="Legal Support Help" src="/js/lsh-logo-dark.png">
       <div class="dash-hero-text">
-        <p class="eyebrow">${esc((COURSE.track || "Closing Specialist Track").toUpperCase())}</p>
-        <h1>${SPARK(true)}${esc(COURSE.headline || "Closing Specialist Professional Development Workshop")}${SPARK(false)}</h1>
+        <p class="eyebrow">${esc((COURSE.track || "").toUpperCase())}</p>
+        <h1><span class="hl">${SPARK(true)}${esc(COURSE.headline || "")}${SPARK(false)}</span></h1>
+        ${COURSE.strapline ? `<p>${esc(COURSE.strapline)}</p>` : ""}
       </div>
+      <div class="dash-hero-ribbon">${completionRibbonSvg(pct)}</div>
     </div>
     ${r ? `<div class="dash-hero-row"><button type="button" class="dash-resume-btn" onclick="resumeDay()" title="Back to ${esc(r.label)}">▶ Continue where you left off<span>${esc(r.label)}</span></button></div>` : ""}
   </div>`;
@@ -936,53 +964,47 @@ function ktBanner(){
     <button type="button" class="btn btn-ghost" onclick="openModule(${d.day},'${m.id}')">Review</button></div>`;
 }
 function statsBand(sc){
-  const n = COURSE.days.length;
+  // the EA / PA Track's stats: white-on-navy tiles in the side band under the Day cards
+  const n = COURSE.days.length, tile = (num, lbl, sub, click) => `<div class="card stat${click ? " stat-link" : ""}"${click ? ` role="button" tabindex="0" onclick="${click}"` : ""}><div class="num">${num}</div><div class="lbl">${lbl}${sub ? `<span class="stat-sub" style="display:block;font-weight:400;margin-top:2px;">${sub}</span>` : ""}</div></div>`;
   if(state.isAdmin){
     const mods = COURSE.days.reduce((a, d) => a + d.modules.length, 0), px = COURSE.days.reduce((a, d) => a + d.modules.filter((m) => m.kind === "practice").length, 0);
-    return `<aside class="dash-band" aria-label="Course at a glance">
-      <div class="db-stat"><b>${n}</b><span>Training days</span></div>
-      <div class="db-stat"><b>${mods}</b><span>Modules</span></div>
-      <div class="db-stat"><b>${px}</b><span>Practice sessions &amp; simulations</span></div>
-      <div class="db-stat"><b>${CSScore.PASS}%</b><span>Pass mark</span><small>On every graded piece</small></div>
-      <button type="button" class="db-stat db-score" onclick="CSScore.openAdmin()"><b>🏅 Scorecards</b><span>The batch</span><small>Each trainee's day scores and result →</small></button>
-    </aside>`;
+    return `<aside class="dash-side" aria-label="Course at a glance"><div class="dash-side-inner">
+      ${tile(n, "Training days")}${tile(mods, "Modules")}${tile(px, "Practice Labs &amp; Knowledge Checks")}${tile(CSScore.PASS + "%", "Pass mark", "On every graded piece")}
+      ${tile("🏅", "Scorecards", "Each trainee's day scores and result →", "CSScore.openAdmin()")}
+    </div></aside>`;
   }
   const all = sc.days.flatMap((x) => x.pieces);
-  const avgOf = (k) => { const v = all.filter((p) => p.kind === k && typeof p.score === "number").map((p) => p.score); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
   const isKc = (p) => /knowledge check/i.test(p.title || "");
   const avgList = (l) => { const v = l.filter((p) => typeof p.score === "number").map((p) => p.score); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null; };
-  const px = all.filter((p) => p.kind === "practice" && !isKc(p)), pxRun = px.filter((p) => typeof p.score === "number").length;
-  const kcs = all.filter((p) => p.kind === "practice" && isKc(p)), kcRun = kcs.filter((p) => typeof p.score === "number").length;
-  const pct = Math.round(sc.daysDone / n * 100), pr = avgList(px), cw = avgList(kcs);
-  const pc = (v) => v == null ? "—" : v + "%";
-  return `<aside class="dash-band" aria-label="Your progress">
-    <div class="db-stat"><b>${pct}%</b><span>Program complete</span></div>
-    <div class="db-stat"><b>${pc(sc.average)}</b><span>Average day score</span><small>Pass mark ${CSScore.PASS}%</small></div>
-    <div class="db-stat"><b>${sc.daysDone} / ${n}</b><span>Days completed</span></div>
-    <div class="db-stat"><b>${pc(pr)}</b><span>Practice &amp; simulations</span><small>${pxRun} of ${px.length} run · best scores</small></div>
-    <div class="db-stat"><b>${pc(cw)}</b><span>Knowledge Checks</span><small>${kcRun} of ${kcs.length} taken · best scores</small></div>
-    <button type="button" class="db-stat db-score" onclick="goto('scorecard')"><b>${pc(sc.average)}</b><span>🏅 My Score Card</span><small>${esc(sc.result)} · ${sc.piecesPassed}/${sc.piecesTotal} graded pieces passed →</small></button>
-  </aside>`;
+  const px = all.filter((p) => p.kind === "practice" && !isKc(p)), kcs = all.filter((p) => p.kind === "practice" && isKc(p));
+  const pct = Math.round(sc.daysDone / n * 100), pc = (v) => v == null ? "0%" : v + "%";
+  return `<aside class="dash-side" aria-label="Your progress"><div class="dash-side-inner">
+    ${tile(pct + "%", "Program complete")}
+    ${tile(pc(sc.average), "Average day score", `Pass mark ${CSScore.PASS}%`)}
+    ${tile(pc(avgList(kcs)), "Knowledge Checks", `${kcs.filter((p) => typeof p.score === "number").length} of ${kcs.length} taken · best scores`)}
+    ${tile(sc.daysDone + " / " + n, "Days completed")}
+    ${tile(pc(avgList(px)), "Practice Labs", `${px.filter((p) => typeof p.score === "number").length} of ${px.length} run · best scores`)}
+    ${tile(pc(sc.average), "🏅 My Score Card", `${esc(sc.result)} · ${sc.piecesPassed}/${sc.piecesTotal} graded pieces passed →`, "goto('scorecard')")}
+  </div></aside>`;
 }
 function viewDashboard(){
   const sc = state.isAdmin ? null : CSScore.compute(state.trainee, state.progress);
-  return dashBanner() + ktBanner() + `<div class="module-grid day-grid" style="--days:${COURSE.days.length}">${COURSE.days.map((d) => {
-    const st = state.isAdmin ? "new" : dayStatus(d), line = dayStatusLine(d, st, sc), f = footModule(d) || d.modules.find((m) => m.kind === "files");   // every card ends on the same row: Practice, Video, or else the Handouts
-    return `<article class="module-card day-card dc-cm mc-${st}" id="day-${d.day}">
-      <div class="module-head"><div class="mh-title">Day ${d.day} · ${esc(d.title)}</div></div>
+  // the EA / PA Track's Day cards: the day kicker, the day's title in a pill, the icon, a navy START band, then ☰ Topics | 🧪 Practice
+  return dashBanner() + ktBanner() + `<div class="dash-layout"><div class="dash-main"><div class="module-grid day-grid" style="--days:${COURSE.days.length}">${COURSE.days.map((d) => {
+    const st = state.isAdmin ? "new" : dayStatus(d), line = dayStatusLine(d, st, sc);
+    const lab = d.modules.find((m) => m.kind === "practice" && !/knowledge check/i.test(m.title)) || d.modules.find((m) => m.kind === "files");
+    return `<div class="module-card day-card mc-clean mc-open mc-${st}" id="day-${d.day}">
+      <div class="module-head">
+        <div class="mh-day">Day ${d.day}</div>
+        <div class="mh-title">${esc(d.title)}</div>
+      </div>
       <div class="module-body">
         <div class="module-icon" aria-hidden="true">${d.icon}</div>
-        <div class="module-theme tk-pill dc-theme" style="--tkd:${(d.day - 1) * 0.6}s"><span class="tk-name">${esc(d.theme)}</span></div>
+        ${line ? `<div class="dc-status">${line}</div>` : ""}
       </div>
-      <div class="dc-status${line ? "" : " dc-status-empty"}">${line || "&nbsp;"}</div>
-      <div class="mc-grid">
-        <button class="module-start-btn" onclick="goto('day',${d.day})">${st === "done" ? "Review" : st === "open" ? "Continue" : "Start"}</button>
-        <button class="module-topics-btn" onclick="showTopics(${d.day})">☰ Topics <span>· ${d.topics.length}</span></button>
-        <button class="dc-sc-btn" onclick="${state.isAdmin ? "CSScore.openAdmin()" : "goto('scorecard')"}">🏅 Scorecard</button>
-      </div>
-      ${f ? (f.kind === "video" && !CSVideos.unlocked(f) ? `<button class="dc-foot dc-locked" onclick="CSVideos.why()" title="Opens after the discussion, when your trainer unlocks it">🔒 Video</button>` : `<button class="dc-foot" onclick="openModule(${d.day},'${f.id}')">${f.kind === "video" ? "▶ Video" : f.kind === "files" ? "📄 Handouts" : "🧪 Practice"}</button>`) : ""}
-    </article>`;
-  }).join("")}</div>` + statsBand(sc);
+      <div class="mc-grid mc-n2"><button class="btn module-start-btn btn-navy" onclick="goto('day',${d.day})">${st === "done" ? "Review" : st === "open" ? "Continue" : "Start"}</button><button type="button" class="btn btn-ghost btn-sm module-finish-btn module-topics-btn" onclick="event.stopPropagation(); showTopics(${d.day})">☰ Topics <span>· ${d.topics.length}</span></button>${lab ? `<button type="button" class="btn btn-ghost btn-sm module-finish-btn ea-dv-btn dc-foot" onclick="event.stopPropagation(); openModule(${d.day},'${lab.id}')">🧪 Practice</button>` : ""}</div>
+    </div>`;
+  }).join("")}</div>${statsBand(sc)}</div></div>`;
 }
 function closeOverlay(){ const o = document.getElementById("overlay"); if(o) o.remove(); }
 function overlay(head, body){
