@@ -71,6 +71,63 @@ window.LN_COURSE = {
    ],
    "modules": [
     {
+     "id": "d1-tools",
+     "kind": "tools",
+     "title": "Know Your Tools",
+     "label": "Know Your Tools",
+     "note": "Every tool the family law legal assistant uses. Open each one now, and keep them to hand every day.",
+     "items": [
+      {
+       "icon": "🗂",
+       "name": "The Client File (case management)",
+       "what": "The firm's file of record for each matter: parties, opposing counsel, the court case number, the calendar, documents, notes and the trust ledger.",
+       "how": "Every day. Each Practice Lab hands you a Whitmore Family Law Group client file to work from."
+      },
+      {
+       "icon": "📘",
+       "name": "California Family Code",
+       "what": "The statutes behind every family law case: marriage, dissolution, custody, support, property and domestic violence.",
+       "how": "Days 1 to 5. Look up the section a slide cites; Atty. Whitmore applies it to the client.",
+       "link": "https://leginfo.legislature.ca.gov/faces/codesTOCSelected.xhtml?tocCode=FAM"
+      },
+      {
+       "icon": "📄",
+       "name": "Judicial Council Forms",
+       "what": "The mandatory and optional court forms: FL-100 Petition, FL-110 Summons, FL-140 and FL-150 disclosures, FL-300 Request for Order and more.",
+       "how": "Days 2 to 5. Always download the current revision; the date is in the form's footer.",
+       "link": "https://courts.ca.gov/rules-forms/find-your-court-forms"
+      },
+      {
+       "icon": "⚖",
+       "name": "California Rules of Court",
+       "what": "The statewide court rules, including Title 5 (family and juvenile) on filing, service and hearings.",
+       "how": "Whenever you calendar a deadline or prepare a filing.",
+       "link": "https://courts.ca.gov/rules-forms/rules-court"
+      },
+      {
+       "icon": "🧮",
+       "name": "Child Support Guideline Calculator",
+       "what": "The state's official calculator for guideline child support, from each parent's income and timeshare.",
+       "how": "Days 3 and 4. You gather the numbers; the attorney runs and reviews the figure.",
+       "link": "https://childsupport.ca.gov/guideline-calculator/"
+      },
+      {
+       "icon": "🏛",
+       "name": "Los Angeles Superior Court",
+       "what": "The local court's family law pages, local rules, case access and e-filing.",
+       "how": "Every filing and hearing date at the Stanley Mosk and district courthouses.",
+       "link": "https://www.lacourt.ca.gov/"
+      },
+      {
+       "icon": "🧭",
+       "name": "California Courts Self-Help",
+       "what": "Plain-English guides to each family law process, useful for explaining steps (never advice) to clients.",
+       "how": "When a client asks what happens next: share the guide, and send legal questions to Atty. Whitmore.",
+       "link": "https://selfhelp.courts.ca.gov/"
+      }
+     ]
+    },
+    {
      "id": "d1-deck",
      "kind": "slides",
      "deck": "fl-day1",

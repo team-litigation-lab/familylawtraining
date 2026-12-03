@@ -519,6 +519,17 @@ body::before{opacity:.40;}
 .upd-note{font-size:13.5px;color:#4A5070;margin:12px 0 0;}
 /* the track's name in the top bar, as the Case Management course draws it: gold gradient lettering, spaced capitals */
 html:root body:not(#a):not(#b) .dash-main .module-card.mc-clean .mh-day{background-color:#fff !important;}
+/* 🧰 Know Your Tools bar (CM) */
+html body main.main-dash .kt-card{display:flex !important;align-items:center !important;gap:20px !important;margin:0 0 16px !important;padding:16px 26px !important;border-radius:16px !important;
+  background:linear-gradient(135deg,#262B45 0%,#343B63 100%) !important;border:1px solid #2C335A !important;border-left:7px solid #F5C451 !important;box-shadow:0 10px 24px -16px rgba(38,43,69,.6) !important;}
+html body main.main-dash .kt-card-ic{font-size:38px !important;line-height:1 !important;color:#fff !important;}
+html body main.main-dash .kt-card > div{flex:1 !important;min-width:0 !important;display:flex !important;flex-direction:column !important;gap:4px !important;}
+html body main.main-dash .kt-card b{font:800 25px 'Poppins','Inter',sans-serif !important;color:#fff !important;}
+html body main.main-dash .kt-card small{font:600 16.5px/1.45 'Inter',sans-serif !important;color:#D9DCEA !important;}
+html body main.main-dash .kt-card .btn.btn-ghost{padding:11px 30px !important;font-size:17px !important;font-weight:800 !important;border-radius:12px !important;color:#fff !important;background:rgba(255,255,255,.08) !important;border:2px solid rgba(255,255,255,.75) !important;}
+html body main.main-dash .kt-card .btn.btn-ghost:hover{background:#fff !important;color:#262B45 !important;}
+@media (max-height:820px) and (min-width:1001px){html body main.main-dash .kt-card{padding:8px 20px !important;margin-bottom:10px !important;} html body main.main-dash .kt-card-ic{font-size:28px !important;} html body main.main-dash .kt-card b{font-size:20px !important;} html body main.main-dash .kt-card small{font-size:14px !important;} html body main.main-dash .kt-card .btn.btn-ghost{padding:6px 22px !important;font-size:15px !important;}}
+@media (max-width:700px){html body main.main-dash .kt-card{flex-wrap:wrap !important;padding:16px !important;} html body main.main-dash .kt-card .btn{width:100% !important;}}
 /* EA PA phone menu */
 .mobile-menu-btn{display:none;}
 @media(max-width:760px){
@@ -960,7 +971,7 @@ function dayStatusLine(d, st, sc){
 function ktBanner(){
   const d = COURSE.days.find((x) => x.modules.some((m) => m.kind === "tools")); if(!d) return "";
   const m = d.modules.find((x) => x.kind === "tools");
-  return `<div class="kt-card"><span class="kt-card-ic" aria-hidden="true">🧰</span><div><b>Know Your Tools</b><small>Every tool the Closing Specialist uses, and the ones to open every time you log in.</small></div>
+  return `<div class="kt-card"><span class="kt-card-ic" aria-hidden="true">🧰</span><div><b>Know Your Tools</b><small>Every tool the ${esc(COURSE.role || "legal assistant")} uses, and where to find each one.</small></div>
     <button type="button" class="btn btn-ghost" onclick="openModule(${d.day},'${m.id}')">Review</button></div>`;
 }
 function statsBand(sc){
