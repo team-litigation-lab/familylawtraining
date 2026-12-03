@@ -129,6 +129,8 @@ async function useTicketOnce(kv, ticket) {
   await kv.put(key, "1", { expirationTtl: 600 });
   return true;
 }
+// This program's topic key on the LSH Training Portal (functions/_programs.js there).
+const PROGRAM_TOPIC = "FAMILY LAW";
 async function readPortalTicket(env, ticket, why = {}) {
   if (!portalSecret(env)) { why.r = "format"; return null; }
   const parts = String(ticket || "").split(".");
@@ -138,6 +140,8 @@ async function readPortalTicket(env, ticket, why = {}) {
   let t; try { t = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(parts[0].replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0)))); } catch (e) { why.r = "format"; return null; }
   const exp = Number(t && t.exp);
   if (!exp || Date.now() > exp || exp - Date.now() > PORTAL_TICKET_MAX_MS) { why.r = "expired"; return null; }
+  // the ticket's audience (COURSE-PROGRAMS.md 5): one made for another program is refused here
+  if (t.p ? String(t.p) !== PROGRAM_TOPIC : String(env.SSO_REQUIRE_AUDIENCE || "") === "1") { why.r = "audience"; return null; }
   if (t.r === "s") return { system: true };   // the Portal's own server-side tools (sign-in check, registration import): never given to a person
   if (t.r === "a") return { admin: true, name: String(t.n || "").trim().slice(0, 60) };   // an administrator signed in on the Portal (their own admin account)
   const first = String(t.first || "").trim(), last = String(t.last || "").trim(), batch = String(t.b || "").trim();
@@ -230,7 +234,28 @@ async function listAll(env, prefix) {
     r.keys.forEach((k) => out.push(k.name));
     cursor = r.list_complete ? undefined : r.cursor;
   } while (cursor);
-  return out;
+  return withoutBlocked(env, out);
+}
+/* ---------- 🚫 trainees whose access the LSH Training Portal closed (COURSE-PROGRAMS.md on the Portal) ----------
+   access:blocked = {ids: {"<trainee id>": {why: "offboarded", name, batch, at, by: "portal", reason, portalUser}}}, written by the
+   Portal (functions/_ft-block.js programBlock / programUnblock). A trainee on it leaves every list here (listAll drops every key of
+   theirs) and isn't signed in from a Portal ticket. */
+const BLOCK_KEY = "access:blocked";
+const BLOCK_MSG = "Your access to this program has been revoked. Contact your trainer if you believe this is a mistake.";
+let BLOCKED = { at: 0, ids: {} };
+async function blockedIds(env, fresh) {
+  const kv = kvOf(env);
+  if (!kv) return {};
+  if (fresh || Date.now() - BLOCKED.at > 60000) {
+    let v = null; try { v = JSON.parse((await kv.get(BLOCK_KEY)) || "null"); } catch (e) { v = null; }
+    BLOCKED = { at: Date.now(), ids: (v && v.ids && typeof v.ids === "object") ? v.ids : {} };
+  }
+  return BLOCKED.ids;
+}
+const keyTrainee = (k) => String(k).slice(String(k).lastIndexOf(":") + 1);
+async function withoutBlocked(env, keys) {
+  const b = await blockedIds(env);
+  return Object.keys(b).length ? keys.filter((k) => k === BLOCK_KEY || !b[keyTrainee(k)]) : keys;
 }
 
 /* ---------- 🕘 automatic Time In: a trainee's first visit today ----------
@@ -304,6 +329,7 @@ export default {
         }
         if (id && id !== chosen && id !== newId && id !== rawId && id !== legacyId) return json({ error: "Name/batch don't match this session" }, 403);
         if (id && id !== chosen && (id === newId || id === rawId || id === legacyId)) { chosen = id; existing = await kv.get(`trainee:${id}`); }
+        if ((await blockedIds(env, true))[chosen]) return json({ error: BLOCK_MSG, code: "access-offboarded" }, 403);
         return json({ id: chosen, token: await makeToken(env, "t", chosen, SESSION_IDLE_HOURS), existing: existing ? JSON.parse(existing) : null, batch: canonicalBatch(batch) || String(batch || "").trim() });
       };
       if (path === "/api/auth/trainee") {
@@ -337,9 +363,13 @@ export default {
         const { ticket } = await request.json().catch(() => ({}));
         const why = {};
         const who = await readPortalTicket(env, ticket, why);
+        if (!who && why.r === "audience") return json({ error: "This sign-in link was made for another program. Open Family Law Training from the LSH Training Portal.", code: "audience" }, 401);
         if (!who) return json({ error: why.r === "signature"
           ? "The LSH Training Portal couldn't be verified (code: bad-signature). Please tell your administrator: the Portal and this program need the same sign-in secret."
           : "This sign-in link has expired. Open the program again from the LSH Training Portal.", code: why.r || "format" }, 401);
+        if (who.system || !who.admin) {
+          if (!(await useTicketOnce(kv, ticket))) return json({ error: "This sign-in link was already used. Open the program again from the LSH Training Portal.", code: "used" }, 401);
+        }
         if (who.system) return json({ admin: true, token: await makeToken(env, "a", "admin", SESSION_IDLE_HOURS) });
         if (who.admin) {
           // Single sign-on for trainers too: an administrator signed in on the Main Portal opens every program as a
@@ -349,6 +379,7 @@ export default {
           return json({ admin: true, name: who.name, token: await makeToken(env, "a", "admin", SESSION_IDLE_HOURS) });
         }
         const res = await traineeSession(who.name, who.batch, "");
+        if (!res.ok) return res;
         const out = await res.json();
         // The Portal's approval is the only trainee approval: a trainee it signs in is approved here too
         // (unless an admin here rejected them), so this program never shows "Registration Pending Approval".

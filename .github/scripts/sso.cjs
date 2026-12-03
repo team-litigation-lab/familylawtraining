@@ -47,6 +47,22 @@ const ticket = (t, secret = SECRET) => { const p = b64u(JSON.stringify(t)); retu
   r = await call(base, '/api/auth/portal', { ticket: aT });
   assert.equal(r.status, 401); assert.equal(r.j.code, 'used', 'an admin ticket works once');
 
+  // The Portal's contract (COURSE-PROGRAMS.md): a trainee ticket works once, a ticket made for another program is refused,
+  // and a trainee on access:blocked is signed in no more and leaves every list.
+  const tT = ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'FAMILY LAW', exp: exp() });
+  r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.status, 200, JSON.stringify(r.j));
+  r = await call(base, '/api/auth/portal', { ticket: tT }); assert.equal(r.j.code, 'used', 'a trainee ticket works once');
+  r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'HEALTH SUBRO', exp: exp() }) });
+  assert.equal(r.status, 401); assert.equal(r.j.code, 'audience', 'a ticket for another program is refused');
+  r = await call(Object.assign({}, base, { SSO_REQUIRE_AUDIENCE: '1' }), '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', exp: exp() }) });
+  assert.equal(r.j.code, 'audience', 'SSO_REQUIRE_AUDIENCE=1 refuses a ticket with no audience');
+  store.set('fl:access:blocked', JSON.stringify({ ids: { 'sam-lee--b100926': { why: 'offboarded' } } }));
+  r = await call(base, '/api/auth/portal', { ticket: ticket({ first: 'Sam', last: 'Lee', b: 'B100926', p: 'FAMILY LAW', exp: exp() }) });
+  assert.equal(r.status, 403); assert.equal(r.j.code, 'access-offboarded', 'a blocked trainee is refused');
+  r = await call(base, '/api/storage/list', { prefix: 'trainee:' }, aTok);
+  assert.ok(!JSON.stringify(r.j).includes('sam-lee--b100926'), 'a blocked trainee leaves the lists');
+  store.delete('fl:access:blocked');
+
   r = await call(base, '/api/auth/trainee', { name: 'Jane Doe', batch: 'B100926' });
   assert.equal(r.status, 403); assert.equal(r.j.error, 'portal-required');
 
