@@ -1,0 +1,1727 @@
+{
+ "day": 3,
+ "title": "Divorce, Support and Other Family Court Proceedings",
+ "subtitle": "The divorce process, the roles of LLPs and paralegals, child custody and support, guardians ad litem, DCFS, alimony, debt allocation, and other family court proceedings such as protective orders, paternity, modification, enforcement, adoption and name changes.",
+ "objective": "Equip family law legal assistants with a comprehensive understanding of the legal and procedural aspects of divorce, including child custody and support, alimony (spousal support), debt allocation, and other related court proceedings.",
+ "learningOutcomes": [
+  "You will be able to distinguish no-fault, fault, contested and uncontested divorce, and put the seven steps of the divorce process in order, including California's 30-day response deadline and six-month waiting period.",
+  "You will be able to explain what Licensed Legal Practitioners may do in some states, and what a paralegal may and may not do under attorney supervision in California.",
+  "You will be able to describe how child custody and child support are decided, including state guideline models, the factors that affect support, and how support is modified and enforced.",
+  "You will be able to explain the roles of a Guardian ad Litem and of DCFS in custody, dependency and juvenile matters.",
+  "You will be able to identify the types of alimony, the factors courts weigh, and the events that modify or end it, and classify marital and separate debts for allocation.",
+  "You will be able to outline other family court proceedings: protective orders, paternity actions, modification and enforcement, adoption, and name changes."
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The Day 3 title, objective and agenda. The day covers divorce, child custody and support, alimony, debt allocation and other family court proceedings.",
+   "keyPoints": [
+    "Objective: understand the legal and procedural aspects of divorce, including custody and support, alimony, debt allocation and related proceedings.",
+    "Agenda: Divorce; Child Custody and Support; Alimony/Spousal Support; Debt Allocation; Other Court Proceedings.",
+    "The material is written for legal support staff who assist family law attorneys."
+   ]
+  },
+  {
+   "title": "Divorce: Types and Process",
+   "start": 4,
+   "end": 7,
+   "summary": "Divorce legally ends a marriage and lets the court decide property, custody and support. The deck sets out four types of divorce and a seven-step process from petition to final judgment.",
+   "keyPoints": [
+    "No-fault divorce rests on irreconcilable differences; fault divorce requires proof of misconduct. California is no-fault only.",
+    "Contested divorces need the court to resolve disputes; uncontested divorces are faster and cheaper.",
+    "Process: petition (FL-100), service, response (FL-120, due 30 days after service), discovery, settlement negotiations, trial, final judgment.",
+    "In California the marriage cannot end until at least six months after service of the summons and petition (or the respondent's appearance)."
+   ]
+  },
+  {
+   "title": "LLPs and Paralegals in Divorce Cases",
+   "start": 8,
+   "end": 20,
+   "summary": "Some states license Licensed Legal Practitioners (LLPs) who may give limited legal advice and help with document preparation, negotiation and family law matters. California does not license LLPs. Paralegals may not give legal advice or represent clients, but handle documents, client communication, research, filing, trial preparation and administrative work under attorney supervision.",
+   "keyPoints": [
+    "LLPs exist only in some states; their scope depends on the jurisdiction, and California has no LLP license.",
+    "LLPs can be a cost-effective option for uncontested divorces and simple asset division.",
+    "Paralegals are prohibited from giving legal advice, representing clients or practicing law; in California, advising on legal responses without attorney supervision is the unauthorized practice of law.",
+    "Paralegal duties: document preparation, client communication, legal research, filing and organizing, trial preparation and administrative support."
+   ]
+  },
+  {
+   "title": "Child Custody and Child Support",
+   "start": 21,
+   "end": 34,
+   "summary": "Custody decides who makes decisions for the child and where the child lives; support covers the child's living and education costs. Support is set by state guidelines and adjusted for income, the child's needs, parenting time and healthcare. Orders can be modified after a significant change and enforced through garnishment, contempt or license suspension.",
+   "keyPoints": [
+    "All custody and support decisions are guided by the best interests of the child.",
+    "Guideline models: income shares (both parents contribute by income) and percentage of income (non-custodial parent pays a fixed percentage). California uses its own statewide formula (Fam. Code 4055).",
+    "Factors: both parents' incomes (including imputed income), the child's needs, parenting time and healthcare costs.",
+    "Either parent may ask to modify support after a significant change; in California the change can go back only to the filing date.",
+    "Enforcement tools: wage garnishment, contempt and driver's license suspension."
+   ]
+  },
+  {
+   "title": "Guardian ad Litem",
+   "start": 35,
+   "end": 39,
+   "summary": "A Guardian ad Litem is a court-appointed, neutral person who represents the best interests of a child or incapacitated person, investigates, reports to the court and gives the child a voice.",
+   "keyPoints": [
+    "Roles: investigate, represent the child's best interests, give the child a voice, monitor the case and report to the court.",
+    "The GAL is neutral and advocates only for the child's welfare; the role ends when the court resolves the issues.",
+    "GALs are often attorneys or people with specialized training in child welfare and family law."
+   ]
+  },
+  {
+   "title": "DCFS in Juvenile Cases",
+   "start": 40,
+   "end": 49,
+   "summary": "The Department of Children and Family Services protects children from abuse and neglect. It investigates, removes children when needed, supervises case plans, reports to the court, oversees foster and adoptive placements and works with other agencies. In California, delinquency cases belong to probation and the District Attorney.",
+   "keyPoints": [
+    "Child protection: investigate abuse, neglect or abandonment and place children in temporary foster care if necessary.",
+    "Family welfare: case plans with counseling, parenting classes and reunification services.",
+    "Court: the social worker files the dependency petition and reports to the juvenile court, which decides removal and permanent plans such as guardianship or adoption.",
+    "In California, delinquency cases are handled by the Probation Department and the District Attorney, not DCFS."
+   ]
+  },
+  {
+   "title": "Alimony / Spousal Support",
+   "start": 50,
+   "end": 70,
+   "summary": "Alimony helps a lower-earning spouse keep a reasonable standard of living after divorce. The deck covers five types, seven factors, modification and termination, enforcement, and practical considerations for a spouse seeking support.",
+   "keyPoints": [
+    "Types: temporary, rehabilitative, permanent, reimbursement and lump-sum.",
+    "Factors: length of marriage, contributions, earning capacity, standard of living, age and health, property division and conduct.",
+    "In California, a marriage of 10 years or more is presumed long; for shorter marriages support generally lasts about half the length of the marriage.",
+    "In California support ends on the recipient's remarriage or either party's death unless agreed otherwise in writing; cohabitation creates a presumption of reduced need.",
+    "Unpaid support can be enforced by wage garnishment, liens or contempt."
+   ]
+  },
+  {
+   "title": "Debt Allocation",
+   "start": 71,
+   "end": 86,
+   "summary": "Debt allocation decides who pays which debts after divorce. Courts separate marital debt from separate debt, apply community property or equitable distribution rules, and consider who incurred the debt and each spouse's ability to pay.",
+   "keyPoints": [
+    "Marital debt is incurred during the marriage; separate debt is incurred before marriage or after separation.",
+    "California is a community property state: marital debts are generally divided equally.",
+    "Common debts: mortgage, credit cards, student loans, car loans and personal loans. In California, education loans are assigned to the spouse who received the education.",
+    "Both spouses must fully disclose their debts.",
+    "Child support and alimony cannot be discharged in bankruptcy."
+   ]
+  },
+  {
+   "title": "Protective Orders and Paternity",
+   "start": 87,
+   "end": 94,
+   "summary": "Family courts also hear protective order and paternity cases. Protective orders include domestic violence, emergency and civil harassment orders. Paternity actions establish legal fatherhood for unmarried parents.",
+   "keyPoints": [
+    "Domestic violence orders restrict the abuser's contact and proximity.",
+    "Emergency protective orders are short; in California an EPO lasts up to 5 court days or 7 calendar days, whichever comes first.",
+    "Civil harassment orders cover people outside a domestic relationship, such as neighbors or coworkers.",
+    "Process: petition, hearing, order binding the respondent; violations can bring criminal penalties.",
+    "Unmarried parents need a paternity action (or a valid voluntary declaration) to establish legal fatherhood for support and visitation."
+   ]
+  },
+  {
+   "title": "Modification and Enforcement",
+   "start": 95,
+   "end": 102,
+   "summary": "Orders can be modified after a change in income, custody circumstances or relocation, and enforced when a party does not comply.",
+   "keyPoints": [
+    "Common reasons for modification: change in income, changes in custody circumstances, relocation.",
+    "The requesting parent files a motion; the court decides whether the change is in the child's best interests or fair to both parties.",
+    "Enforcement: the aggrieved party files for enforcement; the court holds a hearing and orders a remedy.",
+    "Wage garnishment takes part of a non-paying spouse's wages for child support or alimony."
+   ]
+  },
+  {
+   "title": "Adoption and Name Change",
+   "start": 103,
+   "end": 112,
+   "summary": "Adoption makes an individual or couple the legal parents of a child, through domestic, international or stepparent adoption. Name change proceedings follow divorce, marriage or personal reasons. The deck closes with a conclusion and thank-you slide.",
+   "keyPoints": [
+    "Types of adoption: domestic, international and stepparent.",
+    "Adoption process: petition (often with an agency), then the court evaluates suitability and the child's best interests.",
+    "A former name can be restored in the divorce judgment; otherwise a court petition is needed.",
+    "Name change process: petition with reasons, then an order if the court finds the change proper."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "No-Fault Divorce",
+   "definition": "A divorce based on irreconcilable differences, with no proof of wrongdoing required. California allows only no-fault divorce."
+  },
+  {
+   "term": "Contested Divorce",
+   "definition": "A divorce in which the spouses disagree on key terms, so the court must resolve the disputes."
+  },
+  {
+   "term": "Uncontested Divorce",
+   "definition": "A divorce in which the spouses agree on the terms, usually making the process faster and less costly."
+  },
+  {
+   "term": "Petition (FL-100)",
+   "definition": "The court filing that starts a divorce case in California."
+  },
+  {
+   "term": "Response (FL-120)",
+   "definition": "The respondent's filing in a California divorce, due 30 days after service."
+  },
+  {
+   "term": "Service of Process",
+   "definition": "Officially delivering the court papers to the other spouse."
+  },
+  {
+   "term": "Discovery",
+   "definition": "The stage in which both parties exchange information about assets, income and liabilities."
+  },
+  {
+   "term": "Licensed Legal Practitioner (LLP)",
+   "definition": "A non-lawyer licensed in some states to give limited legal advice and help with family law matters. California does not license LLPs."
+  },
+  {
+   "term": "Unauthorized Practice of Law (UPL)",
+   "definition": "Giving legal advice or representing clients without a law license; paralegals must avoid it."
+  },
+  {
+   "term": "Child Custody",
+   "definition": "The legal decision about which parent makes decisions for a child and with whom the child lives."
+  },
+  {
+   "term": "Child Support",
+   "definition": "Financial assistance one parent must provide for a child's living and education expenses after divorce or separation."
+  },
+  {
+   "term": "Income Shares Model",
+   "definition": "A guideline model in which both parents contribute to child support in proportion to their incomes."
+  },
+  {
+   "term": "Imputed Income",
+   "definition": "Income a court attributes to a parent who is unemployed or underemployed when setting support."
+  },
+  {
+   "term": "Guardian ad Litem (GAL)",
+   "definition": "A court-appointed, neutral person who represents the best interests of a child or incapacitated person in a legal proceeding."
+  },
+  {
+   "term": "DCFS",
+   "definition": "Department of Children and Family Services, the child welfare agency that investigates abuse and neglect and supervises dependency cases."
+  },
+  {
+   "term": "Alimony (Spousal Support)",
+   "definition": "Financial support paid to a lower-earning spouse after divorce to help maintain the marital standard of living."
+  },
+  {
+   "term": "Rehabilitative Alimony",
+   "definition": "Time-limited support while the recipient gains skills or education to become self-supporting."
+  },
+  {
+   "term": "Marital (Community) Debt",
+   "definition": "Debt incurred during the marriage, which is typically divided between the spouses."
+  },
+  {
+   "term": "Emergency Protective Order (EPO)",
+   "definition": "A short-term protective order requested by law enforcement; in California it lasts up to 5 court days or 7 calendar days."
+  },
+  {
+   "term": "Wage Garnishment",
+   "definition": "An order that a portion of a person's wages be withheld to pay support or another debt; in California support orders include an earnings assignment."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Family Law Training Day 3",
+   "text": "Title slide: 'Family Law, Training Day 3' with the Legal Support Help logo, over an image of a gavel and two wedding rings."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: Equip family law legal assistants with a comprehensive understanding of the legal and procedural aspects of divorce, including child custody and support, alimony (spousal support), debt allocation, and other related court proceedings."
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training Agenda: Divorce; Child Custody and Support; Alimony/Spousal Support; Debt Allocation; Other Court Proceedings."
+  },
+  {
+   "n": 4,
+   "title": "Divorce: Definition",
+   "text": "Divorce is the legal process that ends a marriage. The court addresses issues such as property division, child custody, support, and other conflicts between the spouses."
+  },
+  {
+   "n": 5,
+   "title": "Types of Divorce",
+   "text": "No-Fault Divorce: based on irreconcilable differences; no proof of wrongdoing required. Fault Divorce: requires proof of misconduct (e.g., infidelity, abuse); not available in California, which is no-fault only. Contested Divorce: the spouses disagree on key terms, requiring court resolution. Uncontested Divorce: the spouses agree on terms, leading to a faster, less costly process."
+  },
+  {
+   "n": 6,
+   "title": "Process of Divorce (Steps 1-3)",
+   "text": "1. Filing a Petition: one spouse begins the divorce by filing a Petition (FL-100); a lawyer is not required. 2. Service of Process: the petition is officially served on the other spouse. 3. Response: the other spouse has 30 days after service to file a Response (FL-120)."
+  },
+  {
+   "n": 7,
+   "title": "Process of Divorce (Steps 4-7)",
+   "text": "4. Discovery: both parties exchange information about assets, income, and liabilities. 5. Settlement Negotiations: the spouses try to resolve disputes through mediation or collaboration. 6. Trial: if settlement fails, the case goes to trial for a judicial decision. 7. Final Judgment: the final judgment on divorce, custody, support, and property. The marriage ends no sooner than 6 months after service."
+  },
+  {
+   "n": 8,
+   "title": "Licensed Legal Practitioners (LLPs)",
+   "text": "In some states, Licensed Legal Practitioners (LLPs) play significant roles in assisting with divorce cases, though their responsibilities differ based on legal regulations and their defined scopes of practice. Note: not all firms have in-house LLPs, and California does not license LLPs."
+  },
+  {
+   "n": 9,
+   "title": "LLPs: Scope of Practice",
+   "text": "LLPs have a broader scope of practice, which may include giving legal advice and representing clients in certain matters, depending on the jurisdiction. They are a cost-effective option for clients with non-complex divorces, such as uncontested divorces or simple asset division."
+  },
+  {
+   "n": 10,
+   "title": "LLPs: Document Preparation and Filing",
+   "text": "In certain jurisdictions, LLPs are authorized to perform many tasks traditionally handled by attorneys. Document Preparation and Filing: LLPs can prepare and file legal documents such as divorce petitions and parenting plans."
+  },
+  {
+   "n": 11,
+   "title": "LLPs: Legal Advice and Consultation",
+   "text": "In certain jurisdictions, LLPs are authorized to perform many tasks traditionally handled by attorneys. Legal Advice and Consultation: LLPs can provide legal advice within their authorized scope."
+  },
+  {
+   "n": 12,
+   "title": "LLPs: Negotiations and Mediations",
+   "text": "In certain jurisdictions, LLPs are authorized to perform many tasks traditionally handled by attorneys. Negotiations and Mediations: LLPs can assist clients in negotiations and mediations, supporting them through the settlement process."
+  },
+  {
+   "n": 13,
+   "title": "LLPs: Support in Family Law Matters",
+   "text": "In certain jurisdictions, LLPs are authorized to perform many tasks traditionally handled by attorneys. Support in Various Family Law Matters: LLPs can help with custody, visitation, child support, paternity, and modification or enforcement matters."
+  },
+  {
+   "n": 14,
+   "title": "Paralegals: Limits",
+   "text": "Paralegals are prohibited from giving legal advice, representing clients, or engaging in the unauthorized practice of law. For example, in California, advising clients on legal responses or filling out legal questions without attorney supervision is practicing law without a license."
+  },
+  {
+   "n": 15,
+   "title": "Paralegal Duties: Document Preparation",
+   "text": "Document Preparation: drafting petitions, motions, and other court forms; preparing financial disclosure forms, custody agreements, and settlement proposals."
+  },
+  {
+   "n": 16,
+   "title": "Paralegal Duties: Client Communication",
+   "text": "Client Communication: interviewing clients to gather information and giving them case updates; maintaining client files and communication under attorney supervision."
+  },
+  {
+   "n": 17,
+   "title": "Paralegal Duties: Legal Research",
+   "text": "Legal Research: researching case law, statutes, regulations, and precedents; analyzing documents and summarizing findings for attorneys."
+  },
+  {
+   "n": 18,
+   "title": "Paralegal Duties: Filing and Organizing",
+   "text": "Filing and Organizing Documents: filing court documents and managing case files; ensuring compliance with court rules on submissions and deadlines."
+  },
+  {
+   "n": 19,
+   "title": "Paralegal Duties: Trial Preparation",
+   "text": "Trial Preparation: organizing evidence, witness lists, and exhibits; preparing case summaries and timelines."
+  },
+  {
+   "n": 20,
+   "title": "Paralegal Duties: Administrative Support",
+   "text": "Administrative Support: scheduling, managing calendars, and making sure documents are processed on time; communicating with opposing counsel and court personnel."
+  },
+  {
+   "n": 21,
+   "title": "Child Custody: Definition",
+   "text": "Child custody is the legal determination of which parent will make decisions for the child and with whom the child will live. Decisions are based on the best interests of the child."
+  },
+  {
+   "n": 22,
+   "title": "Child Support: Definition",
+   "text": "Child support is the financial assistance one parent is required to provide for a child's living and education expenses after a divorce or separation."
+  },
+  {
+   "n": 23,
+   "title": "Determining Child Support: State Guidelines",
+   "text": "1. State Guidelines: most states use a formula based on both parents' incomes, the number of children, and the child's needs."
+  },
+  {
+   "n": 24,
+   "title": "State Guidelines: Income Shares Model",
+   "text": "Income Shares Model: both parents contribute to child support based on their incomes, taking into account the total cost of raising the child."
+  },
+  {
+   "n": 25,
+   "title": "State Guidelines: Percentage of Income Model",
+   "text": "Percentage of Income Model: the non-custodial parent pays a fixed percentage of their income toward child support. California uses its own statewide formula (Fam. Code 4055)."
+  },
+  {
+   "n": 26,
+   "title": "Factors: Income of Both Parents",
+   "text": "2. Factors Influencing Child Support: Income of both parents, including salaries, bonuses, and investments. Courts may impute income to a parent who is unemployed or underemployed."
+  },
+  {
+   "n": 27,
+   "title": "Factors: Child's Needs",
+   "text": "Child's Needs: special needs, medical costs, and education costs can affect the amount of support."
+  },
+  {
+   "n": 28,
+   "title": "Factors: Parenting Time",
+   "text": "Parenting Time: more time spent with the non-custodial parent may reduce the child support amount."
+  },
+  {
+   "n": 29,
+   "title": "Factors: Healthcare",
+   "text": "Healthcare: the cost of medical insurance and medical expenses may be shared between the parents."
+  },
+  {
+   "n": 30,
+   "title": "Modification of Child Support",
+   "text": "3. Modification and Enforcement: Modification: either parent can petition the court for a change in child support if there is a significant change in circumstances (e.g., loss of income, the child's needs). File promptly: in California a change can only go back to the filing date."
+  },
+  {
+   "n": 31,
+   "title": "Enforcement of Child Support",
+   "text": "Enforcement: if a parent fails to pay, the court can enforce support through wage garnishment, contempt charges, or suspension of driver's licenses."
+  },
+  {
+   "n": 32,
+   "title": "Important Considerations: Parental Communication",
+   "text": "Parental Communication: courts encourage co-parenting and good communication between parents so the child has consistency."
+  },
+  {
+   "n": 33,
+   "title": "Important Considerations: Legal Assistance",
+   "text": "Legal Assistance: parents should consult family law professionals for advice, because laws vary by jurisdiction."
+  },
+  {
+   "n": 34,
+   "title": "Important Considerations: Best Interests of the Child",
+   "text": "Best Interests of the Child: all custody and support decisions are guided by the child's health, safety, and emotional well-being."
+  },
+  {
+   "n": 35,
+   "title": "Guardian ad Litem (GAL): Definition",
+   "text": "A Guardian ad Litem (GAL) is a court-appointed individual who represents the best interests of a child or an incapacitated person in legal proceedings, especially divorce, custody, and adoption cases."
+  },
+  {
+   "n": 36,
+   "title": "GAL: Key Roles",
+   "text": "Key roles of a GAL: investigate the case; represent the child's best interests; provide a voice for the child; monitor the case; report to the court."
+  },
+  {
+   "n": 37,
+   "title": "GAL: Responsibilities",
+   "text": "A GAL is neutral and does not advocate for either party, only for the child's welfare. The role is typically temporary and ends once the court has resolved the issues."
+  },
+  {
+   "n": 38,
+   "title": "GAL: Requirements (Qualifications)",
+   "text": "Requirements: Guardians ad Litem are often attorneys or individuals with specialized training in child welfare and family law, depending on the jurisdiction."
+  },
+  {
+   "n": 39,
+   "title": "GAL: Requirements (Child's Voice)",
+   "text": "Requirements: the GAL ensures the child's voice is heard even when the child cannot participate directly in the proceedings."
+  },
+  {
+   "n": 40,
+   "title": "DCFS in Juvenile Cases",
+   "text": "The Department of Children and Family Services (DCFS) protects children in cases of abuse, neglect, and other safety risks. It plays a key role in juvenile and family law cases."
+  },
+  {
+   "n": 41,
+   "title": "Key Roles of DCFS: Child Protection",
+   "text": "Child Protection: investigating allegations of abuse, neglect, or abandonment; removing children from unsafe homes and placing them in temporary foster care if necessary."
+  },
+  {
+   "n": 42,
+   "title": "Key Roles of DCFS: Supervising Family Welfare",
+   "text": "Supervising Family Welfare: creating case plans (counseling, parenting classes, and services aimed at reunification); supporting families dealing with substance abuse, mental health issues, or domestic violence."
+  },
+  {
+   "n": 43,
+   "title": "Key Roles of DCFS: Court Involvement",
+   "text": "Court Involvement: reporting to the court on the child's well-being and progress on the case plan; advocating for the child's best interests, including recommending foster care, adoption, or other permanent solutions."
+  },
+  {
+   "n": 44,
+   "title": "Key Roles of DCFS: Foster Care and Adoption",
+   "text": "Foster Care and Adoption: overseeing placement in foster or adoptive homes when reunification is not possible; ensuring foster and adoptive families meet legal and safety standards."
+  },
+  {
+   "n": 45,
+   "title": "Key Roles of DCFS: Juvenile Justice Cases",
+   "text": "Juvenile Justice Cases: in California, juvenile delinquency cases are handled by the Probation Department and the District Attorney, not DCFS. DCFS stays involved when the youth is also a dependent child."
+  },
+  {
+   "n": 46,
+   "title": "Key Roles of DCFS: Collaborating with Agencies",
+   "text": "Collaborating with Other Agencies: DCFS works with law enforcement, mental health providers, schools, and community organizations."
+  },
+  {
+   "n": 47,
+   "title": "DCFS Role in Court",
+   "text": "DCFS social workers testify in juvenile court on child welfare, investigations, and recommendations. In abuse or neglect cases, the DCFS social worker files the dependency petition; the juvenile court decides removal and any guardianship or adoption."
+  },
+  {
+   "n": 48,
+   "title": "Importance of DCFS",
+   "text": "DCFS aims to protect children, promote their well-being, and support family stability."
+  },
+  {
+   "n": 49,
+   "title": "Importance of DCFS: Summary",
+   "text": "DCFS plays a vital role in juvenile cases by intervening when there are safety risks, supporting families, and upholding the best interests of the child."
+  },
+  {
+   "n": 50,
+   "title": "Alimony / Spousal Support: Definition",
+   "text": "Alimony (spousal support) is financial assistance paid to a lower-earning spouse after divorce to help maintain the standard of living established during the marriage."
+  },
+  {
+   "n": 51,
+   "title": "Types of Alimony: Temporary",
+   "text": "1. Temporary Alimony: paid during the divorce process, until the final decree."
+  },
+  {
+   "n": 52,
+   "title": "Types of Alimony: Rehabilitative",
+   "text": "2. Rehabilitative Alimony: support while the recipient acquires skills or education to become self-supporting; typically time-limited."
+  },
+  {
+   "n": 53,
+   "title": "Types of Alimony: Permanent",
+   "text": "3. Permanent Alimony: paid indefinitely, usually after long-term marriages where the recipient is unlikely to become independent because of age, health, or career interruption."
+  },
+  {
+   "n": 54,
+   "title": "Types of Alimony: Reimbursement",
+   "text": "4. Reimbursement Alimony: repays a spouse who supported the other through education or career advancement (for example, by paying for schooling)."
+  },
+  {
+   "n": 55,
+   "title": "Types of Alimony: Lump-Sum",
+   "text": "5. Lump-Sum Alimony: a one-time, fixed payment instead of monthly payments."
+  },
+  {
+   "n": 56,
+   "title": "Factors: Length of the Marriage",
+   "text": "1. Length of the Marriage: long marriages (e.g., 10 years or more) are more likely to result in long-term or permanent alimony. Shorter marriages: in California, support generally lasts about half the length of the marriage."
+  },
+  {
+   "n": 57,
+   "title": "Factors: Contributions",
+   "text": "2. Financial and Non-Financial Contributions: courts consider contributions such as caring for children or supporting the other spouse's career, even if that spouse earned no income."
+  },
+  {
+   "n": 58,
+   "title": "Factors: Earning Capacity",
+   "text": "3. Earning Capacity of Both Spouses: each spouse's ability to support themselves and the other spouse's needs."
+  },
+  {
+   "n": 59,
+   "title": "Factors: Standard of Living",
+   "text": "4. Standard of Living: courts aim to let the recipient maintain a standard of living similar to that during the marriage, to the extent possible."
+  },
+  {
+   "n": 60,
+   "title": "Factors: Age and Health",
+   "text": "5. Age and Health: older spouses or those with health issues may be awarded alimony if they cannot support themselves adequately."
+  },
+  {
+   "n": 61,
+   "title": "Factors: Financial and Property Distribution",
+   "text": "6. Financial and Property Distribution: the division of marital property may affect alimony; a significant asset division could reduce the need for support."
+  },
+  {
+   "n": 62,
+   "title": "Factors: Conduct of the Parties",
+   "text": "7. Conduct of the Parties: in some cases, fault or misconduct (such as adultery or abuse) may influence alimony decisions, but this varies by jurisdiction."
+  },
+  {
+   "n": 63,
+   "title": "Alimony Modification",
+   "text": "1. Modification: alimony can be modified because of significant changes, such as increased payer income, reduced recipient needs, or recipient remarriage."
+  },
+  {
+   "n": 64,
+   "title": "Alimony Termination",
+   "text": "2. Termination: alimony ends if the recipient remarries. Cohabitation can justify a reduction; payer hardship, a modification."
+  },
+  {
+   "n": 65,
+   "title": "Alimony and Death",
+   "text": "3. Death: alimony typically terminates on the death of either spouse, though agreements may specify otherwise."
+  },
+  {
+   "n": 66,
+   "title": "Enforcement of Alimony: Court Enforcement",
+   "text": "If alimony is unpaid, the recipient can ask the court to enforce it through wage garnishment, property liens, or other remedies."
+  },
+  {
+   "n": 67,
+   "title": "Enforcement of Alimony: Contempt",
+   "text": "Contempt of Court: a payer who fails to comply with an alimony order may be held in contempt of court."
+  },
+  {
+   "n": 68,
+   "title": "Considerations: Document Financial Needs",
+   "text": "Considerations for spouses seeking alimony: Document Financial Needs: keep thorough records of living expenses, debts, and income."
+  },
+  {
+   "n": 69,
+   "title": "Considerations: Seek Legal Counsel",
+   "text": "Seek Legal Counsel: understanding state laws and what amount and duration are reasonable requires professional guidance."
+  },
+  {
+   "n": 70,
+   "title": "Considerations: Negotiation",
+   "text": "Negotiation: alimony can be negotiated during settlement to avoid lengthy litigation."
+  },
+  {
+   "n": 71,
+   "title": "Debt Allocation: Definition",
+   "text": "Debt allocation determines how marital debts are divided in a divorce, which affects both spouses' financial futures."
+  },
+  {
+   "n": 72,
+   "title": "Marital vs. Separate Debt: Marital Debt",
+   "text": "1. Marital vs. Separate Debt: Marital debt is debt incurred during the marriage and is typically divided between the spouses."
+  },
+  {
+   "n": 73,
+   "title": "Marital vs. Separate Debt: Separate Debt",
+   "text": "Separate debt is debt incurred before the marriage or after separation; it is usually the responsibility of the individual who incurred it."
+  },
+  {
+   "n": 74,
+   "title": "Factors: State Laws",
+   "text": "2. Factors in Debt Allocation: State Laws: community property states (such as California) generally split marital debts equally; equitable distribution states divide them fairly, though not necessarily equally."
+  },
+  {
+   "n": 75,
+   "title": "Factors: Who Incurred the Debt",
+   "text": "Who Incurred the Debt: courts consider who incurred the debt and its purpose; debts for family necessities (such as a mortgage or healthcare) are more likely to be divided equally."
+  },
+  {
+   "n": 76,
+   "title": "Factors: Ability to Pay",
+   "text": "Ability to Pay: the court may consider each spouse's financial ability to repay and allocate debts fairly."
+  },
+  {
+   "n": 77,
+   "title": "Common Marital Debt: Mortgage",
+   "text": "1. Mortgage: often the major marital debt. The home may be sold and the proceeds split, or the mortgage may be assigned to one spouse while the other is compensated with other assets."
+  },
+  {
+   "n": 78,
+   "title": "Common Marital Debt: Credit Card",
+   "text": "2. Credit Card Debt: credit card debt from the marriage is usually marital and is typically split if used for household or joint expenses."
+  },
+  {
+   "n": 79,
+   "title": "Common Marital Debt: Student Loans",
+   "text": "3. Student Loans: usually separate debt, but if they benefited both spouses or were jointly incurred, courts may consider them marital debt. In California, education loans are assigned to the spouse who received the education."
+  },
+  {
+   "n": 80,
+   "title": "Common Marital Debt: Car Loans",
+   "text": "4. Car Loans: cars bought during the marriage are usually divided, and the spouse who keeps the car usually assumes the loan."
+  },
+  {
+   "n": 81,
+   "title": "Common Marital Debt: Personal Loans",
+   "text": "5. Personal Loans: loans taken during the marriage for joint expenses (such as vacations or home improvements) may be divided."
+  },
+  {
+   "n": 82,
+   "title": "Considerations and Tips: Documentation",
+   "text": "1. Documentation: both spouses must fully disclose their debts, including credit cards, loans, and mortgages."
+  },
+  {
+   "n": 83,
+   "title": "Considerations and Tips: Negotiation and Settlement",
+   "text": "2. Negotiation and Settlement: spouses can negotiate the division of debt, for example through mediation, to avoid litigation."
+  },
+  {
+   "n": 84,
+   "title": "Considerations and Tips: Impact on Future Finances",
+   "text": "3. Impact on Future Finances: debt division affects credit; spouses should plan for repayment and future access to credit."
+  },
+  {
+   "n": 85,
+   "title": "Considerations and Tips: Debt and Bankruptcy",
+   "text": "4. Debt and Bankruptcy: a spouse may consider bankruptcy, but child support, alimony, and some other obligations cannot be discharged."
+  },
+  {
+   "n": 86,
+   "title": "Considerations and Tips: Enforcement",
+   "text": "5. Enforcement: if a spouse fails to follow a debt allocation order, the other spouse can seek court enforcement, including wage garnishment."
+  },
+  {
+   "n": 87,
+   "title": "Other Court Proceedings in Family Law",
+   "text": "Family law court proceedings extend beyond divorce to child-related matters, protection orders, paternity, modifications, and enforcement."
+  },
+  {
+   "n": 88,
+   "title": "Protective Orders",
+   "text": "Protective orders (restraining orders) safeguard individuals from abuse, harassment, stalking, or threats, often in domestic violence situations."
+  },
+  {
+   "n": 89,
+   "title": "Types of Protective Orders: Domestic Violence",
+   "text": "Domestic Violence Protection Orders: restrict the abuser's contact with and proximity to the victim."
+  },
+  {
+   "n": 90,
+   "title": "Types of Protective Orders: Emergency",
+   "text": "Emergency Protective Orders: often granted temporarily until a hearing can be held to determine whether a longer-term order is necessary. In California, an EPO lasts up to 5 court days or 7 calendar days, whichever comes first."
+  },
+  {
+   "n": 91,
+   "title": "Types of Protective Orders: Civil Harassment",
+   "text": "Civil Harassment Orders: address stalking or harassment outside domestic relationships (for example, neighbors or coworkers)."
+  },
+  {
+   "n": 92,
+   "title": "Protective Orders Process",
+   "text": "The petitioner files a petition; the court sets a hearing; if the order is granted, the respondent is bound by it; violating the order can lead to criminal penalties."
+  },
+  {
+   "n": 93,
+   "title": "Paternity Actions",
+   "text": "Paternity actions establish a child's biological father in order to determine custody, visitation, and child support rights."
+  },
+  {
+   "n": 94,
+   "title": "Paternity Actions: When Needed",
+   "text": "When needed: if the parents are unmarried, a paternity action is necessary to establish legal fatherhood; to make sure the father is legally responsible for child support, or to grant him parental rights and visitation."
+  },
+  {
+   "n": 95,
+   "title": "Modification Proceedings",
+   "text": "Changes after divorce may require modifying court orders for custody, support, or alimony."
+  },
+  {
+   "n": 96,
+   "title": "Reasons for Modification: Change in Income",
+   "text": "Change in Income: a significant increase or decrease in one parent's income may warrant an adjustment to child support or alimony."
+  },
+  {
+   "n": 97,
+   "title": "Reasons for Modification: Changes in Custody",
+   "text": "Changes in Custody: a parent may seek custody changes because of shifts in living conditions, health, or the child's welfare."
+  },
+  {
+   "n": 98,
+   "title": "Reasons for Modification: Relocation",
+   "text": "Relocation: a parent's long-distance move may require modifying custody and visitation arrangements."
+  },
+  {
+   "n": 99,
+   "title": "Modification Proceedings Process",
+   "text": "The requesting parent files a motion with the court to modify an existing order. The court reviews the request and determines whether the change is in the best interests of the child or fair to both parties."
+  },
+  {
+   "n": 100,
+   "title": "Enforcement Actions",
+   "text": "Enforcement ensures compliance with family law orders. If one party fails to comply, the other can seek court action."
+  },
+  {
+   "n": 101,
+   "title": "Common Enforcement Actions: Wage Garnishment",
+   "text": "Wage Garnishment: the court may order a non-paying spouse to have a portion of their wages withheld to pay child support or alimony."
+  },
+  {
+   "n": 102,
+   "title": "Enforcement Actions Process",
+   "text": "The aggrieved party files a petition for enforcement outlining the non-compliance. The court then holds a hearing and determines the appropriate remedy, which may include penalties or legal actions to compel compliance."
+  },
+  {
+   "n": 103,
+   "title": "Child Adoption Proceedings",
+   "text": "Adoption is the legal process through which an individual or couple becomes the legal parent(s) of a child who is not their biological offspring. It can be a complex process, often requiring court involvement."
+  },
+  {
+   "n": 104,
+   "title": "Types of Adoption: Domestic",
+   "text": "Types of Adoption. Domestic Adoption: a child is adopted within the same country, often from foster care or through private agencies."
+  },
+  {
+   "n": 105,
+   "title": "Types of Adoption: International",
+   "text": "Types of Adoption. International Adoption: involves adopting a child from another country, subject to international laws and regulations."
+  },
+  {
+   "n": 106,
+   "title": "Types of Adoption: Step-Parent",
+   "text": "Types of Adoption. Step-Parent Adoption: a stepparent adopts their spouse's child, legally establishing the stepparent as the child's legal parent."
+  },
+  {
+   "n": 107,
+   "title": "Child Adoption Proceedings Process",
+   "text": "The adopting party files a petition to adopt the child, often with the help of an adoption agency. The court evaluates the suitability of the adoptive parents and the best interests of the child before granting the adoption."
+  },
+  {
+   "n": 108,
+   "title": "Name Change Proceedings",
+   "text": "In Family Law, individuals may seek to change their names due to divorce, marriage, or personal reasons. A former name can be restored in the divorce judgment; otherwise a court petition is needed."
+  },
+  {
+   "n": 109,
+   "title": "Name Change: Reasons",
+   "text": "Reasons for Name Change: after a divorce, an individual may want to return to their maiden or previous name; a person may seek to change their name for personal or gender identity reasons."
+  },
+  {
+   "n": 110,
+   "title": "Name Change Proceedings Process",
+   "text": "The individual seeking a name change files a petition with the court, usually stating valid reasons. A hearing is scheduled, and if the court finds the name change is in the individual's best interest, it issues an order."
+  },
+  {
+   "n": 111,
+   "title": "Conclusion",
+   "text": "Other court proceedings in Family Law address a wide range of issues beyond divorce, including protection orders, paternity, child custody modifications, enforcement of support orders, and adoption. Each requires careful attention to the facts, legal requirements, and the best interests of the parties involved, especially in cases involving children."
+  },
+  {
+   "n": 112,
+   "title": "Thank You",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures beside a gavel and scales of justice."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    5
+   ],
+   "kind": "Clarification",
+   "title": "California has no fault divorce",
+   "text": "California is a no-fault state. A divorce may be based only on irreconcilable differences that have caused the irremediable breakdown of the marriage, or on permanent legal incapacity to make decisions. Misconduct such as infidelity is not a ground for divorce in California, although domestic violence can matter for custody and support.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 2310 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    6,
+    7
+   ],
+   "kind": "Clarification",
+   "title": "California filing, response and waiting period",
+   "text": "In California the divorce starts with a Petition (form FL-100), and spouses may file without a lawyer. The respondent usually has 30 days after service to file a Response (FL-120), or the petitioner may ask for a default. A judgment cannot end the marriage until six months after service of the summons and petition or the respondent's appearance, whichever is first.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Respond to divorce papers",
+     "url": "https://selfhelp.courts.ca.gov/divorce/respond-options"
+    },
+    {
+     "label": "Cal. Family Code § 2339 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2339/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    8
+   ],
+   "kind": "Clarification",
+   "title": "California does not license LLPs",
+   "text": "Licensed legal paraprofessional programs exist only in some states, and California has no LLP license. The State Bar's paraprofessional proposal was paused by AB 2958 in 2022. In California, non-lawyers who prepare documents for self-represented people are registered Legal Document Assistants, and they may not give legal advice.",
+   "sources": [
+    {
+     "label": "State Bar of California: Archived Paraprofessional Program Working Group",
+     "url": "https://www.calbar.ca.gov/About-Us/Who-We-Are/Committees/California-Paraprofessional-Program-Working-Group"
+    },
+    {
+     "label": "Cal. Bus. & Prof. Code § 6400 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-6400/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    8,
+    10,
+    11,
+    12,
+    13,
+    60
+   ],
+   "kind": "Slide error",
+   "title": "Typos and numbering",
+   "text": "Slide 8 read 'Not all firms has'; it now reads 'have'. Slides 10 to 13 read 'handled by attorney'; they now read 'by attorneys'. On slide 60 the Age and Health factor was numbered 4, repeating the number of Standard of Living; it is factor 5. (California's own spousal support factors, including age and health, are listed in Family Code 4320.)",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    25
+   ],
+   "kind": "Clarification",
+   "title": "California's child support guideline",
+   "text": "California does not use a simple percentage-of-income model. It uses its own statewide uniform guideline formula, based on both parents' net disposable incomes and the higher earner's share of parenting time (CS = K[HN - (H%)(TN)]).",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 4055 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4055/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    30
+   ],
+   "kind": "Clarification",
+   "title": "Modification is retroactive only to the filing date",
+   "text": "In California an order modifying or ending child or spousal support can be made retroactive only to the date the request was filed, or a later date. Clients should file as soon as circumstances change, because missed time usually cannot be recovered.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 3653 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-3653/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    45
+   ],
+   "kind": "Slide error",
+   "title": "Juvenile delinquency is handled by probation and the DA",
+   "text": "In California, juvenile delinquency (Welfare and Institutions Code 602) cases are started by the Probation Department or the District Attorney, and the probation officer supervises the youth. DCFS handles dependency (abuse and neglect) cases and stays involved only when a youth is also in the dependency system.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Juvenile justice court process",
+     "url": "https://selfhelp.courts.ca.gov/juvenile-justice/court-process"
+    }
+   ]
+  },
+  {
+   "slides": [
+    47
+   ],
+   "kind": "Clarification",
+   "title": "Who petitions and who decides in dependency cases",
+   "text": "A dependency case is started when the county social worker files a petition with the juvenile court. The court, not DCFS, decides whether a child is removed and selects the permanent plan, such as adoption or legal guardianship.",
+   "sources": [
+    {
+     "label": "Cal. Welf. & Inst. Code § 325 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/welfare-and-institutions-code/wic-sect-325/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    56
+   ],
+   "kind": "Clarification",
+   "title": "Length of marriage in California",
+   "text": "In California a marriage of 10 years or more (from marriage to separation) is presumed to be of long duration, and the court keeps jurisdiction over spousal support indefinitely. For shorter marriages, a reasonable period for the supported spouse to become self-supporting is generally one-half the length of the marriage.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 4336 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4336/"
+    },
+    {
+     "label": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    64
+   ],
+   "kind": "Slide error",
+   "title": "What ends spousal support in California",
+   "text": "Unless the parties agree otherwise in writing, spousal support ends on the death of either party or the remarriage of the supported party. Cohabitation with a partner creates only a rebuttable presumption of decreased need, which can lead to a modification or termination. A payer's financial hardship is a reason to ask for a modification, not an automatic end.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 4337 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4337/"
+    },
+    {
+     "label": "Cal. Family Code § 4323 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4323/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    79
+   ],
+   "kind": "Clarification",
+   "title": "Education loans in California",
+   "text": "In California, a loan incurred during the marriage for one spouse's education or training is not divided as a community debt. It is assigned to the spouse who received the education, and the community may be reimbursed for community funds spent on that education.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 2641 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2641/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    90
+   ],
+   "kind": "Clarification",
+   "title": "How long an EPO lasts in California",
+   "text": "A California Emergency Protective Order is requested by a law enforcement officer and expires at the end of the fifth court day or on the seventh calendar day after it is issued, whichever is earlier. A person who needs longer protection must ask the court for a restraining order; a temporary order then lasts until the hearing, usually within 21 days.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 6256 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-6256/"
+    },
+    {
+     "label": "Cal. Family Code § 242 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-242/"
+    },
+    {
+     "label": "California Courts Self-Help: Guide to Protective Orders",
+     "url": "https://selfhelp.courts.ca.gov/guide-protective-orders"
+    }
+   ]
+  },
+  {
+   "slides": [
+    104,
+    105,
+    106
+   ],
+   "kind": "Slide error",
+   "title": "Wrong heading on the adoption slides",
+   "text": "These three slides describe types of adoption (domestic, international and stepparent) but were headed 'Common Enforcement Actions'. The heading now reads 'Types of Adoption'. California's self-help guide lists stepparent, independent, agency, international (intercountry), adult adoption and adoption to confirm parentage.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Guide to adoptions in California",
+     "url": "https://selfhelp.courts.ca.gov/adoptions"
+    }
+   ]
+  },
+  {
+   "slides": [
+    108
+   ],
+   "kind": "Slide error",
+   "title": "A former name can be restored in the divorce itself",
+   "text": "The slide said a name change is possible only once the divorce is concluded. In California, the court must restore a party's birth or former name in the divorce or nullity judgment when that party asks, even if the petition did not request it. A separate court petition is needed only for other name changes; a name can also change on marriage through the marriage license.",
+   "sources": [
+    {
+     "label": "Cal. Family Code § 2080 (FindLaw, current as of Jan. 1, 2026)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2080/"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Delgado File",
+  "role": "Family law legal assistant at Whitmore Family Law Group",
+  "caseFile": {
+   "client": "Marisol Delgado (Petitioner), mother of Sofia (8) and Mateo (5)",
+   "matter": "Dissolution of marriage in Los Angeles Superior Court with custody, child and spousal support, debt allocation, an emergency protective order and restoration of a former name",
+   "summary": "Marisol Delgado married Kevin Delgado in 2017 and separated from him in August 2026. Whitmore Family Law Group filed her divorce petition in Los Angeles Superior Court on September 15, 2026; Kevin was served on September 21 and his attorney, Raymond Cho, filed a Response on October 20. Marisol wants primary custody of their two children, child and spousal support, the Honda she drives, and her birth name, Reyes, back. Kevin disputes custody and support and has threatened bankruptcy. Last night, December 2, 2026, police obtained an Emergency Protective Order after an incident at a child exchange. Atty. Elena Whitmore is handling the matter. Today, December 3, 2026, the intake notes, client emails, worksheets, a debt schedule and the EPO are on your desk. Your job is to organize the file, prepare drafts and flag issues for Atty. Whitmore. You do not give Marisol legal advice; every judgment call goes to the attorney."
+  },
+  "activities": [
+   {
+    "id": "d3a1",
+    "title": "Opening the Divorce File",
+    "minutes": 10,
+    "slideRefs": [
+     5,
+     6,
+     7,
+     14,
+     15,
+     16
+    ],
+    "brief": "Atty. Whitmore wants a status note on the Delgado divorce before she calls Marisol. Read the intake notes and Marisol's email. Classify the case, confirm where it is in the process and the earliest date the marriage can end, and decide which of Marisol's requests you can handle and which must go to the attorney.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Client intake notes",
+      "content": "WHITMORE FAMILY LAW GROUP - INTAKE NOTES\nMatter: In re Marriage of Delgado (LASC, Stanley Mosk Courthouse)\nClient: Marisol Delgado (Petitioner)\nOpposing party: Kevin Delgado (Respondent), represented by Atty. Raymond Cho\nResponsible attorney: Atty. Elena Whitmore\nIntake date: 09/08/2026\n\nMarriage: 06/17/2017 (Los Angeles). Date of separation: 08/15/2026.\nChildren: Sofia (age 8) and Mateo (age 5). Both live with Marisol in the family home in Glendale.\nMarisol: dental assistant, part time since 2018 (left full-time work when Sofia was born). About $2,600/month.\nKevin: software engineer, base about $9,800/month plus an annual bonus.\nMarisol's goals: primary custody, child support, spousal support, keep the Honda, use her birth name Reyes again.\nKevin's position (through counsel): wants 50/50 custody, says he 'will not pay alimony', wants the family home sold.\nGrounds: irreconcilable differences.\n\nFile history:\n- 09/15/2026 Petition (FL-100) filed\n- 09/21/2026 Kevin personally served (proof of service on file)\n- 10/20/2026 Kevin's Response (FL-120) filed by Atty. Cho"
+     },
+     {
+      "label": "Exhibit 2 - Email from Marisol, 12/02/2026",
+      "content": "From: Marisol Delgado\nTo: Whitmore Family Law Group\nDate: 12/02/2026 8:14 PM\nSubject: Questions\n\nHi, a few questions before my meeting with Elena:\n1. Kevin's lawyer says the divorce will be final 'in a few weeks.' Is that true? When will I actually be divorced?\n2. Should I just accept Kevin's offer of $900 a month in child support so this ends faster?\n3. Can you send me the papers so I can fill them out myself tonight and tell me what to put on the money questions?\nThanks, Marisol"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "How should you describe the Delgado divorce on the status note?",
+      "options": [
+       "Contested no-fault divorce based on irreconcilable differences",
+       "Uncontested no-fault divorce, because both spouses want a divorce",
+       "Fault divorce, because Kevin's behavior caused the breakdown",
+       "Uncontested fault divorce, because a Response has been filed"
+      ],
+      "answer": 0,
+      "explanation": "California allows only no-fault divorce, and the petition pleads irreconcilable differences. The spouses disagree on custody, support and the home, so the case is contested and needs court resolution unless they settle.",
+      "slideRef": 5
+     },
+     {
+      "type": "mc",
+      "prompt": "Marisol asks when she will actually be divorced. Using the file dates, what is the earliest date the marriage can end, which you note for the attorney to explain?",
+      "options": [
+       "October 21, 2026, 30 days after service",
+       "March 21, 2027, six months after Kevin was served",
+       "March 15, 2027, six months after the petition was filed",
+       "The day Kevin's Response was filed"
+      ],
+      "answer": 1,
+      "explanation": "In California a judgment cannot end the marriage until six months after service of the summons and petition (or the respondent's appearance, if earlier). Kevin was served on September 21, 2026, so the earliest date is March 21, 2027, and only if a judgment has been entered by then. The 30 days is the response deadline.",
+      "slideRef": 7
+     },
+     {
+      "type": "order",
+      "prompt": "Put the stages of the Delgado divorce in order, from what has already happened to what may come next.",
+      "items": [
+       "Petition (FL-100) filed",
+       "Kevin served with the petition",
+       "Kevin files his Response (FL-120)",
+       "Discovery: exchange of financial information",
+       "Settlement negotiations or mediation",
+       "Trial, if settlement fails, and final judgment"
+      ],
+      "explanation": "The divorce process runs: petition, service of process, response, discovery, settlement negotiations, trial if needed, and final judgment.",
+      "slideRef": 7
+     },
+     {
+      "type": "multi",
+      "prompt": "Which of Marisol's requests can you, as the legal assistant, handle yourself? Select ALL that apply.",
+      "options": [
+       "Confirm the date of her meeting with Atty. Whitmore and the documents to bring",
+       "Tell her whether to accept Kevin's $900 offer",
+       "Tell her what to enter on the financial questions",
+       "Send her the firm's document checklist for her income and expense information",
+       "Log her question about when she will be divorced for the attorney to answer"
+      ],
+      "answer": [
+       0,
+       3,
+       4
+      ],
+      "explanation": "Paralegals handle scheduling, client communication and document gathering under supervision. Advising whether to accept an offer or how to answer legal questions on forms is legal advice and must go to the attorney.",
+      "slideRef": 14
+     }
+    ]
+   },
+   {
+    "id": "d3a2",
+    "title": "Child Support and Custody Worksheet",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     22,
+     23,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     34
+    ],
+    "brief": "Atty. Whitmore will run the guideline child support calculation. First she wants the worksheet checked: which facts matter for support, how California sets guideline support, and how to handle the opposing letter about Kevin's bonus.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Child support worksheet (draft)",
+      "content": "CHILD SUPPORT WORKSHEET - DRAFT FOR ATTY. WHITMORE (prepared 12/03/2026)\nParents: Marisol Delgado / Kevin Delgado     Children: Sofia (8), Mateo (5)\n\nIncome\n- Kevin: base $9,800/mo gross; 2025 bonus $18,000 (paid March); 401(k) dividends about $150/mo\n- Marisol: $2,600/mo gross (part time, 24 hrs/wk). Kevin's counsel says she 'could work full time'.\n\nTime-share (current temporary schedule): Kevin every other weekend + Wednesday dinner (about 20%)\n\nChild-related costs\n- Mateo: speech therapy $320/mo (not covered by insurance)\n- Health insurance: children on Kevin's employer plan, $410/mo for dependent coverage\n- Sofia: after-school care $450/mo while Marisol works\n\nNotes for attorney\n- Kevin's offer: $900/mo flat\n- Guideline calculation to be run by Atty. Whitmore"
+     },
+     {
+      "label": "Exhibit 4 - Letter from Atty. Cho, 11/30/2026",
+      "content": "From: Atty. Raymond Cho\nTo: Atty. Elena Whitmore\nDate: 11/30/2026\nRe: Delgado - support\n\nCounsel,\nMy client's 2026 bonus was cut from $18,000 to $6,000 in October. Once orders are made he intends to seek a reduction. He also asks me to tell you that he plans to start the reduction 'from October, when the bonus changed', whether or not a motion is on file by then.\nRegards, R. Cho"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which facts on the worksheet are support factors the attorney will need? Select ALL that apply.",
+      "options": [
+       "Kevin's base salary and bonus",
+       "Marisol's part-time income and the claim she could work full time",
+       "The roughly 20% time-share",
+       "Mateo's speech therapy costs",
+       "The children's health insurance cost",
+       "The brand of car Kevin drives"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "explanation": "All of these except the car brand are factors from the training: both parents' incomes (including bonuses and possible imputed income), the child's needs, parenting time and healthcare costs.",
+      "slideRef": 26
+     },
+     {
+      "type": "mc",
+      "prompt": "Kevin's counsel argues support should be 'a flat percentage of Kevin's income'. What do you note for Atty. Whitmore about how California sets guideline support?",
+      "options": [
+       "California uses a percentage of income model for the non-custodial parent",
+       "California lets each judge choose any model",
+       "California uses its own statewide formula based on both parents' net incomes and time-share (Fam. Code 4055)",
+       "Support is set only by agreement of the parents"
+      ],
+      "answer": 2,
+      "explanation": "California uses a statewide uniform guideline formula based on both parents' net disposable incomes and the time-share, not a simple percentage of one parent's income.",
+      "slideRef": 25
+     },
+     {
+      "type": "mc",
+      "prompt": "Kevin plans to reduce support 'from October, when the bonus changed', even if no motion is on file. What do you flag for the attorney?",
+      "options": [
+       "Support can never be modified once ordered",
+       "Kevin may reduce support himself once his income drops",
+       "Changes always go back to the date income changed",
+       "A modification can only go back to the date a request is filed, so the October date is not available"
+      ],
+      "answer": 3,
+      "explanation": "Either parent may ask the court to modify support after a significant change, but the change is made by the court and in California can go back only to the filing date. Kevin cannot reduce it on his own. The attorney decides how to respond.",
+      "slideRef": 30
+     },
+     {
+      "type": "order",
+      "prompt": "If Kevin files to reduce support after orders are made, put the modification process in order.",
+      "items": [
+       "Kevin's income changes significantly (bonus cut)",
+       "Kevin files a request to modify the existing order",
+       "The request is served and Marisol may respond",
+       "The court holds a hearing and reviews the request",
+       "The court decides whether the change is in the children's best interests or fair to both parties"
+      ],
+      "explanation": "The requesting parent files a motion to modify an existing order; the court then reviews it and decides whether the change is in the child's best interests or fair to both parties.",
+      "slideRef": 99
+     }
+    ]
+   },
+   {
+    "id": "d3a3",
+    "title": "Spousal Support Issues",
+    "minutes": 10,
+    "slideRefs": [
+     50,
+     51,
+     52,
+     56,
+     57,
+     58,
+     59,
+     61,
+     63,
+     64
+    ],
+    "brief": "Atty. Whitmore is preparing Marisol's request for temporary spousal support and her position for the final judgment. Review the fact sheet and sort the facts by the factors from the training. Flag the cohabitation question for the attorney.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Spousal support fact sheet",
+      "content": "SPOUSAL SUPPORT FACT SHEET - DELGADO (for Atty. Whitmore)\nMarriage 06/17/2017 - separation 08/15/2026 (about 9 years, 2 months)\n- Marisol (age 36): left full-time work in 2018 to care for the children; now part time at $2,600/mo; would need about 12 months of refresher training to return to full-time work as a registered dental assistant.\n- Kevin (age 38): $9,800/mo base plus bonus. Earned a master's degree in 2019-2020 while Marisol covered household costs.\n- Marital lifestyle: 3-bedroom home in Glendale, two cars, annual family vacations.\n- Health: no significant health issues for either spouse.\n- Note from client call 11/24: Marisol mentioned her friend Daniel may move into the home's spare room next year to help with the rent and childcare.\n- Kevin, through counsel: 'will not pay alimony' and 'will stop paying anyway if she lets someone move in.'"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "Marisol needs support now, while the case is pending. Which type of support is that?",
+      "options": [
+       "Reimbursement alimony",
+       "Lump-sum alimony",
+       "Temporary alimony",
+       "Permanent alimony"
+      ],
+      "answer": 2,
+      "explanation": "Temporary alimony is paid during the divorce process, until the final decree.",
+      "slideRef": 51
+     },
+     {
+      "type": "multi",
+      "prompt": "Which facts on the fact sheet match the alimony factors from the training? Select ALL that apply.",
+      "options": [
+       "Marisol left full-time work in 2018 to care for the children",
+       "Kevin's $9,800/mo salary and bonus compared with Marisol's $2,600/mo",
+       "The family's home, cars and vacations during the marriage",
+       "Marisol supported the household while Kevin earned his master's degree",
+       "Marisol's favorite vacation destination"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Contributions (childcare, supporting the other spouse's career), earning capacity, and the marital standard of living are all factors. A vacation preference is not.",
+      "slideRef": 57
+     },
+     {
+      "type": "mc",
+      "prompt": "The marriage lasted about 9 years and 2 months. What do you note for the attorney about duration in California?",
+      "options": [
+       "It is under the 10-year presumption, so the general guide is a reasonable period of about half the marriage, though the court may decide otherwise",
+       "It is automatically a marriage of long duration",
+       "Spousal support is not available for marriages under 10 years",
+       "Duration does not matter in California"
+      ],
+      "answer": 0,
+      "explanation": "In California a marriage of 10 years or more is presumed to be of long duration. Under 10 years, a reasonable period to become self-supporting is generally half the length of the marriage, but the court can still find otherwise. The attorney decides the strategy.",
+      "slideRef": 56
+     },
+     {
+      "type": "mc",
+      "prompt": "Kevin says he will 'stop paying anyway' if Daniel moves in. How do you flag this for Atty. Whitmore?",
+      "options": [
+       "Cohabitation automatically ends support, so tell Marisol not to let Daniel move in",
+       "Cohabitation creates only a rebuttable presumption of reduced need that a court may act on; Kevin cannot stop paying on his own. The attorney should advise Marisol",
+       "Support ends only if Marisol dies",
+       "Kevin is right because the payer may end support if circumstances change"
+      ],
+      "answer": 1,
+      "explanation": "In California, remarriage or death ends support; cohabitation creates a rebuttable presumption of decreased need that can support a court modification. Any change requires a court order. Advising Marisol about Daniel moving in is for the attorney.",
+      "slideRef": 64
+     }
+    ]
+   },
+   {
+    "id": "d3a4",
+    "title": "Debt Allocation Schedule",
+    "minutes": 10,
+    "slideRefs": [
+     72,
+     73,
+     74,
+     75,
+     79,
+     80,
+     82,
+     85
+    ],
+    "brief": "Atty. Whitmore needs the debt schedule sorted for the property settlement proposal. Classify each debt, note the special rules from the training, and flag Kevin's bankruptcy comment.",
+    "exhibits": [
+     {
+      "label": "Exhibit 6 - Debt schedule (draft)",
+      "content": "DEBT SCHEDULE - DELGADO (draft from client documents, for Atty. Whitmore)\n1. Mortgage, family home, Glendale - balance $412,000 - opened 2019 (joint)\n2. Chase Visa (joint) - $14,200 - groceries, school supplies, household repairs 2023-2026\n3. Honda CR-V loan - $11,500 - bought 2022, driven by Marisol\n4. Federal graduate student loan (Kevin) - $38,000 - taken 2019 for Kevin's master's degree\n5. Kevin's Discover card - $3,100 - balance carried since before the 2017 wedding\n6. Personal loan (Kevin) - $5,000 - taken 09/2026 to furnish his new apartment after separation\n7. Home equity line - $22,000 - 2024 kitchen remodel (joint)\n\nClient notes: Marisol wants to keep the Honda. Kevin has told Marisol he 'will file bankruptcy and wipe out everything, including support.'\nBoth parties' Schedules of Assets and Debts are due with their disclosures."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "multi",
+      "prompt": "Which debts on the schedule appear to be marital (community) debts? Select ALL that apply.",
+      "options": [
+       "1. Mortgage on the family home",
+       "2. Joint Chase Visa used for household costs",
+       "3. Honda CR-V loan",
+       "5. Kevin's Discover card balance from before the wedding",
+       "6. Kevin's personal loan taken after separation",
+       "7. Home equity line for the kitchen remodel"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       5
+      ],
+      "explanation": "Marital debt is incurred during the marriage; separate debt is incurred before marriage or after separation. The Discover balance predates the wedding and the personal loan was taken after separation, so those look separate. The attorney confirms the final characterization.",
+      "slideRef": 72
+     },
+     {
+      "type": "mc",
+      "prompt": "How should Kevin's $38,000 graduate student loan be noted on the schedule?",
+      "options": [
+       "California assigns a loan for one spouse's education to that spouse; flag possible reimbursement to the community for the attorney",
+       "Marisol's separate debt",
+       "Community debt split 50/50",
+       "It is cancelled by the divorce"
+      ],
+      "answer": 0,
+      "explanation": "Student loans are usually separate, and in California a loan incurred during marriage for one spouse's education is assigned to that spouse, with possible reimbursement to the community.",
+      "slideRef": 79
+     },
+     {
+      "type": "mc",
+      "prompt": "Marisol wants to keep the Honda. What does the training say usually happens to a car loan?",
+      "options": [
+       "The loan is always split equally",
+       "The spouse who keeps the car usually assumes the loan",
+       "The loan becomes Kevin's because he earns more",
+       "Car loans are never marital debts"
+      ],
+      "answer": 1,
+      "explanation": "Cars bought during the marriage are usually divided, and the spouse who keeps the car usually assumes the loan.",
+      "slideRef": 80
+     },
+     {
+      "type": "mc",
+      "prompt": "Kevin told Marisol he will 'file bankruptcy and wipe out everything, including support.' What do you note for the attorney?",
+      "options": [
+       "Bankruptcy discharges all debts, including support",
+       "Only alimony can be discharged",
+       "Child support and alimony cannot be discharged in bankruptcy; flag the threat for the attorney",
+       "Bankruptcy ends the divorce case"
+      ],
+      "answer": 2,
+      "explanation": "The training states that child support, alimony and some other obligations are non-dischargeable. The legal assistant records the comment and passes it to the attorney rather than advising Marisol.",
+      "slideRef": 85
+     }
+    ]
+   },
+   {
+    "id": "d3a5",
+    "title": "Protective Order, Name Restoration and Enforcement",
+    "minutes": 10,
+    "slideRefs": [
+     88,
+     90,
+     92,
+     100,
+     101,
+     102,
+     108,
+     109
+    ],
+    "brief": "Marisol brought in last night's Emergency Protective Order. Atty. Whitmore wants the deadline on the calendar today, the restraining order steps outlined, and notes on Marisol's name and on enforcement if Kevin stops paying temporary support.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Emergency Protective Order (copy)",
+      "content": "LOS ANGELES POLICE DEPARTMENT - EMERGENCY PROTECTIVE ORDER (copy provided by client)\nProtected person: Marisol Delgado, and children Sofia and Mateo\nRestrained person: Kevin Delgado\nIssued: Wednesday, December 2, 2026, 11:40 PM, at the request of the responding officer, approved by an on-call judicial officer\nIncident: verbal threats and a broken door at the family home during a child exchange\nExpiration: see order (5 court days / 7 calendar days rule)\n\nCalendar note: courts are open Thursday 12/3, Friday 12/4, Monday 12/7, Tuesday 12/8 and Wednesday 12/9."
+     },
+     {
+      "label": "Exhibit 8 - Attorney task list, 12/03/2026",
+      "content": "ATTY. WHITMORE - TASKS FOR DELGADO (12/03/2026)\n1. Calendar EPO expiration; DVRO request must be filed before it.\n2. Outline the restraining order steps for my call with Marisol.\n3. Marisol wants 'Reyes' back - note how we handle it.\n4. If Kevin misses temporary support, list enforcement options for me."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "The EPO was issued on Wednesday, December 2, 2026. When does it expire?",
+      "options": [
+       "December 9, 2026 (the fifth court day and the seventh calendar day)",
+       "December 4, 2026",
+       "January 2, 2027",
+       "When the divorce is final"
+      ],
+      "answer": 0,
+      "explanation": "A California EPO expires at the earlier of the close of the fifth court day or the seventh calendar day after issuance. Counting court days from December 3 (3, 4, 7, 8, 9) and seven calendar days both reach December 9, 2026.",
+      "slideRef": 90
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for a longer-term domestic violence restraining order in order.",
+      "items": [
+       "Atty. Whitmore prepares and files the request (petition) for Marisol",
+       "The court reviews it and may issue a temporary order until the hearing",
+       "Kevin is served with the papers and the hearing date",
+       "The court holds the hearing",
+       "If the order is granted, Kevin is bound by it, and violations can bring criminal penalties"
+      ],
+      "explanation": "The protective order process: the petitioner files, a hearing is set, and if the order is granted the respondent is bound; violating it can lead to criminal penalties.",
+      "slideRef": 92
+     },
+     {
+      "type": "mc",
+      "prompt": "How do you note Marisol's wish to use her birth name, Reyes, again?",
+      "options": [
+       "She must wait until the divorce is final and then file a separate petition",
+       "Only Kevin can request it",
+       "The attorney can ask the court to restore her former name in the divorce judgment",
+       "She cannot change her name while she has children"
+      ],
+      "answer": 2,
+      "explanation": "In California the court must restore a party's former name in the divorce judgment on that party's request; a separate petition is not required. The attorney handles the request.",
+      "slideRef": 108
+     },
+     {
+      "type": "multi",
+      "prompt": "If Kevin stops paying court-ordered temporary support, which enforcement options should you list for the attorney? Select ALL that apply.",
+      "options": [
+       "Wage garnishment (earnings assignment)",
+       "A request for contempt",
+       "Property liens",
+       "You call Kevin's employer and demand payment",
+       "Marisol stops Kevin's visitation until he pays"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "Enforcement is through the court: wage garnishment, contempt and liens. A legal assistant does not contact the employer to demand payment, and visitation is not withheld as self-help.",
+      "slideRef": 101
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A new client asks whether she must prove her husband's adultery to get a divorce in California. What is correct?",
+   "options": [
+    "Yes, California requires proof of fault",
+    "No, California is a no-fault state; irreconcilable differences are enough",
+    "Only if the marriage lasted under 10 years",
+    "Only if there are children"
+   ],
+   "answer": 1,
+   "explanation": "California allows only no-fault divorce, based on irreconcilable differences (or permanent legal incapacity). No proof of wrongdoing is needed.",
+   "slideRef": 5
+  },
+  {
+   "q": "Which describes an uncontested divorce?",
+   "options": [
+    "The spouses disagree on key terms and need the court to decide",
+    "One spouse must prove the other's misconduct",
+    "The spouses agree on the terms, usually making it faster and less costly",
+    "The court refuses to grant the divorce"
+   ],
+   "answer": 2,
+   "explanation": "In an uncontested divorce the spouses agree on terms, which leads to a faster, less costly process.",
+   "slideRef": 5
+  },
+  {
+   "q": "A respondent was served with divorce papers on May 4. Under California rules, about how long does the respondent usually have to file a Response?",
+   "options": [
+    "10 days",
+    "1 year",
+    "6 months",
+    "30 days"
+   ],
+   "answer": 3,
+   "explanation": "The respondent usually has 30 days after service to file a Response (FL-120); otherwise the petitioner may ask for a default.",
+   "slideRef": 6
+  },
+  {
+   "q": "Which step comes immediately after the response in the divorce process?",
+   "options": [
+    "Discovery",
+    "Service of process",
+    "Final judgment",
+    "Filing the petition"
+   ],
+   "answer": 0,
+   "explanation": "The process runs: petition, service, response, discovery, settlement negotiations, trial and final judgment.",
+   "slideRef": 7
+  },
+  {
+   "q": "A client asks why she cannot be single two months after serving her husband, even though they have settled everything. What explains this?",
+   "options": [
+    "Settlements are never approved",
+    "California requires at least six months from service (or appearance) before the marriage can end",
+    "The court must hold a trial in every case",
+    "She must wait one year from filing"
+   ],
+   "answer": 1,
+   "explanation": "A judgment cannot end the marriage until six months after service of the summons and petition or the respondent's appearance, whichever is first.",
+   "slideRef": 7
+  },
+  {
+   "q": "A client asks the firm's legal assistant whether she should sign a custody agreement. What should the assistant do?",
+   "options": [
+    "Advise her to sign if it seems fair",
+    "Tell her what a judge would likely order",
+    "Explain that only the attorney can give legal advice and route the question to the attorney",
+    "Sign it on her behalf"
+   ],
+   "answer": 2,
+   "explanation": "Paralegals are prohibited from giving legal advice or representing clients; doing so without supervision is the unauthorized practice of law.",
+   "slideRef": 14
+  },
+  {
+   "q": "Which of these is NOT a paralegal duty in a divorce case?",
+   "options": [
+    "Drafting petitions and financial disclosure forms for attorney review",
+    "Organizing exhibits and witness lists for trial",
+    "Representing the client at the hearing",
+    "Scheduling and calendar management"
+   ],
+   "answer": 2,
+   "explanation": "Paralegals prepare documents, organize trial materials, handle administrative work and research. Representing clients in court is not a paralegal duty.",
+   "slideRef": 15
+  },
+  {
+   "q": "Which statement about Licensed Legal Practitioners is accurate for a California firm?",
+   "options": [
+    "California does not license LLPs; they exist only in some other states",
+    "Every California firm has in-house LLPs",
+    "LLPs in California may represent clients at trial",
+    "LLPs replace attorneys in contested divorces"
+   ],
+   "answer": 0,
+   "explanation": "LLPs play roles in some states, depending on local rules. Not all firms have them, and California does not license LLPs.",
+   "slideRef": 8
+  },
+  {
+   "q": "What standard guides every child custody and support decision?",
+   "options": [
+    "The wishes of the higher-earning parent",
+    "The best interests of the child",
+    "Which parent filed first",
+    "The length of the marriage"
+   ],
+   "answer": 1,
+   "explanation": "All custody and support decisions are guided by the child's health, safety and emotional well-being: the best interests of the child.",
+   "slideRef": 34
+  },
+  {
+   "q": "Under the income shares model, how is child support set?",
+   "options": [
+    "Only the non-custodial parent's income counts",
+    "Support is a fixed dollar amount set by statute",
+    "Both parents contribute based on their incomes and the total cost of raising the child",
+    "The child's grandparents contribute"
+   ],
+   "answer": 2,
+   "explanation": "The income shares model has both parents contribute according to income, considering the total cost of raising the child.",
+   "slideRef": 24
+  },
+  {
+   "q": "A parent quit a well-paid job to avoid paying support. What may the court do?",
+   "options": [
+    "Ignore income entirely",
+    "Dismiss the support request",
+    "Order the other parent to pay instead",
+    "Impute income to that parent"
+   ],
+   "answer": 3,
+   "explanation": "Income of both parents is considered, and courts may impute income to a parent who is unemployed.",
+   "slideRef": 26
+  },
+  {
+   "q": "How can more parenting time with the non-custodial parent affect child support?",
+   "options": [
+    "It may reduce the support amount",
+    "It always doubles support",
+    "It has no effect",
+    "It ends support"
+   ],
+   "answer": 0,
+   "explanation": "The training notes that more time with the non-custodial parent may reduce child support.",
+   "slideRef": 28
+  },
+  {
+   "q": "Which of these is NOT an enforcement tool for unpaid child support listed in the training?",
+   "options": [
+    "Wage garnishment",
+    "Contempt charges",
+    "Suspension of driver's licenses",
+    "Automatic transfer of custody"
+   ],
+   "answer": 3,
+   "explanation": "Enforcement methods include wage garnishment, contempt charges and suspension of driver's licenses.",
+   "slideRef": 31
+  },
+  {
+   "q": "What is the role of a Guardian ad Litem in a custody case?",
+   "options": [
+    "To represent the parent who hired them",
+    "To act as the judge",
+    "To represent the child's best interests as a neutral party and report to the court",
+    "To collect child support"
+   ],
+   "answer": 2,
+   "explanation": "A GAL is neutral, advocates only for the child's welfare, investigates and reports to the court.",
+   "slideRef": 37
+  },
+  {
+   "q": "In a California case, a 15-year-old is charged with shoplifting. Who usually handles the delinquency case?",
+   "options": [
+    "DCFS",
+    "The family law court mediator",
+    "The Guardian ad Litem",
+    "The Probation Department and the District Attorney"
+   ],
+   "answer": 3,
+   "explanation": "In California, juvenile delinquency cases are handled by the Probation Department and the District Attorney, not DCFS.",
+   "slideRef": 45
+  },
+  {
+   "q": "A supported spouse needs two years of school to re-enter the workforce. Which type of alimony fits best?",
+   "options": [
+    "Rehabilitative",
+    "Permanent",
+    "Lump-sum",
+    "Reimbursement"
+   ],
+   "answer": 0,
+   "explanation": "Rehabilitative alimony supports a spouse while acquiring skills or education and is typically time-limited.",
+   "slideRef": 52
+  },
+  {
+   "q": "In California, what ends spousal support unless the parties agreed otherwise in writing?",
+   "options": [
+    "The payer's new job",
+    "The death of either party or the remarriage of the supported party",
+    "Any cohabitation",
+    "The children turning 18"
+   ],
+   "answer": 1,
+   "explanation": "Support ends on the death of either party or the remarriage of the supported party. Cohabitation creates only a rebuttable presumption of reduced need.",
+   "slideRef": 64
+  },
+  {
+   "q": "A spouse ran up a credit card two years before the wedding. How is that debt usually classified?",
+   "options": [
+    "Marital debt split equally",
+    "Debt of the higher earner",
+    "Separate debt of the spouse who incurred it",
+    "Community debt because it was paid during the marriage"
+   ],
+   "answer": 2,
+   "explanation": "Separate debt is incurred before the marriage or after separation and is usually the individual's responsibility.",
+   "slideRef": 73
+  },
+  {
+   "q": "A paternity action is most often needed when:",
+   "options": [
+    "The parents are married",
+    "The parents want a name change",
+    "The child is an adult",
+    "The parents are unmarried and legal fatherhood must be established"
+   ],
+   "answer": 3,
+   "explanation": "If the parents are unmarried, a paternity action is necessary to establish legal fatherhood for support, parental rights and visitation.",
+   "slideRef": 94
+  },
+  {
+   "q": "A stepfather wants to become the legal parent of his wife's child. What type of proceeding is this?",
+   "options": [
+    "Step-parent adoption",
+    "Paternity action",
+    "International adoption",
+    "Guardianship"
+   ],
+   "answer": 0,
+   "explanation": "In a stepparent adoption, a stepparent adopts their spouse's child and becomes the child's legal parent.",
+   "slideRef": 106
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Marisol Delgado emails the firm asking whether she should accept Kevin's $900-a-month child support offer and what she should write on her income and expense form. Explain how you respond to Marisol and what you send to Atty. Whitmore, using the terms and factors from the training.",
+   "modelAnswer": "I would thank Marisol and explain that I cannot give legal advice or tell her whether to accept an offer, and that Atty. Whitmore will discuss it with her. I can send her the firm's checklist so she can gather pay stubs and expense records. I would then send the attorney a note: Kevin offers $900 a month; California sets guideline support with its statewide formula based on both parents' net incomes and the time-share; the support factors in the file are Kevin's base pay and bonus, Marisol's part-time income and Kevin's claim she could work full time (possible imputed income), the roughly 20% time-share, Mateo's speech therapy and the children's health insurance. I would ask how she wants to respond.",
+   "rubric": [
+    "Declines to give legal advice or recommend accepting the offer, and routes the question to the attorney",
+    "Offers only appropriate support, such as a document checklist or scheduling",
+    "Lists the relevant support factors (incomes, possible imputed income, parenting time, child's needs, healthcare)",
+    "Notes that California uses its own statewide guideline formula rather than a flat percentage"
+   ],
+   "slideRef": 14
+  },
+  {
+   "prompt": "Explain the difference between marital and separate debt, and classify three debts from the Delgado file: the joint Chase Visa, Kevin's pre-marriage Discover balance, and Kevin's graduate student loan.",
+   "modelAnswer": "Marital debt is debt incurred during the marriage and is typically divided between the spouses; in a community property state such as California, it is generally split equally. Separate debt is incurred before the marriage or after separation and is usually the responsibility of the spouse who incurred it. The joint Chase Visa was used for groceries and household costs during the marriage, so it is marital. Kevin's Discover balance dates from before the 2017 wedding, so it is his separate debt. Kevin's student loan was taken during the marriage, but in California a loan for one spouse's education is assigned to that spouse, and the community may be reimbursed. The attorney confirms the final classification.",
+   "rubric": [
+    "Defines marital debt as incurred during the marriage and separate debt as before marriage or after separation",
+    "Classifies the joint Chase Visa as marital",
+    "Classifies the pre-marriage Discover balance as Kevin's separate debt",
+    "Explains that the education loan is assigned to Kevin under California law (or notes the attorney decides), not simply split"
+   ],
+   "slideRef": 72
+  }
+ ]
+}

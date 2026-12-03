@@ -1,0 +1,337 @@
+{
+ "day": 3,
+ "slides": [
+  {
+   "day": 3,
+   "n": 5,
+   "patches": [
+    {
+     "x": 740,
+     "y": 490,
+     "w": 1175,
+     "h": 104,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:40px;font-weight:700;color:#262840;line-height:0.98;letter-spacing:-0.2px",
+     "html": "<div style='display:flex'><span style='width:44px;flex:none;padding-left:4px'>&bull;</span><div>Requires proof of misconduct (e.g., infidelity, abuse). Not available in California, which is no-fault only.</div></div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 6,
+   "patches": [
+    {
+     "x": 1222,
+     "y": 314,
+     "w": 622,
+     "h": 118,
+     "bg": "#969696",
+     "style": "font-family:'Open Sans',sans-serif;font-size:37px;font-weight:700;color:#fff;line-height:1.0;padding-left:6px",
+     "html": "<div>One spouse begins the divorce<br>by filing a Petition (FL-100);<br>a lawyer is not required.</div>"
+    },
+    {
+     "x": 1222,
+     "y": 732,
+     "w": 622,
+     "h": 136,
+     "bg": "#969696",
+     "style": "font-family:'Open Sans',sans-serif;font-size:39px;font-weight:700;color:#fff;line-height:1.02;padding-left:6px",
+     "html": "<div>The other spouse has 30 days<br>after service to file a<br>Response (FL-120).</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 7,
+   "patches": [
+    {
+     "x": 1246,
+     "y": 797,
+     "w": 488,
+     "h": 108,
+     "bg": "#969696",
+     "style": "font-family:'Open Sans',sans-serif;font-size:27px;font-weight:700;color:#fff;line-height:1.02;padding-left:6px",
+     "html": "<div>Final judgment on divorce, custody, support and property. The marriage ends no sooner than 6 months after service.</div>"
+    },
+    {
+     "x": 1728,
+     "y": 804,
+     "w": 40,
+     "h": 32,
+     "bg": "#969696",
+     "html": ""
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 8,
+   "patches": [
+    {
+     "x": 695,
+     "y": 900,
+     "w": 1215,
+     "h": 160,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:45px;font-weight:700;color:#000;letter-spacing:.15em;line-height:1.3;padding-left:22px",
+     "html": "<div style='transform:skewX(-11deg);transform-origin:left'>**Not all firms have in-house LLPs.<br>California does not license LLPs.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 10,
+   "patches": [
+    {
+     "x": 690,
+     "y": 480,
+     "w": 420,
+     "h": 58,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:35px;font-weight:700;color:#000;letter-spacing:.2em;padding-left:10px;padding-bottom:6px",
+     "html": "<div style='transform:skewX(-11deg);transform-origin:left bottom'>by attorneys.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 11,
+   "patches": [
+    {
+     "x": 690,
+     "y": 480,
+     "w": 420,
+     "h": 58,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:35px;font-weight:700;color:#000;letter-spacing:.2em;padding-left:10px;padding-bottom:6px",
+     "html": "<div style='transform:skewX(-11deg);transform-origin:left bottom'>by attorneys.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 12,
+   "patches": [
+    {
+     "x": 690,
+     "y": 480,
+     "w": 420,
+     "h": 58,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:35px;font-weight:700;color:#000;letter-spacing:.2em;padding-left:10px;padding-bottom:6px",
+     "html": "<div style='transform:skewX(-11deg);transform-origin:left bottom'>by attorneys.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 13,
+   "patches": [
+    {
+     "x": 690,
+     "y": 480,
+     "w": 420,
+     "h": 58,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:35px;font-weight:700;color:#000;letter-spacing:.2em;padding-left:10px;padding-bottom:6px",
+     "html": "<div style='transform:skewX(-11deg);transform-origin:left bottom'>by attorneys.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 25,
+   "patches": [
+    {
+     "x": 690,
+     "y": 940,
+     "w": 1200,
+     "h": 60,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:34px;font-weight:700;color:#000;letter-spacing:.08em;white-space:nowrap",
+     "html": "<div>California uses its own statewide formula (Fam. Code 4055).</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 30,
+   "patches": [
+    {
+     "x": 690,
+     "y": 920,
+     "w": 1200,
+     "h": 110,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:38px;font-weight:700;color:#000;letter-spacing:.1em;line-height:1.3",
+     "html": "<div>File promptly: in California a change can only go back to the filing date.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 45,
+   "patches": [
+    {
+     "x": 688,
+     "y": 420,
+     "w": 1180,
+     "h": 420,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:50px;font-weight:700;color:#fff;line-height:84px;text-align:justify;text-align-last:left;padding-left:5px",
+     "html": "<div>In California, juvenile delinquency cases are handled by the Probation Department and the District Attorney, not DCFS. DCFS stays involved when the youth is also a dependent child.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 47,
+   "patches": [
+    {
+     "x": 812,
+     "y": 592,
+     "w": 1060,
+     "h": 420,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:50px;font-weight:700;color:#fff;line-height:84px;text-align:justify;text-align-last:left;justify-content:flex-start;padding-left:8px",
+     "html": "<div>In abuse or neglect cases, the DCFS social worker files the dependency petition; the juvenile court decides removal and any guardianship or adoption.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 56,
+   "patches": [
+    {
+     "x": 720,
+     "y": 836,
+     "w": 1190,
+     "h": 200,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:48px;font-weight:700;color:#000;line-height:85px;padding-left:5px;justify-content:flex-start",
+     "html": "<div>Shorter marriages: in California, generally about half the length of the marriage.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 60,
+   "patches": [
+    {
+     "x": 676,
+     "y": 330,
+     "w": 72,
+     "h": 80,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:62px;font-weight:700;color:#fff;padding-left:8px",
+     "html": "<div>5.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 64,
+   "patches": [
+    {
+     "x": 748,
+     "y": 570,
+     "w": 1160,
+     "h": 330,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:50px;font-weight:700;color:#000;letter-spacing:.12em;line-height:79px;padding-left:6px",
+     "html": "<div>Alimony ends if the recipient remarries. Cohabitation can justify a reduction; payer hardship, a modification.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 79,
+   "patches": [
+    {
+     "x": 690,
+     "y": 845,
+     "w": 1210,
+     "h": 125,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:38px;font-weight:700;color:#000;letter-spacing:.1em;line-height:1.35",
+     "html": "<div>In California, education loans are assigned to the spouse who received the education.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 90,
+   "patches": [
+    {
+     "x": 725,
+     "y": 880,
+     "w": 1180,
+     "h": 140,
+     "bg": "#ffffff",
+     "style": "font-family:'Open Sans',sans-serif;font-size:38px;font-weight:700;color:#000;letter-spacing:.1em;line-height:1.35",
+     "html": "<div>In California, an EPO lasts up to 5 court days or 7 calendar days, whichever comes first.</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 104,
+   "patches": [
+    {
+     "x": 640,
+     "y": 36,
+     "w": 1010,
+     "h": 176,
+     "bg": "#2a2d41",
+     "style": "font-family:'Playfair Display',serif;font-size:80px;font-weight:700;letter-spacing:-0.5px;color:#da782e;line-height:84px;text-align:center;align-items:center",
+     "html": "<div>TYPES OF<br>ADOPTION</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 105,
+   "patches": [
+    {
+     "x": 640,
+     "y": 36,
+     "w": 1010,
+     "h": 176,
+     "bg": "#2a2d41",
+     "style": "font-family:'Playfair Display',serif;font-size:80px;font-weight:700;letter-spacing:-0.5px;color:#da782e;line-height:84px;text-align:center;align-items:center",
+     "html": "<div>TYPES OF<br>ADOPTION</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 106,
+   "patches": [
+    {
+     "x": 640,
+     "y": 36,
+     "w": 1010,
+     "h": 176,
+     "bg": "#2a2d41",
+     "style": "font-family:'Playfair Display',serif;font-size:80px;font-weight:700;letter-spacing:-0.5px;color:#da782e;line-height:84px;text-align:center;align-items:center",
+     "html": "<div>TYPES OF<br>ADOPTION</div>"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "n": 108,
+   "patches": [
+    {
+     "x": 690,
+     "y": 405,
+     "w": 1200,
+     "h": 580,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans',sans-serif;font-size:61px;font-weight:700;color:#fff;line-height:81px;text-align:justify;text-align-last:left;padding-left:6px",
+     "html": "<div>In Family Law, individuals may seek to change their names due to divorce, marriage, or personal reasons. A former name can be restored in the divorce judgment; otherwise a court petition is needed.</div>"
+    }
+   ]
+  }
+ ]
+}
