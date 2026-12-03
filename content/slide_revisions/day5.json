@@ -1,0 +1,260 @@
+{
+ "day": 5,
+ "slides": [
+  {
+   "day": 5,
+   "n": 23,
+   "patches": [
+    {
+     "x": 695,
+     "y": 401,
+     "w": 1215,
+     "h": 640,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:51px;line-height:84.3px;letter-spacing:0.215em;padding-left:5px;padding-top:0px",
+     "html": "<div>As women have become more<br>financially independent and<br>careers have shifted, property<br>division in divorce has<br>become more complex. In<br>California, community property<br>is divided equally.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 30,
+   "patches": [
+    {
+     "x": 725,
+     "y": 281,
+     "w": 840,
+     "h": 62,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans';font-weight:700;color:#fff;font-size:42px;line-height:1;letter-spacing:0;justify-content:center;padding-left:13px;padding-bottom:12px",
+     "html": "<div>Case File Organization:</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 32,
+   "patches": [
+    {
+     "x": 707,
+     "y": 253,
+     "w": 836,
+     "h": 69,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans';font-weight:700;color:#fff;font-size:42px;line-height:1;letter-spacing:0;justify-content:center;padding-left:15px;padding-bottom:12px;border:2px solid #c5ae86",
+     "html": "<div>Drafting &amp; Filing Legal Documents:</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 33,
+   "patches": [
+    {
+     "x": 1347,
+     "y": 598,
+     "w": 60,
+     "h": 48,
+     "bg": "#ffffff",
+     "style": "",
+     "html": ""
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 40,
+   "patches": [
+    {
+     "x": 752,
+     "y": 455,
+     "w": 1160,
+     "h": 180,
+     "bg": "#ffffff",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#2b2d3f;font-size:51px;line-height:57px;letter-spacing:-0.012em;padding-left:6px",
+     "html": "<div>Prepare child support and spousal support<br>calculations using certified guideline<br>software such as XSpouse or CalSupport.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 53,
+   "patches": [
+    {
+     "x": 684,
+     "y": 395,
+     "w": 1230,
+     "h": 88,
+     "bg": "#ffffff",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#2b2d3f;font-size:31px;line-height:36px;letter-spacing:-0.01em;padding-left:6px",
+     "html": "<div style='transform:skewX(-11deg);transform-origin:left center;white-space:nowrap'>Paralegals help attorneys prepare accurate support and financial figures,<br>ensuring all financial information is properly presented to the court.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 58,
+   "patches": [
+    {
+     "x": 1422,
+     "y": 765,
+     "w": 493,
+     "h": 312,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:6px",
+     "html": "<div style='font-size:34px;line-height:39.5px'><span style='color:#d87a31'>A Family Court Cover Sheet</span><br>is a document submitted<br>with initial filings in family<br>law cases.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>Note:</span> sample forms in this<br>section are Clark County, Nevada<br>forms. California uses Judicial<br>Council (FL) forms.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 59,
+   "patches": [
+    {
+     "x": 1428,
+     "y": 752,
+     "w": 487,
+     "h": 325,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:6px",
+     "html": "<div style='font-size:34px;line-height:39.5px'><span style='color:#d87a31'>A Complaint for Divorce</span> is<br>a legal document filed by a<br>spouse (the petitioner or<br>plaintiff) to initiate<br>divorce proceedings.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> the Petition<br>(FL‑100), served with a Summons<br>(FL‑110).</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 61,
+   "patches": [
+    {
+     "x": 1428,
+     "y": 662,
+     "w": 487,
+     "h": 415,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:5px",
+     "html": "<div style='font-size:34px;line-height:39.5px'><span style='color:#d87a31'>An Answer and</span><br><span style='color:#d87a31'>Counterclaim for Divorce</span><br>is a legal response filed<br>by the spouse<br>(defendant/respondent)<br>after receiving a Divorce<br>Complaint.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> the Response<br>(FL‑120), due 30 days after<br>service.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 62,
+   "patches": [
+    {
+     "x": 1378,
+     "y": 256,
+     "w": 330,
+     "h": 46,
+     "bg": "#2a2d41",
+     "style": "font-family:'Open Sans';font-weight:700;color:#fff;font-size:33.5px;line-height:1;letter-spacing:0.005em;padding-left:2px;padding-bottom:6px",
+     "html": "<div>Physical Custody.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 70,
+   "patches": [
+    {
+     "x": 1435,
+     "y": 800,
+     "w": 480,
+     "h": 277,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:6px",
+     "html": "<div style='font-size:31px;line-height:36px'><span style='color:#d87a31'>Summons</span> is a legal document<br>issued by the court that<br>notifies a respondent of a<br>case filed against them.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> FL‑110 gives 30<br>days to respond and lists<br>automatic restraining orders.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 73,
+   "patches": [
+    {
+     "x": 1440,
+     "y": 735,
+     "w": 475,
+     "h": 342,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:12px",
+     "html": "<div style='font-size:30px;line-height:35px'><span style='color:#d87a31'>A Resident Witness Affidavit</span><br>is a sworn statement from a<br>person who confirms that a<br>party has met the residency<br>requirements for the<br>jurisdiction.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> one spouse must<br>have lived in the state 6<br>months and the county 3 months.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 74,
+   "patches": [
+    {
+     "x": 1203,
+     "y": 728,
+     "w": 712,
+     "h": 349,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:9px",
+     "html": "<div style='font-size:32px;line-height:37px'><span style='color:#d87a31'>An FMC Mediation Request</span> is a formal<br>request asking the Family Mediation<br>Center (FMC) to schedule mediation for<br>custody, parenting time, or other family<br>law disputes. Mediation is often required<br>before a court hearing.</div><div style='margin-top:10px;font-size:27px;line-height:32px'><span style='color:#d87a31'>In California:</span> contested custody cases go to<br>Family Court Services mediation (child custody<br>recommending counseling) before the hearing.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 76,
+   "patches": [
+    {
+     "x": 1440,
+     "y": 835,
+     "w": 475,
+     "h": 242,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:9px",
+     "html": "<div style='font-size:32.5px;line-height:39.5px'><span style='color:#d87a31'>An Opposition to Motion for</span><br><span style='color:#d87a31'>Visitation</span> is a legal response<br>filed by a party who objects<br>to a request for visitation<br>rights.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 77,
+   "patches": [
+    {
+     "x": 1432,
+     "y": 718,
+     "w": 483,
+     "h": 359,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:6px",
+     "html": "<div style='font-size:31px;line-height:36px'><span style='color:#d87a31'>A Joint Preliminary</span><br><span style='color:#d87a31'>Injunction (JPI)</span> is a court<br>order issued at the start of<br>a case to stop either party<br>from taking actions that<br>could harm the case.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> similar automatic<br>restraining orders are printed<br>on the Summons (FL‑110).</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 78,
+   "patches": [
+    {
+     "x": 1432,
+     "y": 696,
+     "w": 483,
+     "h": 381,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:15px",
+     "html": "<div style='font-size:31px;line-height:36px'><span style='color:#d87a31'>A Financial Disclosure Form</span><br>is a court-required document<br>in divorce or child support<br>cases that gives a detailed<br>account of a party's finances.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> the Declaration of<br>Disclosure (FL‑140) with FL‑150<br>and FL‑142, served within 60<br>days of filing.</div>"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "n": 88,
+   "patches": [
+    {
+     "x": 1425,
+     "y": 806,
+     "w": 490,
+     "h": 271,
+     "bg": "#2a2d41",
+     "style": "justify-content:flex-start;font-family:'Open Sans';font-weight:700;color:#fff;font-size:34px;line-height:39.5px;letter-spacing:-0.005em;white-space:nowrap;padding-left:15px",
+     "html": "<div style='font-size:30px;line-height:34px'><span style='color:#d87a31'>A Notice of Withdrawal</span> is<br>filed to tell all parties that<br>an attorney or a party is<br>withdrawing from a case.</div><div style='margin-top:10px;font-size:26px;line-height:31px'><span style='color:#d87a31'>In California:</span> an attorney<br>withdraws by Substitution of<br>Attorney (MC‑050) or court order.</div>"
+    }
+   ]
+  }
+ ]
+}

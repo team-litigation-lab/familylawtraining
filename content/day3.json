@@ -4,12 +4,12 @@
  "subtitle": "The divorce process, the roles of LLPs and paralegals, child custody and support, guardians ad litem, DCFS, alimony, debt allocation, and other family court proceedings such as protective orders, paternity, modification, enforcement, adoption and name changes.",
  "objective": "Equip family law legal assistants with a comprehensive understanding of the legal and procedural aspects of divorce, including child custody and support, alimony (spousal support), debt allocation, and other related court proceedings.",
  "learningOutcomes": [
-  "You will be able to distinguish no-fault, fault, contested and uncontested divorce, and put the seven steps of the divorce process in order, including California's 30-day response deadline and six-month waiting period.",
-  "You will be able to explain what Licensed Legal Practitioners may do in some states, and what a paralegal may and may not do under attorney supervision in California.",
-  "You will be able to describe how child custody and child support are decided, including state guideline models, the factors that affect support, and how support is modified and enforced.",
-  "You will be able to explain the roles of a Guardian ad Litem and of DCFS in custody, dependency and juvenile matters.",
-  "You will be able to identify the types of alimony, the factors courts weigh, and the events that modify or end it, and classify marital and separate debts for allocation.",
-  "You will be able to outline other family court proceedings: protective orders, paternity actions, modification and enforcement, adoption, and name changes."
+  "Distinguish the types of divorce and put the divorce process in order",
+  "Explain what a paralegal may and may not do under attorney supervision",
+  "Describe how custody and child support are decided, modified and enforced",
+  "Explain the roles of a Guardian ad Litem and DCFS",
+  "Identify the types of spousal support and how debts are allocated",
+  "Outline protective orders, paternity, adoption and name changes"
  ],
  "sections": [
   {
@@ -1022,12 +1022,12 @@
   }
  ],
  "practiceLab": {
-  "title": "Practice Lab: The Delgado File",
+  "title": "Practice Lab: The Harmon File",
   "role": "Family law legal assistant at Whitmore Family Law Group",
   "caseFile": {
-   "client": "Marisol Delgado (Petitioner), mother of Sofia (8) and Mateo (5)",
+   "client": "Marisol Harmon (Petitioner), mother of Sofia (8) and Mateo (5)",
    "matter": "Dissolution of marriage in Los Angeles Superior Court with custody, child and spousal support, debt allocation, an emergency protective order and restoration of a former name",
-   "summary": "Marisol Delgado married Kevin Delgado in 2017 and separated from him in August 2026. Whitmore Family Law Group filed her divorce petition in Los Angeles Superior Court on September 15, 2026; Kevin was served on September 21 and his attorney, Raymond Cho, filed a Response on October 20. Marisol wants primary custody of their two children, child and spousal support, the Honda she drives, and her birth name, Reyes, back. Kevin disputes custody and support and has threatened bankruptcy. Last night, December 2, 2026, police obtained an Emergency Protective Order after an incident at a child exchange. Atty. Elena Whitmore is handling the matter. Today, December 3, 2026, the intake notes, client emails, worksheets, a debt schedule and the EPO are on your desk. Your job is to organize the file, prepare drafts and flag issues for Atty. Whitmore. You do not give Marisol legal advice; every judgment call goes to the attorney."
+   "summary": "Marisol Harmon married Kevin Harmon in 2017 and separated from him in August 2026. Whitmore Family Law Group filed her divorce petition in Los Angeles Superior Court on September 15, 2026; Kevin was served on September 21 and his attorney, Raymond Cho, filed a Response on October 20. Marisol wants primary custody of their two children, child and spousal support, the Honda she drives, and her birth name, Reyes, back. Kevin disputes custody and support and has threatened bankruptcy. Last night, December 2, 2026, police obtained an Emergency Protective Order after an incident at a child exchange. Atty. Elena Whitmore is handling the matter. Today, December 3, 2026, the intake notes, client emails, worksheets, a debt schedule and the EPO are on your desk. Your job is to organize the file, prepare drafts and flag issues for Atty. Whitmore. You do not give Marisol legal advice; every judgment call goes to the attorney."
   },
   "activities": [
    {
@@ -1042,21 +1042,21 @@
      15,
      16
     ],
-    "brief": "Atty. Whitmore wants a status note on the Delgado divorce before she calls Marisol. Read the intake notes and Marisol's email. Classify the case, confirm where it is in the process and the earliest date the marriage can end, and decide which of Marisol's requests you can handle and which must go to the attorney.",
+    "brief": "Atty. Whitmore wants a status note on the Harmon divorce before she calls Marisol. Read the intake notes and Marisol's email. Classify the case, confirm where it is in the process and the earliest date the marriage can end, and decide which of Marisol's requests you can handle and which must go to the attorney.",
     "exhibits": [
      {
       "label": "Exhibit 1 - Client intake notes",
-      "content": "WHITMORE FAMILY LAW GROUP - INTAKE NOTES\nMatter: In re Marriage of Delgado (LASC, Stanley Mosk Courthouse)\nClient: Marisol Delgado (Petitioner)\nOpposing party: Kevin Delgado (Respondent), represented by Atty. Raymond Cho\nResponsible attorney: Atty. Elena Whitmore\nIntake date: 09/08/2026\n\nMarriage: 06/17/2017 (Los Angeles). Date of separation: 08/15/2026.\nChildren: Sofia (age 8) and Mateo (age 5). Both live with Marisol in the family home in Glendale.\nMarisol: dental assistant, part time since 2018 (left full-time work when Sofia was born). About $2,600/month.\nKevin: software engineer, base about $9,800/month plus an annual bonus.\nMarisol's goals: primary custody, child support, spousal support, keep the Honda, use her birth name Reyes again.\nKevin's position (through counsel): wants 50/50 custody, says he 'will not pay alimony', wants the family home sold.\nGrounds: irreconcilable differences.\n\nFile history:\n- 09/15/2026 Petition (FL-100) filed\n- 09/21/2026 Kevin personally served (proof of service on file)\n- 10/20/2026 Kevin's Response (FL-120) filed by Atty. Cho"
+      "content": "WHITMORE FAMILY LAW GROUP - INTAKE NOTES\nMatter: In re Marriage of Harmon (LASC, Stanley Mosk Courthouse)\nClient: Marisol Harmon (Petitioner)\nOpposing party: Kevin Harmon (Respondent), represented by Atty. Raymond Cho\nResponsible attorney: Atty. Elena Whitmore\nIntake date: 09/08/2026\n\nMarriage: 06/17/2017 (Los Angeles). Date of separation: 08/15/2026.\nChildren: Sofia (age 8) and Mateo (age 5). Both live with Marisol in the family home in Glendale.\nMarisol: dental assistant, part time since 2018 (left full-time work when Sofia was born). About $2,600/month.\nKevin: software engineer, base about $9,800/month plus an annual bonus.\nMarisol's goals: primary custody, child support, spousal support, keep the Honda, use her birth name Reyes again.\nKevin's position (through counsel): wants 50/50 custody, says he 'will not pay alimony', wants the family home sold.\nGrounds: irreconcilable differences.\n\nFile history:\n- 09/15/2026 Petition (FL-100) filed\n- 09/21/2026 Kevin personally served (proof of service on file)\n- 10/20/2026 Kevin's Response (FL-120) filed by Atty. Cho"
      },
      {
       "label": "Exhibit 2 - Email from Marisol, 12/02/2026",
-      "content": "From: Marisol Delgado\nTo: Whitmore Family Law Group\nDate: 12/02/2026 8:14 PM\nSubject: Questions\n\nHi, a few questions before my meeting with Elena:\n1. Kevin's lawyer says the divorce will be final 'in a few weeks.' Is that true? When will I actually be divorced?\n2. Should I just accept Kevin's offer of $900 a month in child support so this ends faster?\n3. Can you send me the papers so I can fill them out myself tonight and tell me what to put on the money questions?\nThanks, Marisol"
+      "content": "From: Marisol Harmon\nTo: Whitmore Family Law Group\nDate: 12/02/2026 8:14 PM\nSubject: Questions\n\nHi, a few questions before my meeting with Elena:\n1. Kevin's lawyer says the divorce will be final 'in a few weeks.' Is that true? When will I actually be divorced?\n2. Should I just accept Kevin's offer of $900 a month in child support so this ends faster?\n3. Can you send me the papers so I can fill them out myself tonight and tell me what to put on the money questions?\nThanks, Marisol"
      }
     ],
     "tasks": [
      {
       "type": "mc",
-      "prompt": "How should you describe the Delgado divorce on the status note?",
+      "prompt": "How should you describe the Harmon divorce on the status note?",
       "options": [
        "Contested no-fault divorce based on irreconcilable differences",
        "Uncontested no-fault divorce, because both spouses want a divorce",
@@ -1082,7 +1082,7 @@
      },
      {
       "type": "order",
-      "prompt": "Put the stages of the Delgado divorce in order, from what has already happened to what may come next.",
+      "prompt": "Put the stages of the Harmon divorce in order, from what has already happened to what may come next.",
       "items": [
        "Petition (FL-100) filed",
        "Kevin served with the petition",
@@ -1134,11 +1134,11 @@
     "exhibits": [
      {
       "label": "Exhibit 3 - Child support worksheet (draft)",
-      "content": "CHILD SUPPORT WORKSHEET - DRAFT FOR ATTY. WHITMORE (prepared 12/03/2026)\nParents: Marisol Delgado / Kevin Delgado     Children: Sofia (8), Mateo (5)\n\nIncome\n- Kevin: base $9,800/mo gross; 2025 bonus $18,000 (paid March); 401(k) dividends about $150/mo\n- Marisol: $2,600/mo gross (part time, 24 hrs/wk). Kevin's counsel says she 'could work full time'.\n\nTime-share (current temporary schedule): Kevin every other weekend + Wednesday dinner (about 20%)\n\nChild-related costs\n- Mateo: speech therapy $320/mo (not covered by insurance)\n- Health insurance: children on Kevin's employer plan, $410/mo for dependent coverage\n- Sofia: after-school care $450/mo while Marisol works\n\nNotes for attorney\n- Kevin's offer: $900/mo flat\n- Guideline calculation to be run by Atty. Whitmore"
+      "content": "CHILD SUPPORT WORKSHEET - DRAFT FOR ATTY. WHITMORE (prepared 12/03/2026)\nParents: Marisol Harmon / Kevin Harmon     Children: Sofia (8), Mateo (5)\n\nIncome\n- Kevin: base $9,800/mo gross; 2025 bonus $18,000 (paid March); 401(k) dividends about $150/mo\n- Marisol: $2,600/mo gross (part time, 24 hrs/wk). Kevin's counsel says she 'could work full time'.\n\nTime-share (current temporary schedule): Kevin every other weekend + Wednesday dinner (about 20%)\n\nChild-related costs\n- Mateo: speech therapy $320/mo (not covered by insurance)\n- Health insurance: children on Kevin's employer plan, $410/mo for dependent coverage\n- Sofia: after-school care $450/mo while Marisol works\n\nNotes for attorney\n- Kevin's offer: $900/mo flat\n- Guideline calculation to be run by Atty. Whitmore"
      },
      {
       "label": "Exhibit 4 - Letter from Atty. Cho, 11/30/2026",
-      "content": "From: Atty. Raymond Cho\nTo: Atty. Elena Whitmore\nDate: 11/30/2026\nRe: Delgado - support\n\nCounsel,\nMy client's 2026 bonus was cut from $18,000 to $6,000 in October. Once orders are made he intends to seek a reduction. He also asks me to tell you that he plans to start the reduction 'from October, when the bonus changed', whether or not a motion is on file by then.\nRegards, R. Cho"
+      "content": "From: Atty. Raymond Cho\nTo: Atty. Elena Whitmore\nDate: 11/30/2026\nRe: Harmon - support\n\nCounsel,\nMy client's 2026 bonus was cut from $18,000 to $6,000 in October. Once orders are made he intends to seek a reduction. He also asks me to tell you that he plans to start the reduction 'from October, when the bonus changed', whether or not a motion is on file by then.\nRegards, R. Cho"
      }
     ],
     "tasks": [
@@ -1389,7 +1389,7 @@
     "exhibits": [
      {
       "label": "Exhibit 7 - Emergency Protective Order (copy)",
-      "content": "LOS ANGELES POLICE DEPARTMENT - EMERGENCY PROTECTIVE ORDER (copy provided by client)\nProtected person: Marisol Delgado, and children Sofia and Mateo\nRestrained person: Kevin Delgado\nIssued: Wednesday, December 2, 2026, 11:40 PM, at the request of the responding officer, approved by an on-call judicial officer\nIncident: verbal threats and a broken door at the family home during a child exchange\nExpiration: see order (5 court days / 7 calendar days rule)\n\nCalendar note: courts are open Thursday 12/3, Friday 12/4, Monday 12/7, Tuesday 12/8 and Wednesday 12/9."
+      "content": "LOS ANGELES POLICE DEPARTMENT - EMERGENCY PROTECTIVE ORDER (copy provided by client)\nProtected person: Marisol Harmon, and children Sofia and Mateo\nRestrained person: Kevin Harmon\nIssued: Wednesday, December 2, 2026, 11:40 PM, at the request of the responding officer, approved by an on-call judicial officer\nIncident: verbal threats and a broken door at the family home during a child exchange\nExpiration: see order (5 court days / 7 calendar days rule)\n\nCalendar note: courts are open Thursday 12/3, Friday 12/4, Monday 12/7, Tuesday 12/8 and Wednesday 12/9."
      },
      {
       "label": "Exhibit 8 - Attorney task list, 12/03/2026",
@@ -1702,7 +1702,7 @@
  ],
  "takeaways": [
   {
-   "prompt": "Marisol Delgado emails the firm asking whether she should accept Kevin's $900-a-month child support offer and what she should write on her income and expense form. Explain how you respond to Marisol and what you send to Atty. Whitmore, using the terms and factors from the training.",
+   "prompt": "Marisol Harmon emails the firm asking whether she should accept Kevin's $900-a-month child support offer and what she should write on her income and expense form. Explain how you respond to Marisol and what you send to Atty. Whitmore, using the terms and factors from the training.",
    "modelAnswer": "I would thank Marisol and explain that I cannot give legal advice or tell her whether to accept an offer, and that Atty. Whitmore will discuss it with her. I can send her the firm's checklist so she can gather pay stubs and expense records. I would then send the attorney a note: Kevin offers $900 a month; California sets guideline support with its statewide formula based on both parents' net incomes and the time-share; the support factors in the file are Kevin's base pay and bonus, Marisol's part-time income and Kevin's claim she could work full time (possible imputed income), the roughly 20% time-share, Mateo's speech therapy and the children's health insurance. I would ask how she wants to respond.",
    "rubric": [
     "Declines to give legal advice or recommend accepting the offer, and routes the question to the attorney",
@@ -1713,7 +1713,7 @@
    "slideRef": 14
   },
   {
-   "prompt": "Explain the difference between marital and separate debt, and classify three debts from the Delgado file: the joint Chase Visa, Kevin's pre-marriage Discover balance, and Kevin's graduate student loan.",
+   "prompt": "Explain the difference between marital and separate debt, and classify three debts from the Harmon file: the joint Chase Visa, Kevin's pre-marriage Discover balance, and Kevin's graduate student loan.",
    "modelAnswer": "Marital debt is debt incurred during the marriage and is typically divided between the spouses; in a community property state such as California, it is generally split equally. Separate debt is incurred before the marriage or after separation and is usually the responsibility of the spouse who incurred it. The joint Chase Visa was used for groceries and household costs during the marriage, so it is marital. Kevin's Discover balance dates from before the 2017 wedding, so it is his separate debt. Kevin's student loan was taken during the marriage, but in California a loan for one spouse's education is assigned to that spouse, and the community may be reimbursed. The attorney confirms the final classification.",
    "rubric": [
     "Defines marital debt as incurred during the marriage and separate debt as before marriage or after separation",

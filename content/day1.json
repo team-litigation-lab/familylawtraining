@@ -1,0 +1,1625 @@
+{
+ "day": 1,
+ "title": "Introduction to Family Law",
+ "subtitle": "Foundations of family law for legal support staff: its branches, common terms, the process flow of a case, core areas and legal framework, marriage and dissolution, domestic violence, custody and support, ethics, retainers, billable hours and client trust balances.",
+ "objective": "Develop expertise in Family Law principles, procedures, and best practices to handle cases involving marriage, divorce, child custody, support, and property division while upholding ethics and client advocacy.",
+ "learningOutcomes": [
+  "Describe what family law covers and its main branches",
+  "Define the family law terms a legal assistant uses every day",
+  "Put the stages of a family law case in order, from intake to case closure",
+  "Explain marriage, domestic partnership and dissolution, including California's no-fault rule",
+  "Distinguish legal and physical custody, and how domestic violence affects a case",
+  "Explain retainers, billable hours, evergreen retainers and client trust balances"
+ ],
+ "sections": [
+  {
+   "title": "Overview",
+   "start": 1,
+   "end": 3,
+   "summary": "The deck opens with the Day 1 title, the objective of family law familiarization, and the training agenda.",
+   "keyPoints": [
+    "Objective: develop expertise in family law principles, procedures and best practices for cases involving marriage, divorce, child custody, support and property division, while upholding ethics and client advocacy.",
+    "Agenda: Introduction to Family Law; Common Terms; Flow Chart and Legal Framework; Foundations and Basic Elements; Emerging Trends; Statute of Limitations; Retainer Fees and Billable Hours; Trust Balances and Evergreen Retainers.",
+    "The material is written for legal support staff who assist family law attorneys."
+   ]
+  },
+  {
+   "title": "Introduction to Family Law",
+   "start": 4,
+   "end": 7,
+   "summary": "Family law covers legal matters involving familial relationships. Most practitioners focus on divorce and its related issues, but the field also includes agreements, domestic violence, guardianship, adoption, juvenile matters and child abuse cases.",
+   "keyPoints": [
+    "Family law covers custody, prenuptial agreements, adoption and foster care; family lawyers mediate and advocate for their clients' best interests.",
+    "Most practitioners focus on divorce: property division, child custody, support and alimony.",
+    "Family lawyers draft prenuptial and postnuptial agreements, represent clients in domestic violence cases and defend related criminal charges.",
+    "Family law also covers guardianship, adoption, juvenile delinquency and child abuse and neglect."
+   ]
+  },
+  {
+   "title": "Branches of Family Law",
+   "start": 8,
+   "end": 15,
+   "summary": "The branches of family law are divorce and separation, child custody and visitation, child support, adoption and guardianship, paternity, domestic violence, and pre- and post-nuptial agreements. Firms often specialize, and a legal assistant's role depends on the firm's focus.",
+   "keyPoints": [
+    "Divorce ends a marriage and covers asset division, alimony, custody and support; separation agreements can define rights without finalizing a divorce.",
+    "Custody defines decision-making rights and the child's residence; courts put the child's best interests first.",
+    "Adoption gives full parental rights to non-biological parents; guardianship gives legal responsibility without ending the birth parents' rights.",
+    "Paternity establishes a child's legal father, voluntarily or through court proceedings, often with DNA testing.",
+    "Firms often specialize and refer out cases beyond their scope; a legal assistant's role varies with the firm's specialization."
+   ]
+  },
+  {
+   "title": "Family Law Common Terms",
+   "start": 16,
+   "end": 23,
+   "summary": "A glossary of the terms legal assistants use daily, from alimony and caption to QDRO, stipulation and witness list. Several definitions were corrected for California: the state agency is DCSS, dissolution does not require mutual agreement, and registered domestic partners have the same state-law rights as spouses.",
+   "keyPoints": [
+    "The petitioner starts the case; the respondent responds to the petitioner.",
+    "Ex parte means the judge hears from one side only, for orders that cannot wait for a response.",
+    "A QDRO tells a retirement plan administrator how to pay a former spouse's share of benefits; PERS is the public employees' defined benefit plan.",
+    "Proof of service proves the other party was formally served; a summons is the legal notice of the case.",
+    "Statements are evidence only if made under oath; a stipulation is a point the parties agree on."
+   ]
+  },
+  {
+   "title": "Family Law Process Flow",
+   "start": 24,
+   "end": 35,
+   "summary": "A family law matter moves through ten stages, from intake to case closure. A sample California flow chart shows the petition and summons, the Request for Order for immediate orders, the response or default route, disclosures, settlement conferences and trial.",
+   "keyPoints": [
+    "Ten stages: intake; case assessment and strategy; case initiation; response from the opposing party; discovery; negotiation and ADR; pre-trial preparation; trial and judgment; post-judgment actions; case closure.",
+    "Intake includes the client consultation, the conflict check and the engagement agreement.",
+    "Case initiation means filing the case and serving process; if the other party does not respond, the case can go by default.",
+    "Immediate orders (custody, visitation, support, property, restraining orders) are requested on a Request for Order (FL-300).",
+    "Post-judgment actions include order finalization, appeals, enforcement and modifications."
+   ]
+  },
+  {
+   "title": "Foundations, Core Areas and Legal Framework",
+   "start": 36,
+   "end": 45,
+   "summary": "Family law rests on four principles and covers core areas from marriage to guardianship. It is mainly state law, with federal laws on support enforcement and international custody, and it is heard in family courts. The section closes with key procedures and emerging trends.",
+   "keyPoints": [
+    "Key principles: best interests of the child, equity and fairness, autonomy and privacy, and state intervention.",
+    "Community property states such as California split marital assets 50/50; equitable distribution states aim for fairness, not necessarily equality.",
+    "Family law is mainly state law, so rules vary between jurisdictions; federal laws such as child support enforcement statutes and the Hague Abduction Convention also apply.",
+    "Key procedures: filings and pleadings, discovery, ADR, hearings and trials, and post-judgment modification and enforcement.",
+    "Trends: co-parenting apps and social media evidence, recognition of diverse families, cross-border disputes, and a preference for ADR."
+   ]
+  },
+  {
+   "title": "Marriage, Civil Unions and Domestic Partnerships",
+   "start": 46,
+   "end": 54,
+   "summary": "A valid marriage needs age, consent, a license and an authorized ceremony, and some marriages are prohibited. Marriage creates rights, responsibilities and contract-like effects on property. Civil unions and domestic partnerships give some or all of these benefits; in California, registered domestic partners have the same state-law rights as spouses.",
+   "keyPoints": [
+    "Most jurisdictions require age 18 to marry without consent; exceptions for minors need court approval or parental consent.",
+    "Consent must be voluntary, free of duress, fraud or coercion, and given with the mental capacity to understand marriage.",
+    "Incestuous and bigamous marriages are prohibited.",
+    "Marriage creates rights (inheritance, tax filing, healthcare decisions, spousal privilege) and shared responsibilities, including debts and child support.",
+    "Federal law may treat registered domestic partners differently from spouses, even though California gives them the same state-law rights."
+   ]
+  },
+  {
+   "title": "Dissolution: Divorce, Annulment, Property and Support",
+   "start": 55,
+   "end": 61,
+   "summary": "Divorce may be fault-based or no-fault; California grants divorce only on no-fault grounds. The divorce process runs from petition to trial. Annulment declares a marriage never valid. Property is divided as community property in California, and spousal support may be temporary, rehabilitative or long-term.",
+   "keyPoints": [
+    "California's grounds are irreconcilable differences causing the irremediable breakdown of the marriage, or permanent legal incapacity to make decisions.",
+    "Divorce process: file the petition, serve the other spouse, disclose assets and debts, try mediation and, if unresolved, go to trial.",
+    "Annulment grounds include fraud, incapacity and being underage without proper consent; a bigamous marriage is void.",
+    "California divides community property equally, regardless of who earned more.",
+    "Spousal support types: temporary (during the case), rehabilitative (toward self-sufficiency) and permanent (rare, long marriages)."
+   ]
+  },
+  {
+   "title": "Ethics and Domestic Violence",
+   "start": 62,
+   "end": 67,
+   "summary": "Family law demands confidentiality, trauma sensitivity, avoiding conflicts of interest and informed consent. Domestic violence includes physical, emotional, sexual and financial abuse. Protective orders may be emergency, temporary or permanent, and abuse affects custody and support.",
+   "keyPoints": [
+    "Attorneys must protect client information and may not represent both spouses in a dispute.",
+    "Clients must be fully informed of their rights, risks and options before deciding, especially in settlement or mediation.",
+    "Protective orders: emergency (immediate), temporary (until a hearing) and permanent (after a full hearing, may last years); violations can bring criminal penalties.",
+    "Abuse can lead to supervised visitation or loss of custody; in California a finding of domestic violence within five years creates a rebuttable presumption against custody to the abuser.",
+    "Domestic violence can affect spousal support and fees, but it does not change the equal division of community property or the six-month waiting period."
+   ]
+  },
+  {
+   "title": "Parenting and Children",
+   "start": 68,
+   "end": 73,
+   "summary": "Legal custody covers major decisions; physical custody covers where the child lives. Courts decide by the child's best interest. Child support is set by formula and enforced by garnishment, refund intercepts and license suspension. Paternity and adoption shape parental rights.",
+   "keyPoints": [
+    "California has no preference for joint or sole custody; the court decides by the child's best interest.",
+    "Best interest factors include home stability, parent-child bonds and each parent's ability to meet the child's needs.",
+    "Support formulas consider parental incomes, the child's needs and the custody arrangement, with adjustments for special needs.",
+    "Enforcement tools: wage garnishment, tax refund interception, license revocation and, for persistent non-payment, jail or other sanctions.",
+    "Adoption ends the biological parent's rights before full rights pass to the adoptive parents."
+   ]
+  },
+  {
+   "title": "Retainer Fees and Billable Hours",
+   "start": 74,
+   "end": 83,
+   "summary": "Family law attorneys charge through retainers and billable hours. A retainer is an advance usually held in trust and drawn down as work is done. In California, only a true retainer may be non-refundable. Hourly billing follows once the retainer is used, flat fees may apply to uncontested matters, and evergreen retainers must be replenished.",
+   "keyPoints": [
+    "A retainer is an upfront payment, usually deposited in trust and drawn upon as work is performed.",
+    "A non-refundable fee is allowed only for a true retainer (paid to secure availability) with the client's written agreement.",
+    "Retainers often range from $3,000 to $10,000 or more; hourly rates typically range from $150 to $500.",
+    "Billable work includes court appearances, research and drafting, client meetings, negotiations and mediations, and correspondence with opposing counsel.",
+    "An evergreen retainer must be topped up when it falls below a set threshold; any unused balance is refunded at the end."
+   ]
+  },
+  {
+   "title": "Trust Balances",
+   "start": 84,
+   "end": 92,
+   "summary": "Trust balances are client funds held in the firm's trust account (often an IOLTA). They stay the client's property until earned, must never be commingled, and must be recorded per client. Clients can request an accounting at any time, and unearned funds must be refunded promptly.",
+   "keyPoints": [
+    "Funds in trust remain the client's property until earned or spent on authorized expenses.",
+    "Trust funds may include advance fees, evergreen retainers, court-ordered funds, settlement funds and disputed assets.",
+    "Mixing client funds with personal or firm money (commingling) is a serious ethics violation.",
+    "Clients may request an accounting at any time; legal assistants get the attorney's approval before sending one.",
+    "Unearned funds must be refunded promptly when the case or representation ends; disputed fees stay in trust until resolved."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Dissolution",
+   "definition": "The legal term for divorce in California. Either spouse can file, and both do not have to agree."
+  },
+  {
+   "term": "Legal Separation",
+   "definition": "A court case that resolves issues such as support, custody and property while the spouses remain legally married."
+  },
+  {
+   "term": "Annulment (Nullity)",
+   "definition": "A court judgment declaring that a marriage was never valid, for example because of fraud, force, incapacity or underage marriage without proper consent."
+  },
+  {
+   "term": "Petitioner / Respondent",
+   "definition": "The petitioner is the person who starts the case; the respondent is the person who responds to the petition."
+  },
+  {
+   "term": "Request for Order (FL-300)",
+   "definition": "The Judicial Council form used to ask the family court for orders (custody, visitation, support, property and others) before or after judgment. It replaced the Order to Show Cause in 2012."
+  },
+  {
+   "term": "Ex Parte",
+   "definition": "A request heard by the judge or commissioner from one side only, for orders that cannot wait for the other side's response."
+  },
+  {
+   "term": "Legal Custody",
+   "definition": "The right to make major decisions about a child's health, education and welfare; it may be joint or sole."
+  },
+  {
+   "term": "Physical Custody",
+   "definition": "Where the child lives; it may be joint (time split between parents) or sole (the child lives mainly with one parent)."
+  },
+  {
+   "term": "Community Property",
+   "definition": "Property and debts acquired during the marriage; California divides community property equally on divorce."
+  },
+  {
+   "term": "Spousal Support (Alimony)",
+   "definition": "Money paid by one spouse to the other for personal support, during the case (temporary) or after judgment."
+  },
+  {
+   "term": "QDRO",
+   "definition": "A Qualified Domestic Relations Order, which instructs a retirement plan administrator how to pay a former spouse's share of plan benefits."
+  },
+  {
+   "term": "DCSS",
+   "definition": "The California Department of Child Support Services, which works through local child support agencies to establish, collect and enforce child support."
+  },
+  {
+   "term": "Proof of Service",
+   "definition": "The document proving that the other party was formally served with court papers."
+  },
+  {
+   "term": "Stipulation",
+   "definition": "A point or condition agreed upon by the parties, often submitted to the court to become an order."
+  },
+  {
+   "term": "Guardian ad Litem",
+   "definition": "A person appointed by a judge to protect the interests of someone, often a child, who cannot handle his or her own affairs in the case."
+  },
+  {
+   "term": "Registered Domestic Partners",
+   "definition": "Partners registered with the California Secretary of State, who have the same state-law rights and duties as spouses."
+  },
+  {
+   "term": "True Retainer",
+   "definition": "A fee paid only to secure an attorney's availability, not for services; in California it is the only kind of fee that may be non-refundable, by written agreement."
+  },
+  {
+   "term": "Evergreen Retainer",
+   "definition": "A retainer the client must replenish whenever the trust balance falls below a set threshold, so representation continues without new agreements."
+  },
+  {
+   "term": "IOLTA",
+   "definition": "An Interest on Lawyers' Trust Account, a pooled client trust account used to hold client funds separately from the firm's money."
+  },
+  {
+   "term": "Commingling",
+   "definition": "Mixing client trust funds with the attorney's personal or firm operating funds, a serious ethics violation."
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "title": "Family Law - Training Day 1",
+   "text": "Title slide: 'Family Law, Training Day 1' with the Legal Support Help logo and an image of wooden family figures beside scales of justice and a gavel."
+  },
+  {
+   "n": 2,
+   "title": "Objective",
+   "text": "Objective: Family Law Familiarization. Develop expertise in Family Law principles, procedures, and best practices to handle cases involving marriage, divorce, child custody, support, and property division while upholding ethics and client advocacy."
+  },
+  {
+   "n": 3,
+   "title": "Training Agenda",
+   "text": "Training Agenda: Introduction to the Family Law; Family Law Common Terms; Flow Chart & Legal Framework; Foundations & Basic Elements; Emerging Trends in Family Law; Statute of Limitations; Retainer Fees and Billable Hours; Trust Balances & Evergreen Retainer."
+  },
+  {
+   "n": 4,
+   "title": "Introduction to the Family Law",
+   "text": "Family Law covers legal matters involving familial relationships, including custody, prenuptial agreements, adoption, and foster care. Family lawyers mediate and advocate for their clients' best interests in these cases."
+  },
+  {
+   "n": 5,
+   "title": "Introduction to the Family Law",
+   "text": "Family Law deals with family and domestic matters, with most practitioners focusing on divorce cases, including property division, child custody, support, and alimony."
+  },
+  {
+   "n": 6,
+   "title": "Introduction to the Family Law",
+   "text": "Family lawyers draft prenuptial and postnuptial agreements, handle related disputes, represent clients in domestic violence cases, and defend those facing related criminal charges."
+  },
+  {
+   "n": 7,
+   "title": "Introduction to the Family Law",
+   "text": "Family Law also covers guardianship, adoption, juvenile delinquency, and cases of child abuse and neglect."
+  },
+  {
+   "n": 8,
+   "title": "Branches of Family Law: Divorce and Separation",
+   "text": "Divorce and Separation: The legal process of ending a marriage includes asset division, alimony, child custody, and support. Separation agreements can define rights and responsibilities without finalizing a divorce."
+  },
+  {
+   "n": 9,
+   "title": "Branches of Family Law: Child Custody and Visitation",
+   "text": "Child Custody and Visitation: Custody defines decision-making rights and the child's residence, including visitation for non-custodial parents, with courts prioritizing the child's best interests."
+  },
+  {
+   "n": 10,
+   "title": "Branches of Family Law: Child Support",
+   "text": "Child Support ensures financial responsibility for a child's needs, including education, healthcare, and daily expenses, determined by income and custody arrangements."
+  },
+  {
+   "n": 11,
+   "title": "Branches of Family Law: Adoption and Guardianship",
+   "text": "Adoption and Guardianship: Adoption grants full parental rights to non-biological parents, while guardianship assigns legal responsibility without terminating birth parents' rights, ensuring the child's welfare and stability."
+  },
+  {
+   "n": 12,
+   "title": "Branches of Family Law: Paternity",
+   "text": "Paternity legally establishes a child's father, affecting custody, child support, and inheritance. It can be determined voluntarily or through legal proceedings, often with DNA testing."
+  },
+  {
+   "n": 13,
+   "title": "Branches of Family Law: Domestic Violence",
+   "text": "Domestic Violence laws provide legal protection for individuals facing abuse or threats. Courts issue restraining orders to prevent contact, with violations leading to legal penalties."
+  },
+  {
+   "n": 14,
+   "title": "Branches of Family Law: Pre & Post Nuptial Agreements",
+   "text": "Pre-nuptial and post-nuptial agreements are legal contracts defining financial arrangements and asset division in case of divorce or separation, made before or after marriage, respectively."
+  },
+  {
+   "n": 15,
+   "title": "About Family Law Firms: Remember!",
+   "text": "Remember! Law firms often specialize in specific areas of Family Law, referring cases outside their scope if needed. A legal assistant's role varies based on the firm's specialization."
+  },
+  {
+   "n": 16,
+   "title": "Family Law Common Terms (Alimony to Divorce)",
+   "text": "Alimony: also known as spousal support; money paid by a divorced husband or wife to the ex-spouse for personal support. Brief: a written summary or statement explaining a particular issue to the judge, usually part of a motion or opposition. Caption: the heading of a legal document with the names of the parties, the case number and the title of the case. Case: the general name of the matter filed in court; also called an action, cause or lawsuit. Child Support: the financial obligation that both parents have to their child(ren). DCSS (Department of Child Support Services): the state agency that, with local agencies, collects and enforces child support (revised; the original slide said 'CSSA, Child Support Services Agency'). Default: if the defendant does not answer the plaintiff's complaint, the plaintiff might finish the case by asking the court to enter a default. Divorce: the ending of a marriage by a court order."
+  },
+  {
+   "n": 17,
+   "title": "Family Law Common Terms (Dissolution to Evidence)",
+   "text": "Dissolution: the legal term for divorce. Either spouse can file; both spouses do not have to agree (revised; the original said 'a mutual agreement to end a marriage'). Domestic Violence: a pattern of behavior used to establish power and control over another person through fear and intimidation, often including the threat or actual use of violence. Decision/Order: a court's judgment, order or decree that settles a dispute and decides an issue. Disclosure: to reveal, tell or expose new information. Discovery: the formal and informal exchange of information between sides in a case. Domestic Partners: two people in a committed relationship; in California, partners who register with the Secretary of State have the same state-law rights and duties as spouses (revised). Ex-Parte: whenever the commissioner or judge hears from one side only; used for requests for orders that can be granted without waiting for a response from the other side. Evidence: information provided to the court by the parties during a case to assist in the decision-making process."
+  },
+  {
+   "n": 18,
+   "title": "Family Law Common Terms (Exhibit to Interrogatories)",
+   "text": "Exhibit: a paper, document, chart, map or the like used to help prove a case, sometimes attached to a pleading or brief but more often brought to the hearing or trial. File: the complete court record of a case; 'to file' a paper is to give it to the court clerk to add to the case record. Filing Fees: the court is required to charge filing fees for certain types of cases. Full Legal Representation: when you hire an attorney to represent you in all of your interests in a court case. Final Order / Final Decree: the final decision in a family law case, generally issued by the court after the trial. Guardian ad Litem: a person appointed by a judge in a special court proceeding who is legally responsible for the care of another person who is unable to handle his or her affairs. Hearing: a court proceeding at which parties, and perhaps witnesses, come to the court to speak. Interrogatories: a type of discovery where one party asks the other written questions, which must be answered in writing."
+  },
+  {
+   "n": 19,
+   "title": "Family Law Common Terms (Judgment to Mediation)",
+   "text": "Judgment: the official final decision of a court about the rights and claims of each side in a lawsuit. Joint Legal Custody: both parents share the responsibility for making the major life decisions affecting the child's welfare. Judge: a specially trained and qualified person who runs a courtroom, decides all legal questions, and decides the entire case in areas such as family law where there is no jury. Legal Custody: the right to make major decisions about a child's upbringing, separate from physical custody. Legal Separation: when married people decide to separate but remain legally married, for example to protect significant religious, social, legal or financial interests. Motion: the paper you file to ask a judge to make a ruling or take some other action. Mediation: a confidential process (voluntary or court-required) in which a neutral third party (the mediator) helps people discuss difficult issues and negotiate an agreement."
+  },
+  {
+   "n": 20,
+   "title": "Family Law Common Terms (Marital Property to Paternity)",
+   "text": "Marital Property: the property and debt that spouses acquire during marriage for the benefit of the marriage; may include property acquired when the couple lived together before marriage. Non-Custodial Parent: the parent who does not have custody of the children and who is usually ordered to pay child support to the parent who has custody. Order: a command or direction given by a judge. Objection: a formal objection to a legal request, often in custody, divorce or support cases, disputing the other party's terms. Parenting Plan / Custody and Visitation Plan: how the parents will be involved in their children's lives. Party(ies): the technical legal word for the people who are part of the case and have a right to ask the court to rule one way or another, through a lawyer or on their own. Paternity: an issue in a family law case that generally means there is a question about who the biological father is."
+  },
+  {
+   "n": 21,
+   "title": "Family Law Common Terms (Post-Judgment to Protective Order)",
+   "text": "Post-Judgment: after the judgment or final order in a case has been issued. Process Server: an especially licensed person who is authorized to serve certain types of legal documents. Petitioner: the person who initiates a court case. Pleadings: formal written statements filed with a court by parties in a legal case, outlining their claims, defenses or positions. Proof of Service: the document proving that the other party has been formally served. Power of Attorney (POA): a trusted person you have authorized in a special way to handle selected business or personal matters for you. PERS: the Public Employees' Retirement System, the defined benefit plan for government employees. Physical Custody: the right of a parent to have the children actually live in their home. Protective Order: a court order meant to protect one person from another person."
+  },
+  {
+   "n": 22,
+   "title": "Family Law Common Terms (QDRO to Spouse)",
+   "text": "QDRO: a Qualified Domestic Relations Order instructs the administrators of a retirement plan (such as a 401(k)) how to pay your share of benefits from the plan. Respondent: the person who responds to the petitioner. Reply: the paper you file in reply to the other side's opposition. Scheduling Order: the trial court order that specifies the trial date and sets deadlines for the case. Service: delivering a copy of a legal document to the person on the other side of your case. Settlement: an agreement of all terms reached through negotiation by the parties involved in a legal dispute. Settlement Conference: a meeting with a judge before trial to explore ways to settle your issues. Statements: your statements can only be evidence and considered by the court if made under oath. Spouse: your husband or wife."
+  },
+  {
+   "n": 23,
+   "title": "Family Law Common Terms (Stipulation to Witness List)",
+   "text": "Stipulation: a point or condition agreed upon by the parties. Subpoena: a court order that compels an individual to testify under oath or bring specific documents to court for a case. Summons: a legal notice informing an individual of a lawsuit against them. Survivor Benefit: a payment to a beneficiary (often an ex-spouse) from a retirement plan after the participant's death. Settlement: an agreement of all terms reached through negotiation by the parties involved in a legal dispute. Trial: a formal court proceeding at which evidence is heard and the case is decided. Trial Brief: a written summary or statement explaining your position on a particular issue to the judge, usually linked to a trial binder that includes all the evidence and documents related to the case. Uncontested: when the parties agree about all issues in a case, they may file an uncontested divorce or custody case. Visitation: the right of a parent and child to contact and visit one another when the child is residing or visiting with the other parent. Witness: a person called by a party to speak in court, under oath, about what he or she knows or has observed that is relevant to the case. Witness List: the list of people you intend to call during your trial or hearing."
+  },
+  {
+   "n": 24,
+   "title": "Family Law Process Flow for Legal Assistants",
+   "text": "Overview flow chart of a family law matter: Client Intake, Case Assessment, Filing Petition, Service of Process, Response Received, Negotiation/ADR, Discovery, Pre-Trial Preparation, Trial (if unresolved), Judgment, Post-Trial (if applicable), Case Closure."
+  },
+  {
+   "n": 25,
+   "title": "Process Flow Step 1: Initial Contact and Intake",
+   "text": "Step 1, Initial Contact and Intake: Client Consultation; Conflict Check; Engagement Agreement."
+  },
+  {
+   "n": 26,
+   "title": "Process Flow Step 2: Case Assessment and Strategy Development",
+   "text": "Step 2, Case Assessment and Strategy Development: Document Collection; Legal Analysis; Strategy Planning."
+  },
+  {
+   "n": 27,
+   "title": "Process Flow Step 3: Case Initiation",
+   "text": "Step 3, Case Initiation: Filing the Case; Service of Process."
+  },
+  {
+   "n": 28,
+   "title": "Process Flow Step 4: Response from Opposing Party",
+   "text": "Step 4, Response from Opposing Party: Answer or Counterclaim (in California, the Response to the petition); Default Judgment if no response is filed."
+  },
+  {
+   "n": 29,
+   "title": "Process Flow Step 5: Discovery",
+   "text": "Step 5, Discovery (heading revised; the original slide repeated 'Case Assessment and Strategy Development' from step 2): Information Exchange; Depositions; Expert Consultation."
+  },
+  {
+   "n": 30,
+   "title": "Process Flow Step 6: Negotiation and ADR",
+   "text": "Step 6, Negotiation and Alternative Dispute Resolution (ADR): Negotiation; Mediation; Collaborative Law."
+  },
+  {
+   "n": 31,
+   "title": "Process Flow Step 7: Pre-Trial Preparation",
+   "text": "Step 7, Pre-Trial Preparation: Case Review; Settlement Efforts; Trial Readiness."
+  },
+  {
+   "n": 32,
+   "title": "Process Flow Step 8: Trial and Judgment",
+   "text": "Step 8, Trial and Judgment (heading revised; the original slide repeated 'Response from Opposing Party' from step 4): Hearing or Trial; Judicial Decision."
+  },
+  {
+   "n": 33,
+   "title": "Process Flow Step 9: Post-Judgment Actions",
+   "text": "Step 9, Post-Judgment Actions: Order Finalization; Appeals; Enforcement; Modifications."
+  },
+  {
+   "n": 34,
+   "title": "Process Flow Step 10: Case Closure",
+   "text": "Step 10, Case Closure: Final Review; Enforcement; Client Follow-Up."
+  },
+  {
+   "n": 35,
+   "title": "Family Law Sample Legal Process Flow",
+   "text": "Sample flow chart. Divorce/Legal Separation/Annulment: file the petition and summons (if children, file the UCCJEA declaration) and serve them. If immediate orders are needed (child custody, visitation, support, property, restraining orders), file a Request for Order (FL-300) (revised; the original said 'Order to Show Cause'), followed by a hearing and Findings and Order After Hearing. Response filed? If not, the default process: file documents for default judgment; the court takes no action until the Declaration Regarding Service of Declaration of Disclosure and Income and Expense Declaration is filed. If a response is filed: Voluntary Settlement Conference, then Agreement? If yes, settlement by stipulated judgment or judgment with a marital settlement agreement attached. If no: the Declaration Regarding Service of Declaration of Disclosure and Income and Expense Declaration must be filed; then file a Request for Status Conference to Set Case for Trial; status conference hearing date set; file a Case Status Questionnaire 4 days before the case status conference; at the case status conference, if settled, enter a stipulated judgment; if not, the case is set for a mandatory settlement conference (file a settlement conference statement 5 days before; a face-to-face meeting is required 15 days before the settlement conference under local rule 5.45(b)), and, if still unsettled, trial."
+  },
+  {
+   "n": 36,
+   "title": "Foundations of Family Law: Key Principles",
+   "text": "Key principles of family law: Best Interests of the Child; Equity and Fairness; Autonomy and Privacy; State Intervention."
+  },
+  {
+   "n": 37,
+   "title": "Core Areas: Marriage and Domestic Partnerships",
+   "text": "Marriage: legal requirements (age, consent, licensure), recognition of common-law marriage (where applicable), and prenuptial agreements. Domestic Partnerships and Civil Unions: rights and obligations for non-marital partnerships."
+  },
+  {
+   "n": 38,
+   "title": "Core Areas: Divorce and Separation",
+   "text": "Grounds for Divorce: fault-based vs. no-fault divorce. California uses no-fault grounds only (revised). Legal Separation: resolving issues like support and custody without ending the marriage."
+  },
+  {
+   "n": 39,
+   "title": "Core Areas: Child Custody and Support",
+   "text": "Custody Types: legal custody (decisions) and physical custody (residence), each joint or sole. (Revised; the original slide repeated the divorce-grounds line 'Fault-based vs. no-fault divorce' under this heading.)"
+  },
+  {
+   "n": 40,
+   "title": "Core Areas: Spousal Support (Alimony)",
+   "text": "Spousal Support (Alimony): determining whether one spouse should provide financial support to the other post-divorce, based on factors like income disparity and marriage duration."
+  },
+  {
+   "n": 41,
+   "title": "Core Areas: Property Division",
+   "text": "Community vs. Equitable Distribution: community property states (such as California) split marital assets 50/50; equitable distribution states aim for fairness, not necessarily equality."
+  },
+  {
+   "n": 42,
+   "title": "Core Areas: Guardianship",
+   "text": "Guardianship: appointment of guardians for minors or incapacitated adults; responsibilities and legal requirements for guardianship."
+  },
+  {
+   "n": 43,
+   "title": "Legal Framework",
+   "text": "State Law Dominance: family law is primarily governed by state statutes and case law, leading to variations across jurisdictions. Federal Influence: federal laws, such as the Child Support Enforcement Act or the Hague Convention on Child Abduction, intersect with family law in areas like support enforcement and international custody disputes. Court System: family law cases are typically handled in specialized family courts; judges have discretion in applying laws to fit unique family situations."
+  },
+  {
+   "n": 44,
+   "title": "Key Procedures in Family Law Cases",
+   "text": "Case Filing and Pleadings: initial filings (e.g., petitions for divorce, custody or protection orders) initiate legal action; opposing parties respond with answers or counterclaims. Discovery: exchanging information through interrogatories, depositions and requests for documents to ensure transparency. Alternative Dispute Resolution: mediation, arbitration and collaborative law aim to resolve disputes outside of court. Hearings and Trials: court proceedings to resolve contested issues like custody, support or property division; presentation of evidence, witness testimony and legal arguments. Post-Judgment Actions: modification of orders (e.g., custody or support) based on significant changes in circumstances; enforcement of judgments or addressing non-compliance."
+  },
+  {
+   "n": 45,
+   "title": "Emerging Trends in Family Law",
+   "text": "Technology Integration: use of apps and digital tools for co-parenting and child support management (e.g., OurFamilyWizard); social media's impact on evidence in family law cases. Recognition of Diverse Families: increasing legal recognition of LGBTQ+ families and non-traditional parenting arrangements. Globalization of Family Law: cross-border custody disputes and international family law challenges. Focus on ADR: growing preference for mediation and collaborative approaches to reduce adversarial litigation."
+  },
+  {
+   "n": 46,
+   "title": "Marriage: Age Requirement",
+   "text": "Marriage and Civil Unions (and Their Dissolution). Legal Requirements for Marriage, Age: most jurisdictions require individuals to be 18 to marry without parental consent. Exceptions often exist for minors with court approval or parental consent, but these may involve stricter legal scrutiny. (In California a minor needs both a parent's written consent and a court order.)"
+  },
+  {
+   "n": 47,
+   "title": "Marriage: Consent",
+   "text": "Legal Requirements for Marriage, Consent: mutual agreement ensures the marriage is voluntary and not entered into under duress, fraud or coercion. Consent also requires mental capacity to understand the implications of marriage."
+  },
+  {
+   "n": 48,
+   "title": "Marriage: License and Ceremony",
+   "text": "Legal Requirements for Marriage, License and Ceremony: a marriage license is typically issued by a government office. Ceremonies must be officiated by authorized individuals (clergy, judges, etc.) to make the union legally binding."
+  },
+  {
+   "n": 49,
+   "title": "Marriage: Prohibited Marriages",
+   "text": "Legal Requirements for Marriage, Prohibited Marriages: laws forbid unions that violate social or biological norms, such as incestuous relationships or bigamy, which is marrying someone while still legally married to another."
+  },
+  {
+   "n": 50,
+   "title": "Marriage: Rights",
+   "text": "Legal Implications of Marriage, Rights: marriage establishes rights related to inheritance, tax filing, healthcare decision-making, and spousal privilege (e.g., the right not to testify against a spouse in court)."
+  },
+  {
+   "n": 51,
+   "title": "Marriage: Responsibilities",
+   "text": "Legal Implications of Marriage, Responsibilities: spouses share financial obligations, including debts incurred during the marriage. These responsibilities extend to the welfare and support of children."
+  },
+  {
+   "n": 52,
+   "title": "Marriage: Contracts",
+   "text": "Legal Implications of Marriage, Contracts: marriage functions as a legal contract that may supersede individual agreements. For instance, property acquired during the marriage may become marital property subject to division."
+  },
+  {
+   "n": 53,
+   "title": "Civil Unions and Domestic Partnerships: Definition",
+   "text": "Civil Unions and Domestic Partnerships, Definition: civil unions and domestic partnerships grant some or all the legal benefits of marriage to couples who choose these arrangements. They were historically established to provide rights to same-sex couples before the legalization of same-sex marriage in many jurisdictions."
+  },
+  {
+   "n": 54,
+   "title": "Civil Unions and Domestic Partnerships: Legal Differences",
+   "text": "Legal Differences from Marriage: civil unions often lack full federal recognition, which can affect rights like Social Security benefits or immigration sponsorship. In California, registered domestic partners have the same state-law rights as spouses, but federal law may treat them differently. (Revised; the original said domestic partnerships may provide limited local rights, such as hospital visitation, but not broader marital rights like joint tax filing.)"
+  },
+  {
+   "n": 55,
+   "title": "Dissolution: Fault-Based Divorce",
+   "text": "Dissolution, Divorce. Fault-Based Divorce: requires evidence of misconduct, such as adultery or abuse. California does not use fault grounds; it grants divorce only on no-fault grounds. (Revised; the original said fault-based divorce may affect outcomes like alimony or custody and can lead to prolonged litigation.)"
+  },
+  {
+   "n": 56,
+   "title": "Dissolution: No-Fault Divorce",
+   "text": "No-Fault Divorce: no need to assign blame. Common grounds include irreconcilable differences or irretrievable breakdown of the marriage. This approach reduces hostility between parties. (California's grounds are irreconcilable differences that have caused the irremediable breakdown of the marriage, or permanent legal incapacity to make decisions.)"
+  },
+  {
+   "n": 57,
+   "title": "Dissolution: Divorce Process",
+   "text": "Divorce Process: divorce typically involves filing a petition, serving the other spouse, engaging in discovery to disclose assets and liabilities, attempting mediation, and, if unresolved, proceeding to trial."
+  },
+  {
+   "n": 58,
+   "title": "Dissolution: Annulment",
+   "text": "Annulment: unlike divorce, annulment declares that the marriage was never valid. Grounds include fraud (e.g., deception about a key fact), incapacity (mental or physical), and being underage at the time of marriage without proper consent. (Revised; the original example of fraud was 'hiding an existing marriage', which in California makes a marriage void as bigamous rather than voidable for fraud.)"
+  },
+  {
+   "n": 59,
+   "title": "Property Division: Community Property",
+   "text": "Property Division, Community Property: states like California divide marital property equally, regardless of who earned more or less during the marriage."
+  },
+  {
+   "n": 60,
+   "title": "Property Division: Equitable Distribution",
+   "text": "Property Division, Equitable Distribution: most states follow this approach, where property division aims to be fair but not necessarily equal. Courts consider factors like earning potential, contributions to the marriage, and future financial needs."
+  },
+  {
+   "n": 61,
+   "title": "Dissolution: Spousal Support (Alimony)",
+   "text": "Spousal Support (Alimony): Temporary Alimony is paid during divorce proceedings to maintain financial stability for the lower-earning spouse. Rehabilitative Alimony supports a spouse in gaining education or skills needed for self-sufficiency. Permanent Alimony is rare but granted in long-term marriages where one spouse is unlikely to achieve financial independence."
+  },
+  {
+   "n": 62,
+   "title": "Ethical Considerations: Confidentiality and Trauma Sensitivity",
+   "text": "Ethical Considerations in Family Law. Confidentiality: attorneys must protect client information, including finances, medical history and sensitive personal matters; breaches could harm clients and lead to legal penalties. Trauma Sensitivity: many family law cases involve abuse or sensitive issues; lawyers should approach clients with empathy while remaining professional and impartial."
+  },
+  {
+   "n": 63,
+   "title": "Ethical Considerations: Conflict of Interest and Informed Consent",
+   "text": "Conflict of Interest: representing both parties in a dispute (e.g., divorce) is prohibited; attorneys must also avoid any personal or financial interests that could compromise their judgment. Informed Consent: clients must be fully informed of their rights, risks and options before making decisions, particularly in settlements or mediation."
+  },
+  {
+   "n": 64,
+   "title": "Domestic Violence: Definition and Examples",
+   "text": "Domestic Violence and Protection Orders. Definition: includes physical, emotional, sexual and financial abuse within a family or intimate relationship. Examples: physical assault, controlling behavior, stalking, economic deprivation."
+  },
+  {
+   "n": 65,
+   "title": "Domestic Violence: Legal Protections",
+   "text": "Legal Protections. Restraining/Protective Orders protect victims by legally barring abusers from contacting or approaching them: Emergency Orders are issued immediately in urgent situations; Temporary Orders last until a court hearing; Permanent Orders are issued after a full hearing and may last years. Enforcement: violating orders can lead to criminal charges, fines or jail time."
+  },
+  {
+   "n": 66,
+   "title": "Domestic Violence: Impact on Custody",
+   "text": "Impact on Family Law Cases, Custody: courts often presume it is not in a child's best interest to live with an abusive parent. Evidence of abuse can lead to supervised visitation or complete loss of custody rights."
+  },
+  {
+   "n": 67,
+   "title": "Domestic Violence: Impact on Divorce",
+   "text": "Impact on Family Law Cases, Divorce: domestic violence can affect spousal support and attorney fees, but California still divides community property equally, and the six-month waiting period still applies. (Revised; the original said domestic violence may result in increased alimony for the victim, unequal property division, or expedited divorce proceedings.)"
+  },
+  {
+   "n": 68,
+   "title": "Parenting and Children: Legal Custody",
+   "text": "Parenting and Children in Family Law, Child Custody. Legal Custody governs decision-making authority regarding the child's education, healthcare and religious upbringing. California law has no preference for joint or sole custody; the court decides by the child's best interest. (Revised; the original said joint custody is preferred unless one parent is deemed unfit.)"
+  },
+  {
+   "n": 69,
+   "title": "Parenting and Children: Physical Custody and Best Interest",
+   "text": "Child Custody. Physical Custody refers to the parent with whom the child resides; it can be sole (the child lives with one parent) or joint (the child splits time between parents). Best Interest of the Child: courts evaluate the stability of each parent's home, parent-child emotional bonds, and each parent's ability to provide for the child's physical and emotional needs."
+  },
+  {
+   "n": 70,
+   "title": "Child Support: Calculation",
+   "text": "Child Support, Calculation: most jurisdictions use formulas considering parental incomes, the child's needs and the custody arrangement. Adjustments may be made for special needs or extraordinary expenses (e.g., medical costs). (California uses a statewide uniform guideline formula.)"
+  },
+  {
+   "n": 71,
+   "title": "Child Support: Enforcement (Post Decree)",
+   "text": "Child Support, Enforcement (Post Decree): courts use mechanisms like wage garnishment, tax refund interception and revocation of licenses to ensure compliance. Persistent failure to pay can result in jail time, community service or other possible sanctions."
+  },
+  {
+   "n": 72,
+   "title": "Parental Rights: Paternity Establishment",
+   "text": "Parental Rights, Paternity Establishment: vital for unmarried parents to formalize custody and support obligations. Paternity can be established voluntarily or through court-ordered DNA testing."
+  },
+  {
+   "n": 73,
+   "title": "Parental Rights: Adoption",
+   "text": "Parental Rights, Adoption: requires terminating the biological parent's rights before granting full parental rights to the adoptive parents. This process ensures the child's stability and well-being."
+  },
+  {
+   "n": 74,
+   "title": "Retainer Fees and Billable Hours",
+   "text": "In family law, attorneys typically charge clients using retainer fees and billable hours, ensuring compensation for their legal services."
+  },
+  {
+   "n": 75,
+   "title": "Retainer Fees",
+   "text": "A retainer fee is an upfront payment made by the client to secure the attorney's services. This fee is usually deposited into a trust account and drawn upon as legal work is performed."
+  },
+  {
+   "n": 76,
+   "title": "Two Main Types of Retainers",
+   "text": "There are two main types of retainers. Refundable Retainer: unused portions may be refunded to the client. Non-Refundable Retainer: in California, only a true retainer (paid to secure the attorney's availability) may be non-refundable, and only by written agreement. (Revised; the original said the amount is earned upon payment and not returned, regardless of case progression.)"
+  },
+  {
+   "n": 77,
+   "title": "Retainer Fees: Retainer Amount",
+   "text": "The retainer amount varies based on factors such as case complexity, attorney experience and jurisdiction. In family law, retainers often range from $3,000 to $10,000 or more, depending on the nature of the case (e.g., divorce, child custody or alimony disputes)."
+  },
+  {
+   "n": 78,
+   "title": "Billable Hours: Hourly Rates",
+   "text": "Once the retainer is exhausted, clients are billed based on the attorney's hourly rate. These rates vary but typically range between $150 and $500 per hour, depending on the attorney's experience and location."
+  },
+  {
+   "n": 79,
+   "title": "Billable Hours: Tracked Services",
+   "text": "Legal professionals track billable hours for services such as court appearances; legal research and document drafting; client meetings and consultations; negotiations and mediations; and correspondence with opposing counsel."
+  },
+  {
+   "n": 80,
+   "title": "Billable Hours: Flat Fees",
+   "text": "Some attorneys may also offer flat fees for uncontested matters, such as simple divorces or prenuptial agreements. Understanding retainer fees and billable hours helps clients plan financially while ensuring they receive the necessary legal representation."
+  },
+  {
+   "n": 81,
+   "title": "Evergreen Retainers",
+   "text": "An evergreen retainer is a continuous legal agreement where clients maintain a minimum balance, replenishing it as fees are deducted, ensuring ongoing representation. These types of retainers are common in corporate and high-volume cases."
+  },
+  {
+   "n": 82,
+   "title": "How an Evergreen Retainer Works (1)",
+   "text": "Initial Deposit: the client provides an upfront retainer, which is held in a trust account. Fee Deductions: as legal services are provided, the attorney deducts fees from the retainer (e.g., time entries and expenses). Replenishment Requirement: when the balance falls below a set threshold, the client must replenish it to maintain legal representation."
+  },
+  {
+   "n": 83,
+   "title": "How an Evergreen Retainer Works (2)",
+   "text": "Ongoing Legal Support: this cycle continues, ensuring uninterrupted legal services without the need for frequent new agreements. Refund of Unused Funds: upon full case closure, any remaining balance at the end of representation is refunded to the client."
+  },
+  {
+   "n": 84,
+   "title": "Trust Balances",
+   "text": "In family law, trust balances are client funds held in a law firm's trust account to cover legal fees and expenses. Typically prepaid retainers, these funds ensure attorney compensation while maintaining compliance with legal and ethical standards. (Typo corrected: 'repaid' to 'prepaid'.)"
+  },
+  {
+   "n": 85,
+   "title": "Client Trust Accounts and Fund Management",
+   "text": "Client Trust Accounts & Fund Management: attorneys are required to maintain a separate trust account (often an Interest on Lawyers' Trust Account, or IOLTA) to hold client funds securely. Funds in a trust account remain the client's property until earned or spent on authorized expenses. Trust balances should never be commingled with a law firm's operating funds."
+  },
+  {
+   "n": 86,
+   "title": "Types of Funds Held in Trust (1)",
+   "text": "Types of Funds Held in Trust Accounts. Legal Retainers/Flat Fees: clients prepay legal fees, which attorneys withdraw as services are rendered. Evergreen Retainers: clients maintain a minimum balance, replenishing the retainer as fees are deducted, ensuring continuous legal representation."
+  },
+  {
+   "n": 87,
+   "title": "Types of Funds Held in Trust (2)",
+   "text": "Court-Ordered Funds: courts may require certain funds, such as child support, spousal support or disputed marital assets, to be held in trust until a final order is issued (e.g., guardian ad litem fees). Settlement Funds: in cases involving financial settlements (e.g., divorce, property division), attorneys may temporarily hold funds before distributing them to the appropriate parties."
+  },
+  {
+   "n": 88,
+   "title": "Trust Accounting Rules and Compliance (1)",
+   "text": "Trust Accounting Rules & Compliance. Strict Record-Keeping: attorneys must maintain detailed records of deposits, withdrawals and transaction history for each client's trust balance. No Commingling of Funds: mixing client funds with personal or firm accounts is a serious violation of legal ethics."
+  },
+  {
+   "n": 89,
+   "title": "Trust Accounting Rules and Compliance (2)",
+   "text": "Client Access to Records: clients have the right to request an accounting of their trust balance at any time. Legal assistants must get the attorney's approval before sending an accounting. Refund of Unused Funds: any unearned or excess funds must be returned to the client promptly at the end of the case or when the representation ends. (Revised; the original said 'at the conclusion of the case, unless otherwise agreed upon', and had a grammar error in the legal-assistant sentence.)"
+  },
+  {
+   "n": 90,
+   "title": "Trust Balances in Divorce and Family Law Disputes",
+   "text": "Holding Disputed Assets: in contentious divorces, assets (e.g., home sale proceeds) may be placed in a trust account until a fair distribution is determined. Child & Spousal Support Escrow: funds may be held in trust to ensure timely payments while awaiting final court rulings. Attorney Fee Disputes: if there is a disagreement over fees, disputed amounts may remain in trust until the matter is resolved."
+  },
+  {
+   "n": 91,
+   "title": "Importance of Proper Trust Balance Management",
+   "text": "Financial Transparency: clients can track legal expenses accurately. Legal & Ethical Compliance: attorneys follow strict guidelines to protect client funds. Fair Asset Distribution: ensures equitable handling of financial matters in divorce and custody cases. Client Protection: prevents misuse or misallocation of client funds."
+  },
+  {
+   "n": 92,
+   "title": "Thank You!",
+   "text": "Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures beside scales of justice and a gavel."
+  }
+ ],
+ "updates": [
+  {
+   "slides": [
+    16
+   ],
+   "kind": "Slide error",
+   "title": "The state child support agency is DCSS, not 'CSSA'",
+   "text": "California's child support program is run by the Department of Child Support Services (DCSS), created in 1999, through local child support agencies in each county or region. In Los Angeles the local agency is the Child Support Services Department (CSSD). There is no state agency called the 'Child Support Services Agency'.",
+   "sources": [
+    {
+     "label": "LA County CSSD: About us (DCSS and local agencies)",
+     "url": "https://cssd.lacounty.gov/about-us/"
+    },
+    {
+     "label": "CA Child Support Services",
+     "url": "https://childsupport.ca.gov/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    17
+   ],
+   "kind": "Slide error",
+   "title": "Dissolution is not a 'mutual agreement'",
+   "text": "Dissolution is the court case that ends a marriage. One spouse can file and get a divorce without the other spouse's agreement. The grounds are irreconcilable differences that have caused the irremediable breakdown of the marriage, or permanent legal incapacity to make decisions.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Divorce in California",
+     "url": "https://selfhelp.courts.ca.gov/divorce-california"
+    },
+    {
+     "label": "Cal. Family Code 2310 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    17,
+    54
+   ],
+   "kind": "Clarification",
+   "title": "California registered domestic partners have the same rights as spouses",
+   "text": "Under Family Code 297.5, registered domestic partners have the same state-law rights, protections, benefits, responsibilities and duties as spouses, including community property. The slides described domestic partners as not legally married with only limited local rights. Federal law may still treat them differently from married couples (for example, for federal tax filing).",
+   "sources": [
+    {
+     "label": "Cal. Family Code 297.5 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-297-5/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    29,
+    32
+   ],
+   "kind": "Slide error",
+   "title": "Wrong step headings in the process flow",
+   "text": "Step 5 repeated the heading of step 2 ('Case Assessment and Strategy Development') and step 8 repeated the heading of step 4 ('Response from Opposing Party'). Based on their contents and the overview on slide 24, step 5 is Discovery and step 8 is Trial and Judgment.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: What to know about a divorce trial",
+     "url": "https://selfhelp.courts.ca.gov/divorce/trial"
+    },
+    {
+     "label": "California Courts Self-Help: Discovery in family law",
+     "url": "https://selfhelp.courts.ca.gov/discovery-divorce"
+    }
+   ]
+  },
+  {
+   "slides": [
+    35
+   ],
+   "kind": "Outdated",
+   "title": "The Order to Show Cause was replaced by the Request for Order (FL-300)",
+   "text": "Since July 1, 2012, family law requests for orders (custody, visitation, support, property and similar) are made on the Request for Order (form FL-300) under California Rules of Court, rule 5.92. The Request for Order replaced both the Order to Show Cause and the Notice of Motion (FL-301).",
+   "sources": [
+    {
+     "label": "Cal. Rules of Court, rule 5.92",
+     "url": "https://courts.ca.gov/cms/rules/index.cfm?title=five&linkid=rule5_92"
+    },
+    {
+     "label": "California Courts Self-Help: Request for Order",
+     "url": "https://selfhelp.courts.ca.gov/request-order"
+    }
+   ]
+  },
+  {
+   "slides": [
+    38,
+    55
+   ],
+   "kind": "Clarification",
+   "title": "California has no fault-based divorce",
+   "text": "California is a no-fault state. The only grounds for dissolution or legal separation are irreconcilable differences and permanent legal incapacity to make decisions, and the petitioner does not have to prove misconduct. Fault-based grounds exist only in some other states.",
+   "sources": [
+    {
+     "label": "Cal. Family Code 2310 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    },
+    {
+     "label": "Superior Court of Marin County: Divorce and legal separation",
+     "url": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+    }
+   ]
+  },
+  {
+   "slides": [
+    39
+   ],
+   "kind": "Slide error",
+   "title": "Custody types line repeated the divorce grounds",
+   "text": "Under 'Custody Types' the slide repeated 'Fault-based vs. no-fault divorce'. The custody types are legal custody (who makes major decisions about health, education and welfare) and physical custody (where the child lives), and each can be joint or sole.",
+   "sources": [
+    {
+     "label": "California Courts Self-Help: Child custody",
+     "url": "https://selfhelp.courts.ca.gov/child-custody"
+    }
+   ]
+  },
+  {
+   "slides": [
+    58
+   ],
+   "kind": "Slide error",
+   "title": "Hiding an existing marriage makes a marriage void, not voidable for fraud",
+   "text": "If one spouse was still married to someone else, the later marriage is void as bigamous under Family Code 2201, not voidable for fraud. Fraud is a separate ground under Family Code 2210(d), which applies when a spouse's consent to the marriage was obtained by fraud. The slide's example was replaced with a general one.",
+   "sources": [
+    {
+     "label": "Cal. Family Code 2201 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2201/"
+    },
+    {
+     "label": "Cal. Family Code 2210 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2210/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    67
+   ],
+   "kind": "Slide error",
+   "title": "Domestic violence does not change property division or speed up divorce",
+   "text": "California divides community property equally (Family Code 2550) and no divorce becomes final until six months after service or appearance (Family Code 2339). Domestic violence can matter for support and fees: under Family Code 4325, a domestic violence conviction creates a rebuttable presumption against awarding spousal support to the abusive spouse and affects how attorney fees are paid.",
+   "sources": [
+    {
+     "label": "Cal. Family Code 2550 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2550/"
+    },
+    {
+     "label": "Cal. Family Code 2339 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-2339/"
+    },
+    {
+     "label": "Cal. Family Code 4325 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-4325/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    68
+   ],
+   "kind": "Slide error",
+   "title": "California has no preference for joint custody",
+   "text": "Family Code 3040(e) says the law establishes neither a preference nor a presumption for or against joint legal custody; the court decides based on the child's best interest. Separately, Family Code 3044 creates a rebuttable presumption against sole or joint custody to a parent found to have committed domestic violence in the previous five years.",
+   "sources": [
+    {
+     "label": "Cal. Family Code 3040 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-3040/"
+    },
+    {
+     "label": "Cal. Family Code 3044 (FindLaw)",
+     "url": "https://codes.findlaw.com/ca/family-code/fam-sect-3044/"
+    }
+   ]
+  },
+  {
+   "slides": [
+    76
+   ],
+   "kind": "Slide error",
+   "title": "Only a true retainer can be non-refundable",
+   "text": "Under California Rule of Professional Conduct 1.5(d), a fee may be called 'earned on receipt' or 'non-refundable' only if it is a true retainer (paid only to secure the lawyer's availability, not for services) and the client agrees in writing. Advance fees for services must be refunded to the extent unearned (rule 1.16(e)(2)). Flat fees for specified services are allowed under rule 1.5(e).",
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.5 (Fees for Legal Services)",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+    }
+   ]
+  },
+  {
+   "slides": [
+    84
+   ],
+   "kind": "Slide error",
+   "title": "Typo: 'repaid' retainers",
+   "text": "The slide said trust balances are 'typically repaid retainers'. It should read 'prepaid retainers'.",
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.5 (advance fees and flat fees)",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+    }
+   ]
+  },
+  {
+   "slides": [
+    89
+   ],
+   "kind": "Clarification",
+   "title": "Unearned funds must be refunded promptly",
+   "text": "Under California Rule of Professional Conduct 1.16(e)(2), when representation ends the lawyer must promptly refund any part of a fee or expense paid in advance that has not been earned or incurred (except a true retainer). The slide's 'unless otherwise agreed upon' was removed, and its grammar was corrected ('Legal Assistants is responsible').",
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.16 (Declining or Terminating Representation)",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
+    }
+   ]
+  }
+ ],
+ "practiceLab": {
+  "title": "Practice Lab: The Castellanos File",
+  "role": "Family law legal assistant at Whitmore Family Law Group",
+  "caseFile": {
+   "client": "Ana Castellanos (petitioner), married to Marco Castellanos, with children Lucia (9) and Diego (6)",
+   "matter": "Petition for dissolution of marriage with requests for temporary custody, support and a domestic violence restraining order, Los Angeles County Superior Court",
+   "summary": "Ana Castellanos, a City of Pasadena budget analyst, married Marco Castellanos in 2014. They own a home in Pasadena bought in 2016 and have two children, Lucia (9) and Diego (6). On November 22, 2026, after an argument, Marco shoved Ana; police responded and an officer obtained an Emergency Protective Order. Ana retained Whitmore Family Law Group on November 24, 2026 under an evergreen retainer. Marco has hired Ito & Park LLP. Atty. Elena Whitmore (she/her) is the supervising attorney. Today is December 3, 2026. Your job is to run the intake steps, organize the file, prepare filings for attorney review, track the protective orders and keep the trust ledger. You do not give Ana legal advice; every judgment call goes to Atty. Whitmore."
+  },
+  "activities": [
+   {
+    "id": "d1a1",
+    "title": "Intake, Conflict Check and Engagement",
+    "minutes": 10,
+    "slideRefs": [
+     15,
+     25,
+     63,
+     75,
+     76
+    ],
+    "brief": "Ana called the firm on November 23. Before Atty. Whitmore takes the case, the firm must clear conflicts and get a signed engagement agreement. Read the intake notes and the attorney's email, then work through the intake steps. You are processing the intake, not deciding whether the firm can take the case.",
+    "exhibits": [
+     {
+      "label": "Exhibit 1 - Intake notes",
+      "content": "WHITMORE FAMILY LAW GROUP - INTAKE NOTES\nTaken by: Legal Assistant   Date: 11/23/2026\n\nCaller: Ana Castellanos, (626) 555-0148, Pasadena, CA\nSpouse: Marco Castellanos (married 06/14/2014)\nChildren: Lucia (age 9), Diego (age 6)\nOpposing counsel (per Ana): Kenji Ito, Ito & Park LLP\n\nReason for call: wants a divorce; needs custody and support orders now. Incident on 11/22/2026 - Marco shoved her; Pasadena PD responded; officer obtained an Emergency Protective Order.\n\nNotes:\n- Ana's sister Rosa referred her.\n- Ana asks whether the $7,500 retainer is 'non-refundable like my friend's lawyer said'.\n- Conflict check: Marco's employer, Halvorsen Logistics, appears in our system as a 2023 corporate client of Atty. Whitmore (contract review)."
+     },
+     {
+      "label": "Exhibit 2 - Email from Atty. Whitmore",
+      "content": "From: Elena Whitmore\nTo: Legal Assistant\nDate: 11/23/2026\nRe: Castellanos intake\n\nPlease run the full conflict check before I meet Ana tomorrow. Send me anything that hits. If it clears, prepare our standard evergreen engagement agreement: $7,500 initial deposit to trust, replenish to $7,500 whenever the balance drops below $2,000, my rate $450/hour. Do not discuss fee refunds with her yourself; I will go over the agreement with her."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the intake steps for Ana's matter in the order the training's process flow follows.",
+      "items": [
+       "Take Ana's call and record the basic intake facts",
+       "Run the conflict check on every party and related name and get it cleared",
+       "Ana signs the engagement agreement",
+       "Deposit the $7,500 retainer into the client trust account",
+       "Begin document collection for the case assessment"
+      ],
+      "explanation": "Step 1 of the process flow is initial contact and intake, which includes the conflict check and the engagement agreement; Atty. Whitmore asked for the conflict check before she meets Ana. Once the agreement is signed, the retainer goes into trust, and step 2 (case assessment) begins with document collection.",
+      "slideRef": 25
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL names you should run through the firm's conflict check for this matter.",
+      "options": [
+       "Ana Castellanos",
+       "Marco Castellanos",
+       "Ito & Park LLP and Kenji Ito (opposing counsel)",
+       "Halvorsen Logistics (Marco's employer)",
+       "The Los Angeles County Superior Court"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "A conflict check covers the client, the opposing party, opposing counsel and related entities that could create a conflict, such as an employer the firm has represented. The court is not a party. Representing interests on both sides of a dispute is prohibited, so every hit goes to the attorney.",
+      "slideRef": 63
+     },
+     {
+      "type": "mc",
+      "prompt": "The conflict check shows Halvorsen Logistics, Marco's employer, was Atty. Whitmore's client in 2023. What do you do?",
+      "options": [
+       "Ignore it, because Halvorsen is not a party to the divorce",
+       "Tell Ana the firm cannot take her case",
+       "Send the hit to Atty. Whitmore with the details and let her decide before the engagement goes forward",
+       "Call Halvorsen Logistics to ask whether it objects"
+      ],
+      "answer": 2,
+      "explanation": "Attorneys must avoid conflicts of interest and personal or financial interests that could compromise their judgment. Whether a hit is a real conflict is a legal judgment for the attorney. The legal assistant reports it and does not contact third parties or tell the client the outcome.",
+      "slideRef": 63
+     },
+     {
+      "type": "mc",
+      "prompt": "Ana asks you whether her $7,500 retainer is 'non-refundable'. Which response fits your role and the training?",
+      "options": [
+       "Yes, retainers are always earned on receipt",
+       "Explain that the deposit is held in trust and drawn down as work is done, and that Atty. Whitmore will go over refunds and the agreement with her",
+       "No, every retainer must be refunded in full whatever happens",
+       "Tell her to ask her friend's lawyer"
+      ],
+      "answer": 1,
+      "explanation": "A retainer is usually deposited in a trust account and drawn upon as work is performed. In California only a true retainer may be non-refundable, with written agreement. The attorney asked to handle fee questions herself, so you describe the deposit factually and route the question to her.",
+      "slideRef": 76
+     }
+    ]
+   },
+   {
+    "id": "d1a2",
+    "title": "Classifying the Matter and Building the Terms Sheet",
+    "minutes": 10,
+    "slideRefs": [
+     17,
+     21,
+     22,
+     38,
+     56,
+     59
+    ],
+    "brief": "Atty. Whitmore met Ana and is taking the case. She wants a one-page matter summary that uses the correct terms: who is who, the grounds for the petition, and the assets that need special handling. Read the email and Ana's asset list. You are organizing facts and terms; the attorney decides what goes in the petition.",
+    "exhibits": [
+     {
+      "label": "Exhibit 3 - Email from Atty. Whitmore",
+      "content": "From: Elena Whitmore\nTo: Legal Assistant\nDate: 11/25/2026\nRe: Castellanos - matter summary\n\nWe are filing a Petition for Dissolution for Ana. Please draft the matter summary with the correct party labels and grounds, and list the retirement assets so I can plan the division orders. Ana keeps saying she wants the petition to say Marco 'cheated' and 'is violent'. Note her request, but do not promise her anything."
+     },
+     {
+      "label": "Exhibit 4 - Ana's asset list (client worksheet)",
+      "content": "ASSET LIST - ANA CASTELLANOS (prepared by client 11/25/2026)\n1. Family home, Pasadena - bought 2016, title: Ana and Marco\n2. Joint checking - Chase - approx. $14,200\n3. Marco's 401(k) - Halvorsen Logistics plan - approx. $96,000 (contributions since 2015)\n4. Ana's CalPERS pension - City of Pasadena (member since 2013)\n5. 2019 Honda Pilot - both names\n6. Credit card debt - approx. $6,300 (used for household)"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "In the dissolution case Ana is filing, what is Marco's role?",
+      "options": [
+       "Petitioner",
+       "Plaintiff",
+       "Guardian ad litem",
+       "Respondent"
+      ],
+      "answer": 3,
+      "explanation": "The petitioner is the person who initiates the case (Ana). The respondent is the person who responds to the petitioner (Marco).",
+      "slideRef": 22
+     },
+     {
+      "type": "mc",
+      "prompt": "Ana wants the petition to say Marco cheated and is violent. Which grounds can a California petition for dissolution state?",
+      "options": [
+       "Adultery or cruelty",
+       "Irreconcilable differences, or permanent legal incapacity to make decisions",
+       "Abandonment for one year",
+       "Any fault the petitioner can prove"
+      ],
+      "answer": 1,
+      "explanation": "California grants divorce only on no-fault grounds: irreconcilable differences that have caused the irremediable breakdown of the marriage, or permanent legal incapacity. Record Ana's request for Atty. Whitmore; the violence is handled through the restraining order and custody requests, which the attorney will decide on.",
+      "slideRef": 56
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL items on Ana's list that are retirement benefits the attorney may need a special order (such as a QDRO) or a PERS-specific order to divide.",
+      "options": [
+       "Marco's 401(k)",
+       "Ana's CalPERS pension",
+       "The joint Chase checking account",
+       "The 2019 Honda Pilot",
+       "The household credit card debt"
+      ],
+      "answer": [
+       0,
+       1
+      ],
+      "explanation": "A QDRO instructs a retirement plan's administrators how to pay a former spouse's share of benefits, as with a 401(k). PERS is the public employees' defined benefit plan, and CalPERS benefits are divided under their own rules. Bank accounts, cars and debts are divided in the judgment without a plan order.",
+      "slideRef": 22
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Whitmore asks how California will treat the community property on Ana's list. Which statement matches the training?",
+      "options": [
+       "It is divided equally, regardless of who earned more during the marriage",
+       "The court divides it based on fault",
+       "The higher earner keeps a larger share",
+       "It is divided in whatever way the court thinks fair, not necessarily equally"
+      ],
+      "answer": 0,
+      "explanation": "California is a community property state and divides marital property equally, regardless of who earned more or less. 'Fair but not necessarily equal' describes equitable distribution states.",
+      "slideRef": 59
+     }
+    ]
+   },
+   {
+    "id": "d1a3",
+    "title": "Starting the Case: Filing, Service and Immediate Orders",
+    "minutes": 10,
+    "slideRefs": [
+     21,
+     22,
+     27,
+     28,
+     35
+    ],
+    "brief": "Atty. Whitmore has approved the petition. She also wants temporary custody, visitation and child support orders before the Emergency Protective Order runs out. Read her task list and the service note, then put the case initiation steps in order and choose the right documents. You prepare and track; the attorney signs and decides.",
+    "exhibits": [
+     {
+      "label": "Exhibit 5 - Task list from Atty. Whitmore",
+      "content": "CASTELLANOS - CASE INITIATION (12/01/2026)\n1. Finalize Petition (FL-100) and Summons (FL-110). Children are involved, so include the UCCJEA declaration (FL-105).\n2. File with LA Superior Court (Pasadena courthouse).\n3. Personal service on Marco by our registered process server - Ana must NOT serve him herself.\n4. Prepare a Request for Order for temporary custody, visitation and child support; I will decide whether to ask for a DVRO at the same time.\n5. Calendar the 30-day response deadline from the date of service."
+     },
+     {
+      "label": "Exhibit 6 - Process server note",
+      "content": "SERVICE NOTE - Valley Legal Process\nServed: Marco Castellanos\nDate/time: 12/02/2026, 6:40 p.m.\nPlace: 1180 E. Orange Grove Blvd, Pasadena\nDocuments: Summons, Petition, UCCJEA declaration, blank Response\nProof of Service of Summons signed and returned to the firm 12/03/2026."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Put the case initiation and response steps for Ana's petition in order.",
+      "items": [
+       "Prepare the petition, summons and UCCJEA declaration for attorney review",
+       "File the papers with the Superior Court",
+       "Have the process server personally serve Marco",
+       "File the proof of service with the court",
+       "Calendar Marco's response deadline and watch for his response"
+      ],
+      "explanation": "Case initiation is filing the case and then service of process. Proof of service proves the other party was formally served. Step 4 of the flow is the response from the opposing party; if none is filed, the case can proceed by default.",
+      "slideRef": 27
+     },
+     {
+      "type": "mc",
+      "prompt": "Which form does the firm use to ask the court for temporary custody, visitation and child support orders now?",
+      "options": [
+       "Order to Show Cause",
+       "Request for Order (FL-300)",
+       "Notice of Motion (FL-301)",
+       "Summons (FL-110)"
+      ],
+      "answer": 1,
+      "explanation": "Immediate orders such as custody, visitation, support and property orders are requested on the Request for Order (FL-300). It replaced the Order to Show Cause and the Notice of Motion in 2012.",
+      "slideRef": 35
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL documents that belong in the initial filing package for Ana's petition.",
+      "options": [
+       "Petition (FL-100)",
+       "Summons (FL-110)",
+       "UCCJEA declaration (FL-105), because there are minor children",
+       "Final judgment",
+       "Case Status Questionnaire"
+      ],
+      "answer": [
+       0,
+       1,
+       2
+      ],
+      "explanation": "The case starts with the petition and summons; when there are children, the UCCJEA declaration is filed too. The judgment comes at the end, and the case status questionnaire is filed later, before a status conference.",
+      "slideRef": 35
+     },
+     {
+      "type": "mc",
+      "prompt": "If Marco does not file a response by the deadline, which route does the flow chart show?",
+      "options": [
+       "The case is dismissed",
+       "The court schedules a trial automatically",
+       "The default process: documents are filed for a default judgment",
+       "Ana must serve him again"
+      ],
+      "answer": 2,
+      "explanation": "If the defendant (respondent) does not answer, the petitioner may finish the case by asking the court to enter a default. The flow chart routes 'Response filed? No' to the default process and filing documents for default judgment.",
+      "slideRef": 28
+     }
+    ]
+   },
+   {
+    "id": "d1a4",
+    "title": "Custody, Domestic Violence and Protective Orders",
+    "minutes": 10,
+    "slideRefs": [
+     13,
+     65,
+     66,
+     67,
+     68,
+     69
+    ],
+    "brief": "Ana is worried about the children and about the Emergency Protective Order expiring. Atty. Whitmore wants a tracking note on the protective orders and a list of Ana's custody requests sorted into legal and physical custody. Read the order notice and Ana's email. Do not predict outcomes for Ana.",
+    "exhibits": [
+     {
+      "label": "Exhibit 7 - Emergency Protective Order (summary)",
+      "content": "EMERGENCY PROTECTIVE ORDER (EPO-001) - SUMMARY\nProtected person: Ana Castellanos; children Lucia and Diego\nRestrained person: Marco Castellanos\nRequested by: Officer D. Nguyen, Pasadena Police Department\nIssued: 11/22/2026, 11:15 p.m.\nExpires: 11/29/2026 at close of business\nOrders: no contact; stay 100 yards away; move out of 1180 E. Orange Grove Blvd.\nNote: protected person may ask the court for a temporary restraining order before expiration."
+     },
+     {
+      "label": "Exhibit 8 - Email from Ana",
+      "content": "From: Ana Castellanos\nTo: Legal Assistant\nDate: 12/03/2026\nRe: kids\n\nThanks for your help. Things I want: (1) the kids live with me during the week, (2) I choose their school, since Marco wants to move Lucia, (3) I make medical decisions, including Lucia's therapy, (4) the kids stay in Catholic school and church, (5) Marco sees them on weekends. Since he hurt me, does this mean I get the house and more of the money? Please tell me yes."
+     }
+    ],
+    "tasks": [
+     {
+      "type": "order",
+      "prompt": "Order the protective orders from the first one issued to the longest-lasting.",
+      "items": [
+       "Emergency order: issued immediately in an urgent situation",
+       "Temporary order: lasts until a court hearing",
+       "Full court hearing on the request",
+       "Permanent order: issued after the full hearing and may last years"
+      ],
+      "explanation": "Emergency orders are issued immediately in urgent situations, temporary orders last until a court hearing, and permanent orders are issued after a full hearing and may last years. Violations can lead to criminal charges, fines or jail.",
+      "slideRef": 65
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL of Ana's requests that are legal custody issues.",
+      "options": [
+       "(1) The children live with her during the week",
+       "(2) She chooses their school",
+       "(3) She makes medical decisions, including therapy",
+       "(4) Religious upbringing in Catholic school and church",
+       "(5) Marco sees them on weekends"
+      ],
+      "answer": [
+       1,
+       2,
+       3
+      ],
+      "explanation": "Legal custody governs decision-making about the child's education, healthcare and religious upbringing. Where the children live and the weekend schedule are physical custody and visitation.",
+      "slideRef": 68
+     },
+     {
+      "type": "mc",
+      "prompt": "Ana asks whether Marco's violence means she gets the house and more of the money. How do you respond?",
+      "options": [
+       "Tell her yes, the victim always receives a larger share",
+       "Tell her the violence will speed up the divorce",
+       "Explain you cannot give legal advice or predict outcomes, and pass her question to Atty. Whitmore with the facts",
+       "Tell her to ask the police officer"
+      ],
+      "answer": 2,
+      "explanation": "The legal assistant never gives legal advice. California still divides community property equally and the six-month waiting period still applies, though domestic violence can affect spousal support and fees. These are questions for the attorney.",
+      "slideRef": 67
+     },
+     {
+      "type": "mc",
+      "prompt": "Atty. Whitmore asks which factor from the training courts use to evaluate the child's best interest. Which one is it?",
+      "options": [
+       "Which parent earns more",
+       "Which parent filed first",
+       "Which parent the other side's lawyer prefers",
+       "The stability of each parent's home"
+      ],
+      "answer": 3,
+      "explanation": "Courts evaluate the stability of each parent's home, parent-child emotional bonds, and each parent's ability to provide for the child's physical and emotional needs. Filing first and income alone are not best-interest factors.",
+      "slideRef": 69
+     }
+    ]
+   },
+   {
+    "id": "d1a5",
+    "title": "Managing the Evergreen Retainer and Trust Ledger",
+    "minutes": 10,
+    "slideRefs": [
+     81,
+     82,
+     85,
+     88,
+     89
+    ],
+    "brief": "Ana's trust ledger needs review, and she has asked for an accounting. Read the ledger and her email. Work out the balance, apply the evergreen terms from the engagement agreement (replenish to $7,500 whenever the balance drops below $2,000), and handle her requests correctly. Atty. Whitmore approves anything sent to the client.",
+    "exhibits": [
+     {
+      "label": "Exhibit 9 - Client trust ledger (Castellanos)",
+      "content": "WHITMORE FAMILY LAW GROUP - CLIENT TRUST LEDGER\nClient: Ana Castellanos   Matter: Dissolution\n\n11/24/2026  Deposit - initial retainer          +7,500.00\n11/30/2026  Fees - 3.5 hrs @ $450 (EW)          -1,575.00\n12/01/2026  Cost - petition filing fee           -435.00\n12/02/2026  Fees - 8.0 hrs @ $450 (EW), RFO prep -3,600.00\n\nEvergreen terms: replenish to $7,500 when balance < $2,000"
+     },
+     {
+      "label": "Exhibit 10 - Email from Ana",
+      "content": "From: Ana Castellanos\nTo: Legal Assistant\nDate: 12/03/2026\nRe: my account\n\nCan you send me a statement of what is left in my retainer? Also, if I need to add money, can I just Zelle it to the firm's regular business account? That is easier for me. And if we settle early, I get the rest back, right?"
+     }
+    ],
+    "tasks": [
+     {
+      "type": "mc",
+      "prompt": "What is Ana's trust balance after the 12/02/2026 entry?",
+      "options": [
+       "$5,490.00",
+       "$1,890.00",
+       "$3,900.00",
+       "$2,325.00"
+      ],
+      "answer": 1,
+      "explanation": "$7,500 - $1,575 - $435 - $3,600 = $1,890. Fees are deducted from the retainer as services are provided, including time entries and expenses.",
+      "slideRef": 82
+     },
+     {
+      "type": "mc",
+      "prompt": "Under the evergreen terms, what happens now?",
+      "options": [
+       "Nothing until the balance reaches zero",
+       "Ana must sign a new engagement agreement",
+       "The firm stops work until the case ends",
+       "The balance is below the $2,000 threshold, so Ana must replenish $5,610 to bring it back to $7,500"
+      ],
+      "answer": 3,
+      "explanation": "With an evergreen retainer, when the balance falls below a set threshold the client must replenish it to maintain representation. $7,500 - $1,890 = $5,610. The cycle continues without the need for new agreements.",
+      "slideRef": 82
+     },
+     {
+      "type": "order",
+      "prompt": "Put the steps for answering Ana's accounting request in order.",
+      "items": [
+       "Pull Ana's client trust ledger",
+       "Check each entry against the time records and the filing fee receipt",
+       "Draft the accounting statement showing deposits, withdrawals and the balance",
+       "Send the draft to Atty. Whitmore for approval",
+       "Send the approved accounting to Ana"
+      ],
+      "explanation": "Attorneys must keep detailed records of deposits, withdrawals and transaction history for each client. Clients may request an accounting at any time, and legal assistants must get the attorney's approval before sending it.",
+      "slideRef": 89
+     },
+     {
+      "type": "multi",
+      "prompt": "Select ALL correct statements about Ana's questions on paying into the business account and getting money back.",
+      "options": [
+       "Her replenishment is an advance fee, so it belongs in the client trust account, not the operating account",
+       "Putting client advance funds into the firm's operating account would be commingling",
+       "You should give Ana the trust account deposit instructions the firm uses and flag her question to Atty. Whitmore",
+       "Unearned funds must be refunded promptly when the representation ends",
+       "Any money left over belongs to the firm once it is deposited"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "explanation": "Funds in trust remain the client's property until earned, and trust balances must never be commingled with operating funds. Unearned or excess funds must be returned to the client promptly at the end of the case. The attorney confirms anything about refunds with the client.",
+      "slideRef": 85
+     }
+    ]
+   }
+  ]
+ },
+ "knowledgeCheck": [
+  {
+   "q": "A new client asks which kinds of matters family law covers. Which list best matches the training?",
+   "options": [
+    "Only divorce and alimony",
+    "Custody, prenuptial agreements, adoption and foster care, among other family matters",
+    "Criminal trials and probate of estates only",
+    "Business contracts between relatives"
+   ],
+   "answer": 1,
+   "explanation": "Family law covers legal matters involving familial relationships, including custody, prenuptial agreements, adoption and foster care.",
+   "slideRef": 4
+  },
+  {
+   "q": "Which arrangement gives legal responsibility for a child without terminating the birth parents' rights?",
+   "options": [
+    "Adoption",
+    "Paternity",
+    "Emancipation",
+    "Guardianship"
+   ],
+   "answer": 3,
+   "explanation": "Adoption grants full parental rights to non-biological parents, while guardianship assigns legal responsibility without terminating the birth parents' rights.",
+   "slideRef": 11
+  },
+  {
+   "q": "A caller wants to know what a pre-nuptial agreement is. Which description is correct?",
+   "options": [
+    "A legal contract made before marriage that defines financial arrangements and asset division if the couple divorces or separates",
+    "A court order dividing property after divorce",
+    "An agreement made after marriage about child custody only",
+    "A protective order issued before a wedding"
+   ],
+   "answer": 0,
+   "explanation": "Pre-nuptial and post-nuptial agreements are legal contracts defining financial arrangements and asset division in case of divorce or separation, made before or after marriage respectively.",
+   "slideRef": 14
+  },
+  {
+   "q": "You are updating the firm's glossary. Which state agency, working through local agencies, collects and enforces child support in California?",
+   "options": [
+    "The Child Support Services Agency (CSSA)",
+    "The Family Court Services office",
+    "The Department of Child Support Services (DCSS)",
+    "The Franchise Tax Board"
+   ],
+   "answer": 2,
+   "explanation": "California's Department of Child Support Services (DCSS) runs the program through local child support agencies. The slide's 'CSSA' was corrected.",
+   "slideRef": 16
+  },
+  {
+   "q": "Opposing counsel files papers asking the judge for an order without waiting for your client's response. What is this kind of request called?",
+   "options": [
+    "Ex parte",
+    "Stipulation",
+    "Default",
+    "Subpoena"
+   ],
+   "answer": 0,
+   "explanation": "Ex parte means the commissioner or judge hears from one side only; it refers to requests for orders that can be granted without waiting for a response from the other side.",
+   "slideRef": 17
+  },
+  {
+   "q": "A client says her husband refuses to agree to a divorce. Which statement about dissolution in California is correct?",
+   "options": [
+    "Dissolution requires both spouses to agree",
+    "She must prove fault before filing",
+    "Either spouse can file; both do not have to agree",
+    "She must first obtain a legal separation"
+   ],
+   "answer": 2,
+   "explanation": "Dissolution is the legal term for divorce. Either spouse can file, and both spouses do not have to agree. The slide's 'mutual agreement' definition was corrected.",
+   "slideRef": 17
+  },
+  {
+   "q": "Which document instructs a 401(k) plan's administrators how to pay a former spouse's share of benefits?",
+   "options": [
+    "Proof of Service",
+    "Scheduling Order",
+    "Power of Attorney",
+    "QDRO"
+   ],
+   "answer": 3,
+   "explanation": "A Qualified Domestic Relations Order (QDRO) instructs retirement plan administrators how to pay the former spouse's share of benefits from the plan.",
+   "slideRef": 22
+  },
+  {
+   "q": "A client tells you her signed letter should be enough evidence for the judge. Under the training, when can a party's statements be considered as evidence?",
+   "options": [
+    "Whenever they are in writing",
+    "Only if made under oath",
+    "Only if the other side agrees",
+    "Only if they are notarized"
+   ],
+   "answer": 1,
+   "explanation": "Your statements can only be evidence and considered by the court if made under oath.",
+   "slideRef": 22
+  },
+  {
+   "q": "In the ten-step process flow, which step comes immediately after Case Initiation (filing and service of process)?",
+   "options": [
+    "Discovery",
+    "Negotiation and ADR",
+    "Response from the opposing party",
+    "Pre-trial preparation"
+   ],
+   "answer": 2,
+   "explanation": "After case initiation comes the response from the opposing party: an answer or counterclaim, or a default judgment if none is filed.",
+   "slideRef": 28
+  },
+  {
+   "q": "Which activities belong to the Discovery step of the process flow?",
+   "options": [
+    "Information exchange, depositions and expert consultation",
+    "Order finalization and appeals",
+    "Final review and client follow-up",
+    "Conflict check and engagement agreement"
+   ],
+   "answer": 0,
+   "explanation": "Step 5, Discovery, covers information exchange, depositions and expert consultation. The slide's repeated heading was corrected.",
+   "slideRef": 29
+  },
+  {
+   "q": "Your client needs temporary child custody and support orders while her divorce is pending. Which form does the attorney use to ask the court?",
+   "options": [
+    "Order to Show Cause",
+    "Request for Order (FL-300)",
+    "Notice of Motion (FL-301)",
+    "Judgment (FL-180)"
+   ],
+   "answer": 1,
+   "explanation": "Since July 1, 2012, family law requests for orders are made on the Request for Order (FL-300), which replaced the Order to Show Cause and the Notice of Motion.",
+   "slideRef": 35
+  },
+  {
+   "q": "Which of these is one of the four key principles of family law listed in the training?",
+   "options": [
+    "Speed of resolution",
+    "Lowest cost",
+    "Majority rule",
+    "Best interests of the child"
+   ],
+   "answer": 3,
+   "explanation": "The key principles are best interests of the child, equity and fairness, autonomy and privacy, and state intervention.",
+   "slideRef": 36
+  },
+  {
+   "q": "Which statement about the legal framework of family law is correct?",
+   "options": [
+    "Family law is primarily governed by state statutes and case law, so it varies across jurisdictions",
+    "Family law is entirely federal",
+    "Only the Hague Convention governs custody",
+    "Juries decide most family law cases"
+   ],
+   "answer": 0,
+   "explanation": "Family law is primarily governed by state statutes and case law, leading to variations across jurisdictions. Federal laws intersect in areas like support enforcement and international custody.",
+   "slideRef": 43
+  },
+  {
+   "q": "A client's first marriage was never ended, and she later married again. How does California treat the second marriage?",
+   "options": [
+    "Valid until either spouse files for annulment",
+    "Voidable for fraud",
+    "Void as bigamous",
+    "Valid once five years have passed"
+   ],
+   "answer": 2,
+   "explanation": "A marriage contracted while a prior spouse is living and the prior marriage is in force is void (Family Code 2201), apart from narrow exceptions. Fraud is a separate ground for a voidable marriage.",
+   "slideRef": 58
+  },
+  {
+   "q": "A prospective client asks whether she can get a divorce on the ground that her husband committed adultery. What grounds does California allow?",
+   "options": [
+    "Adultery, cruelty or abandonment",
+    "Any misconduct proven at trial",
+    "Fault grounds only for marriages over ten years",
+    "Irreconcilable differences, or permanent legal incapacity; there are no fault grounds"
+   ],
+   "answer": 3,
+   "explanation": "California is a no-fault state. Its grounds are irreconcilable differences that have caused the irremediable breakdown of the marriage, and permanent legal incapacity to make decisions.",
+   "slideRef": 56
+  },
+  {
+   "q": "Which type of spousal support is paid while the divorce case is pending?",
+   "options": [
+    "Temporary",
+    "Rehabilitative",
+    "Permanent",
+    "Lump-sum settlement"
+   ],
+   "answer": 0,
+   "explanation": "Temporary alimony is paid during divorce proceedings to maintain financial stability for the lower-earning spouse.",
+   "slideRef": 61
+  },
+  {
+   "q": "A protective order was issued after a full hearing and will last for years. What type of order is it?",
+   "options": [
+    "Emergency order",
+    "Temporary order",
+    "Permanent order",
+    "Ex parte order"
+   ],
+   "answer": 2,
+   "explanation": "Emergency orders are issued immediately, temporary orders last until a court hearing, and permanent orders are issued after a full hearing and may last years.",
+   "slideRef": 65
+  },
+  {
+   "q": "A father insists that California law requires joint custody unless he is unfit. What does California law actually say?",
+   "options": [
+    "Joint custody is required in every case",
+    "Mothers receive a presumption of sole custody",
+    "There is no preference for or against joint custody; the court decides by the child's best interest",
+    "The child chooses at age 10"
+   ],
+   "answer": 2,
+   "explanation": "Family Code 3040 establishes neither a preference nor a presumption for or against joint legal custody. The court decides based on the child's best interest.",
+   "slideRef": 68
+  },
+  {
+   "q": "A client's engagement agreement calls her $5,000 deposit 'non-refundable', but it pays for legal services. Under California rules, when can a fee be non-refundable?",
+   "options": [
+    "Always, if the agreement says so",
+    "Never",
+    "Only for flat fees over $10,000",
+    "Only if it is a true retainer paid to secure the attorney's availability and the client agrees in writing"
+   ],
+   "answer": 3,
+   "explanation": "Under rule 1.5(d), a fee may be non-refundable only if it is a true retainer, paid solely to secure the lawyer's availability, and the client agrees in writing. Unearned advance fees must be refunded.",
+   "slideRef": 76
+  },
+  {
+   "q": "A client calls asking for a statement of her trust balance. What should the legal assistant do?",
+   "options": [
+    "Prepare the accounting and get the attorney's approval before sending it",
+    "Refuse, because clients may only see balances at the end of the case",
+    "Send the raw bank statement for the pooled trust account",
+    "Tell her to call the bank"
+   ],
+   "answer": 0,
+   "explanation": "Clients have the right to request an accounting of their trust balance at any time, and legal assistants must get the attorney's approval before sending it.",
+   "slideRef": 89
+  }
+ ],
+ "takeaways": [
+  {
+   "prompt": "Ana Castellanos asks you to confirm that, because Marco shoved her, she will get the house and more of the community property and her divorce will be finished sooner. Explain how you respond to Ana and what you send to Atty. Whitmore, using the correct California rules from the training.",
+   "modelAnswer": "I would tell Ana kindly that I cannot give legal advice or predict the outcome, and that I will pass her question to Atty. Whitmore, who will discuss it with her. I would not confirm anything. I would then send the attorney a note with the facts: the November 22, 2026 incident, the police response and the Emergency Protective Order, and Ana's questions about the house, property and timing. I would note the general rules from the training so the attorney can respond: California still divides community property equally, the six-month waiting period still applies, and domestic violence can affect spousal support and attorney fees. I would ask how she wants to answer Ana and whether to prepare a restraining order request.",
+   "rubric": [
+    "Declines to give legal advice or predict outcomes and routes the question to the attorney",
+    "States that domestic violence does not change the equal division of community property or the six-month waiting period",
+    "Notes that domestic violence can affect spousal support and/or attorney fees, or custody, as a matter for the attorney",
+    "Includes the relevant facts for the attorney (incident date, police response, Emergency Protective Order, Ana's specific questions)"
+   ],
+   "slideRef": 67
+  },
+  {
+   "prompt": "Explain how an evergreen retainer works, using Ana's trust ledger (initial deposit $7,500, threshold $2,000, current balance $1,890), and describe two trust accounting rules a legal assistant must follow when handling her funds.",
+   "modelAnswer": "With an evergreen retainer the client makes an initial deposit that is held in the firm's client trust account. As work is done, the attorney's fees and costs are deducted from the balance. When the balance falls below a set threshold, the client must replenish it so representation continues without new agreements, and any unused balance is refunded at the end. Ana deposited $7,500; after $1,575 and $3,600 in fees and a $435 filing fee her balance is $1,890, below the $2,000 threshold, so she must replenish $5,610 to return to $7,500. Two rules: her funds must go into the trust account and never be commingled with the firm's operating or personal funds, and the legal assistant must keep detailed records and get the attorney's approval before sending Ana an accounting. Unearned funds must also be refunded promptly when the representation ends.",
+   "rubric": [
+    "Describes the evergreen cycle: deposit held in trust, fees deducted, replenishment when below the threshold",
+    "Applies it to Ana: balance of $1,890 is below $2,000, so she replenishes $5,610 to reach $7,500",
+    "States at least one trust rule correctly (no commingling; funds stay client property until earned; detailed per-client records)",
+    "States a second rule correctly (attorney approval before sending an accounting; prompt refund of unearned funds)"
+   ],
+   "slideRef": 82
+  }
+ ]
+}

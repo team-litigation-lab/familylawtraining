@@ -1,0 +1,782 @@
+{
+ "title": "Family Law Training · Day 5",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   7,
+   "Ethical Dilemmas in Family Law Practice"
+  ],
+  [
+   8,
+   13,
+   "Family Law in a Changing Society"
+  ],
+  [
+   14,
+   19,
+   "Technology, Divorce Trends and Domestic Violence"
+  ],
+  [
+   20,
+   23,
+   "Cultural and Economic Factors"
+  ],
+  [
+   24,
+   28,
+   "The Role of a Legal Assistant: Client Work"
+  ],
+  [
+   29,
+   33,
+   "The Role of a Legal Assistant: Case Management and Skills"
+  ],
+  [
+   34,
+   40,
+   "The Role of a Paralegal: Research, Discovery and Court Support"
+  ],
+  [
+   41,
+   48,
+   "The Role of a Paralegal: Sensitive Matters and Support"
+  ],
+  [
+   49,
+   57,
+   "Key Responsibilities and Skills of a Paralegal"
+  ],
+  [
+   58,
+   72,
+   "Common Documents: Pleadings, Orders and Summons"
+  ],
+  [
+   73,
+   89,
+   "Common Documents: Service, Disclosure, Defaults and Notices"
+  ],
+  [
+   90,
+   95,
+   "Conclusion"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "fl-day5",
+   "n": 1
+  },
+  {
+   "src": "fl-day5",
+   "n": 2
+  },
+  {
+   "src": "fl-day5",
+   "n": 3
+  },
+  {
+   "src": "fl-day5",
+   "n": 4
+  },
+  {
+   "src": "fl-day5",
+   "n": 5
+  },
+  {
+   "src": "fl-day5",
+   "n": 6
+  },
+  {
+   "src": "fl-day5",
+   "n": 7
+  },
+  {
+   "src": "fl-day5",
+   "n": 8
+  },
+  {
+   "src": "fl-day5",
+   "n": 9
+  },
+  {
+   "src": "fl-day5",
+   "n": 10
+  },
+  {
+   "src": "fl-day5",
+   "n": 11
+  },
+  {
+   "src": "fl-day5",
+   "n": 12
+  },
+  {
+   "src": "fl-day5",
+   "n": 13
+  },
+  {
+   "src": "fl-day5",
+   "n": 14
+  },
+  {
+   "src": "fl-day5",
+   "n": 15
+  },
+  {
+   "src": "fl-day5",
+   "n": 16
+  },
+  {
+   "src": "fl-day5",
+   "n": 17
+  },
+  {
+   "src": "fl-day5",
+   "n": 18
+  },
+  {
+   "src": "fl-day5",
+   "n": 19
+  },
+  {
+   "src": "fl-day5",
+   "n": 20
+  },
+  {
+   "src": "fl-day5",
+   "n": 21
+  },
+  {
+   "src": "fl-day5",
+   "n": 22
+  },
+  {
+   "src": "fl-day5",
+   "n": 23
+  },
+  {
+   "src": "fl-day5",
+   "n": 24
+  },
+  {
+   "src": "fl-day5",
+   "n": 25
+  },
+  {
+   "src": "fl-day5",
+   "n": 26
+  },
+  {
+   "src": "fl-day5",
+   "n": 27
+  },
+  {
+   "src": "fl-day5",
+   "n": 28
+  },
+  {
+   "src": "fl-day5",
+   "n": 29
+  },
+  {
+   "src": "fl-day5",
+   "n": 30
+  },
+  {
+   "src": "fl-day5",
+   "n": 31
+  },
+  {
+   "src": "fl-day5",
+   "n": 32
+  },
+  {
+   "src": "fl-day5",
+   "n": 33
+  },
+  {
+   "src": "fl-day5",
+   "n": 34
+  },
+  {
+   "src": "fl-day5",
+   "n": 35
+  },
+  {
+   "src": "fl-day5",
+   "n": 36
+  },
+  {
+   "src": "fl-day5",
+   "n": 37
+  },
+  {
+   "src": "fl-day5",
+   "n": 38
+  },
+  {
+   "src": "fl-day5",
+   "n": 39
+  },
+  {
+   "src": "fl-day5",
+   "n": 40
+  },
+  {
+   "src": "fl-day5",
+   "n": 41
+  },
+  {
+   "src": "fl-day5",
+   "n": 42
+  },
+  {
+   "src": "fl-day5",
+   "n": 43
+  },
+  {
+   "src": "fl-day5",
+   "n": 44
+  },
+  {
+   "src": "fl-day5",
+   "n": 45
+  },
+  {
+   "src": "fl-day5",
+   "n": 46
+  },
+  {
+   "src": "fl-day5",
+   "n": 47
+  },
+  {
+   "src": "fl-day5",
+   "n": 48
+  },
+  {
+   "src": "fl-day5",
+   "n": 49
+  },
+  {
+   "src": "fl-day5",
+   "n": 50
+  },
+  {
+   "src": "fl-day5",
+   "n": 51
+  },
+  {
+   "src": "fl-day5",
+   "n": 52
+  },
+  {
+   "src": "fl-day5",
+   "n": 53
+  },
+  {
+   "src": "fl-day5",
+   "n": 54
+  },
+  {
+   "src": "fl-day5",
+   "n": 55
+  },
+  {
+   "src": "fl-day5",
+   "n": 56
+  },
+  {
+   "src": "fl-day5",
+   "n": 57
+  },
+  {
+   "src": "fl-day5",
+   "n": 58
+  },
+  {
+   "src": "fl-day5",
+   "n": 59
+  },
+  {
+   "src": "fl-day5",
+   "n": 60
+  },
+  {
+   "src": "fl-day5",
+   "n": 61
+  },
+  {
+   "src": "fl-day5",
+   "n": 62
+  },
+  {
+   "src": "fl-day5",
+   "n": 63
+  },
+  {
+   "src": "fl-day5",
+   "n": 64
+  },
+  {
+   "src": "fl-day5",
+   "n": 65
+  },
+  {
+   "src": "fl-day5",
+   "n": 66
+  },
+  {
+   "src": "fl-day5",
+   "n": 67
+  },
+  {
+   "src": "fl-day5",
+   "n": 68
+  },
+  {
+   "src": "fl-day5",
+   "n": 69
+  },
+  {
+   "src": "fl-day5",
+   "n": 70
+  },
+  {
+   "src": "fl-day5",
+   "n": 71
+  },
+  {
+   "src": "fl-day5",
+   "n": 72
+  },
+  {
+   "src": "fl-day5",
+   "n": 73
+  },
+  {
+   "src": "fl-day5",
+   "n": 74
+  },
+  {
+   "src": "fl-day5",
+   "n": 75
+  },
+  {
+   "src": "fl-day5",
+   "n": 76
+  },
+  {
+   "src": "fl-day5",
+   "n": 77
+  },
+  {
+   "src": "fl-day5",
+   "n": 78
+  },
+  {
+   "src": "fl-day5",
+   "n": 79
+  },
+  {
+   "src": "fl-day5",
+   "n": 80
+  },
+  {
+   "src": "fl-day5",
+   "n": 81
+  },
+  {
+   "src": "fl-day5",
+   "n": 82
+  },
+  {
+   "src": "fl-day5",
+   "n": 83
+  },
+  {
+   "src": "fl-day5",
+   "n": 84
+  },
+  {
+   "src": "fl-day5",
+   "n": 85
+  },
+  {
+   "src": "fl-day5",
+   "n": 86
+  },
+  {
+   "src": "fl-day5",
+   "n": 87
+  },
+  {
+   "src": "fl-day5",
+   "n": 88
+  },
+  {
+   "src": "fl-day5",
+   "n": 89
+  },
+  {
+   "src": "fl-day5",
+   "n": 90
+  },
+  {
+   "src": "fl-day5",
+   "n": 91
+  },
+  {
+   "src": "fl-day5",
+   "n": 92
+  },
+  {
+   "src": "fl-day5",
+   "n": 93
+  },
+  {
+   "src": "fl-day5",
+   "n": 94
+  },
+  {
+   "src": "fl-day5",
+   "n": 95
+  }
+ ],
+ "titles": [
+  "Family Law Training - Day 5",
+  "Objective",
+  "Training Agenda",
+  "Ethical Dilemmas in Family Law Practice - Introduction",
+  "Ethical Dilemmas - Confidentiality vs. Duty to Disclose",
+  "Ethical Dilemmas - Conflicts of Interest",
+  "Ethical Dilemmas - Client Autonomy vs. Best Interests",
+  "Family Law in Changing Societal Contexts - Overview",
+  "Same-Sex Marriage and LGBTQ+ Rights",
+  "Same-Sex Marriage and LGBTQ+ Rights - Parental Rights",
+  "Changing Gender Roles - Gender-Neutral Laws",
+  "Changing Gender Roles - Single-Parent Families",
+  "Changing Gender Roles - Blended Families",
+  "Technological Advancements - Reproductive Technology",
+  "Technological Advancements - Online Divorce and Virtual Hearings",
+  "Changing Views on Marriage and Divorce - Delayed Marriages",
+  "Changing Views on Marriage and Divorce - No-Fault Divorce",
+  "Domestic Violence and Family Law Protections",
+  "Domestic Violence - Emotional and Psychological Abuse",
+  "Cultural and Racial Sensitivity",
+  "Economic Factors - Income Inequality",
+  "Economic Factors - Job Loss and Income Changes",
+  "Economic Factors - Property Division in Divorce",
+  "The Role of a Legal Assistant in Family Law",
+  "Role of a Legal Assistant - Client Interaction and Communication",
+  "Client Interaction - Client Intake and Initial Consultation Support",
+  "Client Interaction - Ongoing Client Communication",
+  "Client Interaction - Liaison with Third Parties",
+  "Role of a Legal Assistant - Case Management and Documentation",
+  "Case Management - Case File Organization",
+  "Case Management - Scheduling and Deadline Management",
+  "Case Management - Drafting and Filing Legal Documents",
+  "Key Skills for a Legal Assistant in Family Law",
+  "The Role of a Paralegal in Family Law",
+  "Legal Research and Statutory Review - Discovery Process Assistance",
+  "Role of a Paralegal - Court and Mediation Support",
+  "Court and Mediation Support - Court Filings and Procedures",
+  "Court and Mediation Support - Hearing and Mediation Assistance",
+  "Court and Mediation Support - Working with Expert Witnesses",
+  "Financial and Administrative Responsibilities - Financial Document Preparation",
+  "Emotional Support and Confidentiality - Handling Sensitive Situations",
+  "Emotional Support and Confidentiality - Maintaining Client Confidentiality",
+  "Emotional Support and Confidentiality - Providing Compassionate Support",
+  "Role of a Paralegal - Financial and Administrative Support",
+  "Role of a Paralegal - Emotional Support and Discretion",
+  "Role of a Paralegal - Legal Research and Statutory Review",
+  "Role of a Paralegal - Summary",
+  "Key Responsibilities - Client Interaction and Support",
+  "Key Responsibilities - Legal Research and Case Law Analysis",
+  "Key Responsibilities - Document Preparation and Filing",
+  "Key Responsibilities - Discovery Process and Evidence Collection",
+  "Key Responsibilities - Court and Mediation Support",
+  "Key Responsibilities - Financial Calculations and Support",
+  "Key Responsibilities - Domestic Violence and Protective Orders",
+  "Key Responsibilities - Adoption and Paternity Cases",
+  "Key Responsibilities - Ethics and Confidentiality",
+  "Key Skills Required for a Paralegal",
+  "Common Documents Handled in Family Law - Family Court Cover Sheet",
+  "Common Documents Handled in Family Law - Complaint for Divorce",
+  "Common Documents Handled in Family Law - Complaint for Custody",
+  "Common Documents Handled in Family Law - Answer and Counterclaim for Divorce",
+  "Common Documents Handled in Family Law - Custody Order and Pick-Up Order",
+  "Common Documents Handled in Family Law - Summary Disposition Affidavit (Custody)",
+  "Common Documents Handled in Family Law - Summary Disposition Affidavit (Divorce)",
+  "Common Documents Handled in Family Law - Request for Summary Disposition (Custody)",
+  "Common Documents Handled in Family Law - Request for Summary Disposition (Divorce)",
+  "Common Documents Handled in Family Law - Answer and Counterclaim for Custody",
+  "Common Documents Handled in Family Law - Decree of Divorce",
+  "Common Documents Handled in Family Law - Pre-Trial Memo",
+  "Common Documents Handled in Family Law - Summons",
+  "Common Documents Handled in Family Law - Request and Order to Waive COPE",
+  "Common Documents Handled in Family Law - Notice of Intent to Appear by Communication Equipment",
+  "Common Documents Handled in Family Law - Resident Witness Affidavit",
+  "Common Documents Handled in Family Law - FMC Mediation Request",
+  "Common Documents Handled in Family Law - Motion/Opposition Fee Information Sheet",
+  "Common Documents Handled in Family Law - Opposition to Motion for Visitation",
+  "Common Documents Handled in Family Law - Joint Preliminary Injunction",
+  "Common Documents Handled in Family Law - Financial Disclosure Form",
+  "Common Documents Handled in Family Law - Order for Service by Publication",
+  "Common Documents Handled in Family Law - Request for Extension of Time to Serve",
+  "Common Documents Handled in Family Law - Confidential Disclosure of SSN",
+  "Common Documents Handled in Family Law - Reply to Counterclaim",
+  "Common Documents Handled in Family Law - Default by Publication",
+  "Common Documents Handled in Family Law - Default (Served)",
+  "Common Documents Handled in Family Law - Setting Slip",
+  "Common Documents Handled in Family Law - Notice of Appearance",
+  "Common Documents Handled in Family Law - Certificate of Mailing",
+  "Common Documents Handled in Family Law - Notice of Withdrawal",
+  "Common Documents Handled in Family Law - Notice of Entry of Order or Decree",
+  "Conclusion",
+  "Conclusion",
+  "Conclusion",
+  "Conclusion",
+  "Conclusion",
+  "Thank You"
+ ],
+ "handouts": {
+  "fl-day5": "/handouts/fl-day5.pdf"
+ },
+ "updates": {
+  "30": {
+   "kind": "Error corrected",
+   "title": "Sub-headings swapped",
+   "text": "Slide 30 lists case file tasks (electronic files, deadlines, discovery materials) under 'Drafting & Filing Legal Documents', and slide 32 lists drafting and filing tasks under 'Case File Organization'. The two headings have been swapped back to match their content.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    }
+   ]
+  },
+  "32": {
+   "kind": "Error corrected",
+   "title": "Sub-headings swapped",
+   "text": "Slide 30 lists case file tasks (electronic files, deadlines, discovery materials) under 'Drafting & Filing Legal Documents', and slide 32 lists drafting and filing tasks under 'Case File Organization'. The two headings have been swapped back to match their content.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    }
+   ]
+  },
+  "33": {
+   "kind": "Error corrected",
+   "title": "Typos and a broken sentence",
+   "text": "Slide 33 had a stray dash after 'Legal Knowledge'. Slide 62 read 'Physical Custody:.'. Slide 76 read 'filed who objects to', which is missing its subject; it now reads 'filed by a party who objects to'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    }
+   ]
+  },
+  "62": {
+   "kind": "Error corrected",
+   "title": "Typos and a broken sentence",
+   "text": "Slide 33 had a stray dash after 'Legal Knowledge'. Slide 62 read 'Physical Custody:.'. Slide 76 read 'filed who objects to', which is missing its subject; it now reads 'filed by a party who objects to'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    }
+   ]
+  },
+  "76": {
+   "kind": "Error corrected",
+   "title": "Typos and a broken sentence",
+   "text": "Slide 33 had a stray dash after 'Legal Knowledge'. Slide 62 read 'Physical Custody:.'. Slide 76 read 'filed who objects to', which is missing its subject; it now reads 'filed by a party who objects to'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    }
+   ]
+  },
+  "53": {
+   "kind": "Error corrected",
+   "title": "Wrong introduction on the financial slide",
+   "text": "Slide 53 repeated the introduction from slide 52 (court hearings, mediations and trials). It now introduces the slide's own topic: accurate support and financial figures for the court.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Judicial Council: Guideline support calculators",
+     "u": "https://www.courts.ca.gov/programs-initiatives/families-and-children/family-law/ab-1058-child-support-program/guideline-support-calculators"
+    }
+   ]
+  },
+  "40": {
+   "kind": "Context added",
+   "title": "Use certified guideline software for support",
+   "text": "The slide named DivorceMate and FinPlan. California courts use guideline child support calculators certified by the Judicial Council. The current certified list is Cal Support/CalSupport Pro, the DCSS California Child Support Guideline Calculator, Family Law Software, FamilySoft SupportCalc and Xspouse (recertified through March 31, 2027). Cases with the local child support agency must use the DCSS calculator (Cal. Rules of Court, rule 5.275).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Judicial Council: Guideline support calculators",
+     "u": "https://www.courts.ca.gov/programs-initiatives/families-and-children/family-law/ab-1058-child-support-program/guideline-support-calculators"
+    },
+    {
+     "t": "Cal. Rules of Court, rule 5.275",
+     "u": "https://www.courts.ca.gov/cms/rules/index/five/rule5_275"
+    }
+   ]
+  },
+  "23": {
+   "kind": "Context added",
+   "title": "California divides community property equally",
+   "text": "The slide spoke of 'equitable distribution', the rule in many other states. California is a community property state: unless the spouses agree otherwise, the judge generally divides community property equally, and each spouse keeps his or her separate property.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Property and debts in a divorce",
+     "u": "https://selfhelp.courts.ca.gov/divorce/property-debts"
+    }
+   ]
+  },
+  "58": {
+   "kind": "Context added",
+   "title": "The sample forms are Nevada forms",
+   "text": "The documents in this section are Clark County, Nevada forms (complaint, answer, 20-day summons and so on). In California a divorce starts with the Petition (FL-100) and Summons (FL-110), plus FL-105 if there are minor children. The respondent has 30 calendar days after service to file a Response (FL-120). Notes were added to these slides.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    },
+    {
+     "t": "Judicial Council form FL-110, Summons (Family Law)",
+     "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+    }
+   ]
+  },
+  "59": {
+   "kind": "Context added",
+   "title": "The sample forms are Nevada forms",
+   "text": "The documents in this section are Clark County, Nevada forms (complaint, answer, 20-day summons and so on). In California a divorce starts with the Petition (FL-100) and Summons (FL-110), plus FL-105 if there are minor children. The respondent has 30 calendar days after service to file a Response (FL-120). Notes were added to these slides.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    },
+    {
+     "t": "Judicial Council form FL-110, Summons (Family Law)",
+     "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+    }
+   ]
+  },
+  "61": {
+   "kind": "Context added",
+   "title": "The sample forms are Nevada forms",
+   "text": "The documents in this section are Clark County, Nevada forms (complaint, answer, 20-day summons and so on). In California a divorce starts with the Petition (FL-100) and Summons (FL-110), plus FL-105 if there are minor children. The respondent has 30 calendar days after service to file a Response (FL-120). Notes were added to these slides.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    },
+    {
+     "t": "Judicial Council form FL-110, Summons (Family Law)",
+     "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+    }
+   ]
+  },
+  "70": {
+   "kind": "Context added",
+   "title": "The sample forms are Nevada forms",
+   "text": "The documents in this section are Clark County, Nevada forms (complaint, answer, 20-day summons and so on). In California a divorce starts with the Petition (FL-100) and Summons (FL-110), plus FL-105 if there are minor children. The respondent has 30 calendar days after service to file a Response (FL-120). Notes were added to these slides.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    },
+    {
+     "t": "Judicial Council form FL-110, Summons (Family Law)",
+     "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+    }
+   ]
+  },
+  "73": {
+   "kind": "Context added",
+   "title": "California residency rule",
+   "text": "The Nevada sample uses a resident witness affidavit (six weeks' residence). California has no such affidavit: to file for divorce, one spouse must have lived in California for the past 6 months and in the filing county for the past 3 months. Legal separation has no state residency requirement.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Fill out your divorce forms",
+     "u": "https://selfhelp.courts.ca.gov/divorce/start-divorce/forms"
+    }
+   ]
+  },
+  "74": {
+   "kind": "Context added",
+   "title": "California custody mediation",
+   "text": "California has no 'FMC mediation request'. When custody or visitation is contested, the parents must go to mediation through the court's Family Court Services before the hearing. Many courts use the recommending model (child custody recommending counseling), where the counselor can make a recommendation to the court. Procedures vary by county.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Judicial Council: Family Court Services",
+     "u": "https://courts.ca.gov/programs/families-and-children/family-law/family-court-services"
+    }
+   ]
+  },
+  "77": {
+   "kind": "Context added",
+   "title": "California's automatic restraining orders",
+   "text": "Nevada uses a Joint Preliminary Injunction. In California, standard family law restraining orders are printed on the Summons (FL-110). They bind both spouses or partners from service until the petition is dismissed, judgment is entered or the court orders otherwise. They bar removing the children from the state or applying for their passports without consent, changing insurance, transferring or hiding property (except in the usual course of business or for necessities), and changing nonprobate transfers.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Judicial Council form FL-110, Summons (Family Law)",
+     "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+    }
+   ]
+  },
+  "78": {
+   "kind": "Context added",
+   "title": "California financial disclosure",
+   "text": "California's disclosure is the Declaration of Disclosure (FL-140) with an Income and Expense Declaration (FL-150) and a Schedule of Assets and Debts (FL-142) or Property Declaration (FL-160). They are served on the other party, not filed. The petitioner has 60 days from filing the Petition, and the respondent 60 days from filing the Response.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Gather and share financial information",
+     "u": "https://selfhelp.courts.ca.gov/divorce-disclosures"
+    }
+   ]
+  },
+  "88": {
+   "kind": "Context added",
+   "title": "How a California attorney withdraws",
+   "text": "California does not use a simple notice of withdrawal for counsel of record. The attorney is replaced by a Substitution of Attorney (MC-050), signed without a court order, or the attorney moves to be relieved as counsel on forms MC-051, MC-052 and MC-053 (Cal. Rules of Court, rule 3.1362).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Rules of Court, rule 3.1362",
+     "u": "https://courts.ca.gov/cms/rules/index/three/rule3_1362"
+    },
+    {
+     "t": "California Courts Self-Help: Form MC-050",
+     "u": "https://selfhelp.courts.ca.gov/jcc-form/MC-050"
+    }
+   ]
+  }
+ }
+}

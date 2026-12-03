@@ -1,0 +1,727 @@
+{
+ "title": "Family Law Training · Day 4",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   6,
+   "Domestic Violence Defined"
+  ],
+  [
+   7,
+   10,
+   "Types of Protective Orders and How to Obtain One"
+  ],
+  [
+   11,
+   15,
+   "Remedies, Enforcement and Consequences"
+  ],
+  [
+   16,
+   17,
+   "Resources for Victims"
+  ],
+  [
+   18,
+   24,
+   "Grandparents' Rights: Visitation, Custody and Guardianship"
+  ],
+  [
+   25,
+   31,
+   "When and How Grandparents Seek Rights"
+  ],
+  [
+   32,
+   41,
+   "Limits on Grandparents' Rights and How Courts Decide"
+  ],
+  [
+   42,
+   46,
+   "Surrogacy: Types and Legal Framework"
+  ],
+  [
+   47,
+   55,
+   "Surrogacy Issues, Surrogates and Intended Parents"
+  ],
+  [
+   56,
+   61,
+   "Ethics and Other Assisted Reproductive Technologies"
+  ],
+  [
+   62,
+   68,
+   "Cohabitation, Domestic Partnership and Marriage"
+  ],
+  [
+   69,
+   75,
+   "Rights and Responsibilities of Cohabiting Couples"
+  ],
+  [
+   76,
+   80,
+   "Ending Relationships and Legal and Social Considerations"
+  ],
+  [
+   81,
+   87,
+   "Juvenile Law"
+  ],
+  [
+   88,
+   92,
+   "Child Welfare"
+  ],
+  [
+   93,
+   101,
+   "Legal Considerations, Challenges and Reforms"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "fl-day4",
+   "n": 1
+  },
+  {
+   "src": "fl-day4",
+   "n": 2
+  },
+  {
+   "src": "fl-day4",
+   "n": 3
+  },
+  {
+   "src": "fl-day4",
+   "n": 4
+  },
+  {
+   "src": "fl-day4",
+   "n": 5
+  },
+  {
+   "src": "fl-day4",
+   "n": 6
+  },
+  {
+   "src": "fl-day4",
+   "n": 7
+  },
+  {
+   "src": "fl-day4",
+   "n": 8
+  },
+  {
+   "src": "fl-day4",
+   "n": 9
+  },
+  {
+   "src": "fl-day4",
+   "n": 10
+  },
+  {
+   "src": "fl-day4",
+   "n": 11
+  },
+  {
+   "src": "fl-day4",
+   "n": 12
+  },
+  {
+   "src": "fl-day4",
+   "n": 13
+  },
+  {
+   "src": "fl-day4",
+   "n": 14
+  },
+  {
+   "src": "fl-day4",
+   "n": 15
+  },
+  {
+   "src": "fl-day4",
+   "n": 16
+  },
+  {
+   "src": "fl-day4",
+   "n": 17
+  },
+  {
+   "src": "fl-day4",
+   "n": 18
+  },
+  {
+   "src": "fl-day4",
+   "n": 19
+  },
+  {
+   "src": "fl-day4",
+   "n": 20
+  },
+  {
+   "src": "fl-day4",
+   "n": 21
+  },
+  {
+   "src": "fl-day4",
+   "n": 22
+  },
+  {
+   "src": "fl-day4",
+   "n": 23
+  },
+  {
+   "src": "fl-day4",
+   "n": 24
+  },
+  {
+   "src": "fl-day4",
+   "n": 25
+  },
+  {
+   "src": "fl-day4",
+   "n": 26
+  },
+  {
+   "src": "fl-day4",
+   "n": 27
+  },
+  {
+   "src": "fl-day4",
+   "n": 28
+  },
+  {
+   "src": "fl-day4",
+   "n": 29
+  },
+  {
+   "src": "fl-day4",
+   "n": 30
+  },
+  {
+   "src": "fl-day4",
+   "n": 31
+  },
+  {
+   "src": "fl-day4",
+   "n": 32
+  },
+  {
+   "src": "fl-day4",
+   "n": 33
+  },
+  {
+   "src": "fl-day4",
+   "n": 34
+  },
+  {
+   "src": "fl-day4",
+   "n": 35
+  },
+  {
+   "src": "fl-day4",
+   "n": 36
+  },
+  {
+   "src": "fl-day4",
+   "n": 37
+  },
+  {
+   "src": "fl-day4",
+   "n": 38
+  },
+  {
+   "src": "fl-day4",
+   "n": 39
+  },
+  {
+   "src": "fl-day4",
+   "n": 40
+  },
+  {
+   "src": "fl-day4",
+   "n": 41
+  },
+  {
+   "src": "fl-day4",
+   "n": 42
+  },
+  {
+   "src": "fl-day4",
+   "n": 43
+  },
+  {
+   "src": "fl-day4",
+   "n": 44
+  },
+  {
+   "src": "fl-day4",
+   "n": 45
+  },
+  {
+   "src": "fl-day4",
+   "n": 46
+  },
+  {
+   "src": "fl-day4",
+   "n": 47
+  },
+  {
+   "src": "fl-day4",
+   "n": 48
+  },
+  {
+   "src": "fl-day4",
+   "n": 49
+  },
+  {
+   "src": "fl-day4",
+   "n": 50
+  },
+  {
+   "src": "fl-day4",
+   "n": 51
+  },
+  {
+   "src": "fl-day4",
+   "n": 52
+  },
+  {
+   "src": "fl-day4",
+   "n": 53
+  },
+  {
+   "src": "fl-day4",
+   "n": 54
+  },
+  {
+   "src": "fl-day4",
+   "n": 55
+  },
+  {
+   "src": "fl-day4",
+   "n": 56
+  },
+  {
+   "src": "fl-day4",
+   "n": 57
+  },
+  {
+   "src": "fl-day4",
+   "n": 58
+  },
+  {
+   "src": "fl-day4",
+   "n": 59
+  },
+  {
+   "src": "fl-day4",
+   "n": 60
+  },
+  {
+   "src": "fl-day4",
+   "n": 61
+  },
+  {
+   "src": "fl-day4",
+   "n": 62
+  },
+  {
+   "src": "fl-day4",
+   "n": 63
+  },
+  {
+   "src": "fl-day4",
+   "n": 64
+  },
+  {
+   "src": "fl-day4",
+   "n": 65
+  },
+  {
+   "src": "fl-day4",
+   "n": 66
+  },
+  {
+   "src": "fl-day4",
+   "n": 67
+  },
+  {
+   "src": "fl-day4",
+   "n": 68
+  },
+  {
+   "src": "fl-day4",
+   "n": 69
+  },
+  {
+   "src": "fl-day4",
+   "n": 70
+  },
+  {
+   "src": "fl-day4",
+   "n": 71
+  },
+  {
+   "src": "fl-day4",
+   "n": 72
+  },
+  {
+   "src": "fl-day4",
+   "n": 73
+  },
+  {
+   "src": "fl-day4",
+   "n": 74
+  },
+  {
+   "src": "fl-day4",
+   "n": 75
+  },
+  {
+   "src": "fl-day4",
+   "n": 76
+  },
+  {
+   "src": "fl-day4",
+   "n": 77
+  },
+  {
+   "src": "fl-day4",
+   "n": 78
+  },
+  {
+   "src": "fl-day4",
+   "n": 79
+  },
+  {
+   "src": "fl-day4",
+   "n": 80
+  },
+  {
+   "src": "fl-day4",
+   "n": 81
+  },
+  {
+   "src": "fl-day4",
+   "n": 82
+  },
+  {
+   "src": "fl-day4",
+   "n": 83
+  },
+  {
+   "src": "fl-day4",
+   "n": 84
+  },
+  {
+   "src": "fl-day4",
+   "n": 85
+  },
+  {
+   "src": "fl-day4",
+   "n": 86
+  },
+  {
+   "src": "fl-day4",
+   "n": 87
+  },
+  {
+   "src": "fl-day4",
+   "n": 88
+  },
+  {
+   "src": "fl-day4",
+   "n": 89
+  },
+  {
+   "src": "fl-day4",
+   "n": 90
+  },
+  {
+   "src": "fl-day4",
+   "n": 91
+  },
+  {
+   "src": "fl-day4",
+   "n": 92
+  },
+  {
+   "src": "fl-day4",
+   "n": 93
+  },
+  {
+   "src": "fl-day4",
+   "n": 94
+  },
+  {
+   "src": "fl-day4",
+   "n": 95
+  },
+  {
+   "src": "fl-day4",
+   "n": 96
+  },
+  {
+   "src": "fl-day4",
+   "n": 97
+  },
+  {
+   "src": "fl-day4",
+   "n": 98
+  },
+  {
+   "src": "fl-day4",
+   "n": 99
+  },
+  {
+   "src": "fl-day4",
+   "n": 100
+  },
+  {
+   "src": "fl-day4",
+   "n": 101
+  }
+ ],
+ "titles": [
+  "Family Law - Training Day 4",
+  "Objective",
+  "Training Agenda",
+  "Domestic Violence and Protective Orders: Definition",
+  "Understanding Domestic Violence (1)",
+  "Understanding Domestic Violence (2)",
+  "Protective Orders (Restraining Orders): EPO and TRO",
+  "Protective Orders (Restraining Orders): Longer-Term and No-Contact Orders",
+  "Process of Obtaining a Protective Order (1)",
+  "Process of Obtaining a Protective Order (2)",
+  "Legal Remedies for Domestic Violence Victims (1)",
+  "Legal Remedies for Domestic Violence Victims (2)",
+  "Enforcement of Protective Orders",
+  "Impact on Custody and Visitation",
+  "Legal Consequences for Perpetrators",
+  "Resources for Victims of Domestic Violence (1)",
+  "Resources for Victims of Domestic Violence (2)",
+  "Grandparents' Rights: Definition",
+  "Grandparents' Rights to Visitation: General Principles",
+  "Grandparents' Rights to Visitation: Court-Ordered Visitation",
+  "Grandparents' Rights to Visitation: Factors Considered by Courts",
+  "Grandparents' Rights to Custody and Guardianship: Definition",
+  "Grandparents' Rights to Custody and Guardianship: Custody",
+  "Grandparents' Rights to Custody and Guardianship: Guardianship",
+  "When Can Grandparents Seek Custody or Visitation? Divorce or Separation",
+  "When Can Grandparents Seek Custody or Visitation? Death of a Parent",
+  "When Can Grandparents Seek Custody or Visitation? Unfit Parents",
+  "When Can Grandparents Seek Custody or Visitation? Parental Consent",
+  "Legal Process for Grandparents Seeking Rights: Petitioning the Court",
+  "Legal Process for Grandparents Seeking Rights: Best Interests of the Child",
+  "Legal Process for Grandparents Seeking Rights: Burden of Proof",
+  "Legal Limitations on Grandparents' Rights: State Laws Vary",
+  "Legal Limitations on Grandparents' Rights: Parental Rights Overlap",
+  "Legal Limitations on Grandparents' Rights: Parental Consent Is Key",
+  "How Courts Determine Grandparents' Rights: The Child's Best Interests",
+  "How Courts Determine Grandparents' Rights: Parental Wishes",
+  "How Courts Determine Grandparents' Rights: Child's Wishes",
+  "How Courts Determine Grandparents' Rights: History of Abuse or Neglect",
+  "Legal Consequences for Violating Grandparents' Rights: Contempt of Court",
+  "Legal Consequences for Violating Grandparents' Rights: Modification of Orders",
+  "Practical Considerations: Family Dynamics",
+  "Surrogacy and Reproductive Law: Definition",
+  "Types of Surrogacy",
+  "Legal Framework of Surrogacy: Surrogacy Contracts",
+  "Legal Framework of Surrogacy: Parental Rights",
+  "Legal Framework of Surrogacy: Compensation and Ethics",
+  "Legal Issues and Challenges in Surrogacy: International Surrogacy",
+  "Legal Issues and Challenges in Surrogacy: Parentage and Birth Certificates",
+  "Legal Issues and Challenges in Surrogacy: Disputes",
+  "Rights and Responsibilities of Surrogates: Medical Care",
+  "Rights and Responsibilities of Surrogates: Compensation",
+  "Rights and Responsibilities of Surrogates: Psychological Support",
+  "Legal Considerations for Intended Parents: Establishing Parental Rights",
+  "Legal Considerations for Intended Parents: Rights of Donors",
+  "Legal Considerations for Intended Parents: Insurance and Health Coverage",
+  "Ethical and Social Implications: Exploitation Concerns",
+  "Ethical and Social Implications: Impact on the Child",
+  "Ethical and Social Implications: Surrogacy and Family Dynamics",
+  "Reproductive Law and Other ART: In Vitro Fertilization (IVF)",
+  "Reproductive Law and Other ART: Egg and Sperm Donation",
+  "Reproductive Law and Other ART: Embryo Disposition",
+  "Cohabitation and Domestic Partnerships: Definition",
+  "Cohabitation: Common-Law Marriage",
+  "Cohabitation: Cohabitation Agreements",
+  "Domestic Partnerships: Definition",
+  "Differences Between Cohabitation, Domestic Partnerships, and Marriage: Cohabitation",
+  "Differences Between Cohabitation, Domestic Partnerships, and Marriage: Domestic Partnerships",
+  "Differences Between Cohabitation, Domestic Partnerships, and Marriage: Marriage",
+  "Rights and Responsibilities of Cohabiting Couples: Property Rights",
+  "Rights and Responsibilities of Cohabiting Couples: Children and Custody",
+  "Rights and Responsibilities of Cohabiting Couples: Support Obligations",
+  "Rights and Responsibilities of Cohabiting Couples: Healthcare and Benefits",
+  "Rights and Responsibilities of Cohabiting Couples: Taxes",
+  "Rights and Responsibilities of Cohabiting Couples: Social Security and Pensions",
+  "Rights and Responsibilities of Cohabiting Couples: Inheritance Rights",
+  "Termination of Cohabitation and Domestic Partnerships: Ending Cohabitation",
+  "Termination of Cohabitation and Domestic Partnerships: Dissolution of Domestic Partnerships",
+  "Legal and Social Considerations: Cultural and Social Views",
+  "Legal and Social Considerations: Legal Risks for Cohabiting Couples",
+  "Legal and Social Considerations: Expanding Legal Recognition",
+  "Juvenile Law: Definition",
+  "Juvenile Law: 1. Juvenile Delinquency",
+  "Juvenile Law: 1. Juvenile Delinquency - Common Legal Proceedings",
+  "Juvenile Law: 2. Status Offenses",
+  "Juvenile Law: 2. Status Offenses - Interventions",
+  "Juvenile Law: 3. Parental and Guardian Responsibilities",
+  "Juvenile Law: 3. Parental and Guardian Responsibilities - Family Interventions",
+  "Juvenile Law: Child Welfare",
+  "Juvenile Law: 1. Child Abuse and Neglect",
+  "Juvenile Law: 2. Child Protective Services (CPS)",
+  "Juvenile Law: 3. Foster Care System",
+  "Juvenile Law: 4. Court Involvement in Child Welfare",
+  "Legal Considerations: 1. Rights of Minors",
+  "Legal Considerations: 2. Parental Rights",
+  "Legal Considerations: 3. Role of the Government",
+  "Challenges in Juvenile Law and Child Welfare: Disparities",
+  "Challenges in Juvenile Law and Child Welfare: Balancing Rights",
+  "Reforms and Recommendations (1)",
+  "Reforms and Recommendations (2)",
+  "Conclusion",
+  "Thank You"
+ ],
+ "handouts": {
+  "fl-day4": "/handouts/fl-day4.pdf"
+ },
+ "updates": {
+  "7": {
+   "kind": "Context added",
+   "title": "California EPOs last up to 5 court days or 7 calendar days",
+   "text": "The slide said an EPO is 'typically valid for a few days until a full hearing'. In California an Emergency Protective Order (form EPO-001) expires at whichever comes first: close of court business on the fifth court day, or the seventh calendar day after it is issued. It does not last until a hearing: the protected person must ask the court for a temporary restraining order before it expires. The slide now gives the California limit.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Judicial Council of California: Emergency Protective Order bench guide (Duration of EPOs)",
+     "u": "https://courts.ca.gov/system/files/2024-10/emergency-protective-order-bench-guide.pdf"
+    }
+   ]
+  },
+  "8": {
+   "kind": "Context added",
+   "title": "'Permanent' orders are orders after hearing: up to 5 years, renewable",
+   "text": "California does not issue open-ended 'permanent' orders at the first hearing. A domestic violence restraining order after hearing can last up to 5 years. The protected person can ask to renew it (form DV-700) before it expires, for 5 or more years or permanently, without proving new abuse. The slide text now states the California duration.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Domestic violence restraining orders",
+     "u": "https://selfhelp.courts.ca.gov/DV-restraining-order"
+    },
+    {
+     "t": "California Courts Self-Help: Ask to renew a restraining order",
+     "u": "https://selfhelp.courts.ca.gov/renew-DV-restraining-order"
+    }
+   ]
+  },
+  "12": {
+   "kind": "Error corrected",
+   "title": "'DODRI - Domestic Relations Injuction' is not a California order",
+   "text": "The example misspelled 'Injunction' and named an order ('DODRI') that California does not use. The California order that bars contact and can include move-out, custody, support and property orders is the Domestic Violence Restraining Order (DVRO), requested on form DV-100. The example now reads 'DVRO - Domestic Violence Restraining Order'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Domestic violence restraining orders",
+     "u": "https://selfhelp.courts.ca.gov/DV-restraining-order"
+    }
+   ]
+  },
+  "14": {
+   "kind": "Context added",
+   "title": "Family Code 3044 presumption against custody for an abuser",
+   "text": "California goes further than the slide's general statement. When a court finds that a parent seeking custody committed domestic violence against the other parent, the child or the child's siblings within the previous five years, there is a rebuttable presumption that giving that parent sole or joint legal or physical custody is detrimental to the child (Fam. Code 3044). The parent can rebut it only by a preponderance of the evidence, using the factors in the statute. The slide now mentions the presumption.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Superior Court of Los Angeles County: Domestic Violence and Child Custody (Family Code 3044)",
+     "u": "https://www.lacourt.ca.gov/fcs/pdf/DVandChildCustody.pdf"
+    },
+    {
+     "t": "Superior Court of Solano County: Family Code section 3044",
+     "u": "https://solano.courts.ca.gov/system/files/3044_english.pdf"
+    }
+   ]
+  },
+  "31": {
+   "kind": "Context added",
+   "title": "California's grandparent visitation test (Fam. Code 3104)",
+   "text": "The slide said grandparents 'in some areas' must show visits benefit the child. California sets a specific test: the judge can order reasonable visitation only if there is an existing bond between grandparent and grandchild, and the child's best interest in the visits outweighs the parents' right to make decisions. If the parents are married and live together, grandparents generally cannot file at all, unless an exception applies (for example the parents live apart, a parent joins the petition, or a stepparent adopted the child). If both parents agree the grandparent should not visit, there is a rebuttable presumption that visits are not in the child's best interest. The slide now states the California rule.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Grandparent visitation in California",
+     "u": "https://selfhelp.courts.ca.gov/grandparent-visitation"
+    }
+   ]
+  },
+  "44": {
+   "kind": "Context added",
+   "title": "California requirements for gestational carrier agreements",
+   "text": "California enforces gestational carrier agreements that meet Family Code 7962: the surrogate and the intended parents must each have separate, independent lawyers; the agreement must be signed by all parties and notarized; and no embryo transfer (or injectable medication for it) may begin until it is fully signed. The parties can then ask the court for a judgment of parentage before or after birth, lodging the agreement with the court (Cal. Rules of Court, rule 5.78). The slide now notes these California requirements.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Rules of Court, rule 5.78 (gestational carrier agreements)",
+     "u": "https://courts.ca.gov/cms/rules/index/five/rule5_78"
+    },
+    {
+     "t": "Cal. Family Code 7962 (California Public Law)",
+     "u": "https://california.public.law/codes/family_code_section_7962"
+    }
+   ]
+  },
+  "63": {
+   "kind": "Context added",
+   "title": "California does not recognize common-law marriages formed in California",
+   "text": "The slide describes common-law marriage without saying that California does not allow it. In California, consent alone does not create a marriage: it must be followed by a license and solemnization (Fam. Code 300). However long a couple lives together, they are not married. California does recognize a common-law marriage validly formed in a state that allows them (Fam. Code 308). The slide now says so.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 300 (California Public Law)",
+     "u": "https://california.public.law/codes/family_code_section_300"
+    },
+    {
+     "t": "Cal. Family Code 308 (California Public Law)",
+     "u": "https://california.public.law/codes/family_code_section_308"
+    }
+   ]
+  },
+  "73": {
+   "kind": "Context added",
+   "title": "Domestic partners can file jointly on state returns only, not federal",
+   "text": "The slide suggested domestic partners may file joint tax returns. That is true only for state returns: California registered domestic partners must use the married/RDP filing statuses on their California return. For federal taxes, RDPs are not married and must file as single or head of household. The slide now states both rules.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "IRS Publication 555, Community Property (registered domestic partners)",
+     "u": "https://www.irs.gov/publications/p555"
+    },
+    {
+     "t": "California Franchise Tax Board: Registered domestic partner filing status",
+     "u": "https://www.ftb.ca.gov/file/personal/filing-status/registered-domestic-partner.html"
+    }
+   ]
+  },
+  "98": {
+   "kind": "Error corrected",
+   "title": "Repeated sentence removed",
+   "text": "The first bullet repeated 'Expand early intervention programs to support at-risk families' twice. The duplicate has been removed.",
+   "reviewed": "December 3, 2026",
+   "sources": []
+  }
+ }
+}

@@ -1,0 +1,758 @@
+{
+ "title": "Family Law Training · Day 1",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   7,
+   "Introduction to Family Law"
+  ],
+  [
+   8,
+   15,
+   "Branches of Family Law"
+  ],
+  [
+   16,
+   23,
+   "Family Law Common Terms"
+  ],
+  [
+   24,
+   35,
+   "Family Law Process Flow"
+  ],
+  [
+   36,
+   45,
+   "Foundations, Core Areas and Legal Framework"
+  ],
+  [
+   46,
+   54,
+   "Marriage, Civil Unions and Domestic Partnerships"
+  ],
+  [
+   55,
+   61,
+   "Dissolution: Divorce, Annulment, Property and Support"
+  ],
+  [
+   62,
+   67,
+   "Ethics and Domestic Violence"
+  ],
+  [
+   68,
+   73,
+   "Parenting and Children"
+  ],
+  [
+   74,
+   83,
+   "Retainer Fees and Billable Hours"
+  ],
+  [
+   84,
+   92,
+   "Trust Balances"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "fl-day1",
+   "n": 1
+  },
+  {
+   "src": "fl-day1",
+   "n": 2
+  },
+  {
+   "src": "fl-day1",
+   "n": 3
+  },
+  {
+   "src": "fl-day1",
+   "n": 4
+  },
+  {
+   "src": "fl-day1",
+   "n": 5
+  },
+  {
+   "src": "fl-day1",
+   "n": 6
+  },
+  {
+   "src": "fl-day1",
+   "n": 7
+  },
+  {
+   "src": "fl-day1",
+   "n": 8
+  },
+  {
+   "src": "fl-day1",
+   "n": 9
+  },
+  {
+   "src": "fl-day1",
+   "n": 10
+  },
+  {
+   "src": "fl-day1",
+   "n": 11
+  },
+  {
+   "src": "fl-day1",
+   "n": 12
+  },
+  {
+   "src": "fl-day1",
+   "n": 13
+  },
+  {
+   "src": "fl-day1",
+   "n": 14
+  },
+  {
+   "src": "fl-day1",
+   "n": 15
+  },
+  {
+   "src": "fl-day1",
+   "n": 16
+  },
+  {
+   "src": "fl-day1",
+   "n": 17
+  },
+  {
+   "src": "fl-day1",
+   "n": 18
+  },
+  {
+   "src": "fl-day1",
+   "n": 19
+  },
+  {
+   "src": "fl-day1",
+   "n": 20
+  },
+  {
+   "src": "fl-day1",
+   "n": 21
+  },
+  {
+   "src": "fl-day1",
+   "n": 22
+  },
+  {
+   "src": "fl-day1",
+   "n": 23
+  },
+  {
+   "src": "fl-day1",
+   "n": 24
+  },
+  {
+   "src": "fl-day1",
+   "n": 25
+  },
+  {
+   "src": "fl-day1",
+   "n": 26
+  },
+  {
+   "src": "fl-day1",
+   "n": 27
+  },
+  {
+   "src": "fl-day1",
+   "n": 28
+  },
+  {
+   "src": "fl-day1",
+   "n": 29
+  },
+  {
+   "src": "fl-day1",
+   "n": 30
+  },
+  {
+   "src": "fl-day1",
+   "n": 31
+  },
+  {
+   "src": "fl-day1",
+   "n": 32
+  },
+  {
+   "src": "fl-day1",
+   "n": 33
+  },
+  {
+   "src": "fl-day1",
+   "n": 34
+  },
+  {
+   "src": "fl-day1",
+   "n": 35
+  },
+  {
+   "src": "fl-day1",
+   "n": 36
+  },
+  {
+   "src": "fl-day1",
+   "n": 37
+  },
+  {
+   "src": "fl-day1",
+   "n": 38
+  },
+  {
+   "src": "fl-day1",
+   "n": 39
+  },
+  {
+   "src": "fl-day1",
+   "n": 40
+  },
+  {
+   "src": "fl-day1",
+   "n": 41
+  },
+  {
+   "src": "fl-day1",
+   "n": 42
+  },
+  {
+   "src": "fl-day1",
+   "n": 43
+  },
+  {
+   "src": "fl-day1",
+   "n": 44
+  },
+  {
+   "src": "fl-day1",
+   "n": 45
+  },
+  {
+   "src": "fl-day1",
+   "n": 46
+  },
+  {
+   "src": "fl-day1",
+   "n": 47
+  },
+  {
+   "src": "fl-day1",
+   "n": 48
+  },
+  {
+   "src": "fl-day1",
+   "n": 49
+  },
+  {
+   "src": "fl-day1",
+   "n": 50
+  },
+  {
+   "src": "fl-day1",
+   "n": 51
+  },
+  {
+   "src": "fl-day1",
+   "n": 52
+  },
+  {
+   "src": "fl-day1",
+   "n": 53
+  },
+  {
+   "src": "fl-day1",
+   "n": 54
+  },
+  {
+   "src": "fl-day1",
+   "n": 55
+  },
+  {
+   "src": "fl-day1",
+   "n": 56
+  },
+  {
+   "src": "fl-day1",
+   "n": 57
+  },
+  {
+   "src": "fl-day1",
+   "n": 58
+  },
+  {
+   "src": "fl-day1",
+   "n": 59
+  },
+  {
+   "src": "fl-day1",
+   "n": 60
+  },
+  {
+   "src": "fl-day1",
+   "n": 61
+  },
+  {
+   "src": "fl-day1",
+   "n": 62
+  },
+  {
+   "src": "fl-day1",
+   "n": 63
+  },
+  {
+   "src": "fl-day1",
+   "n": 64
+  },
+  {
+   "src": "fl-day1",
+   "n": 65
+  },
+  {
+   "src": "fl-day1",
+   "n": 66
+  },
+  {
+   "src": "fl-day1",
+   "n": 67
+  },
+  {
+   "src": "fl-day1",
+   "n": 68
+  },
+  {
+   "src": "fl-day1",
+   "n": 69
+  },
+  {
+   "src": "fl-day1",
+   "n": 70
+  },
+  {
+   "src": "fl-day1",
+   "n": 71
+  },
+  {
+   "src": "fl-day1",
+   "n": 72
+  },
+  {
+   "src": "fl-day1",
+   "n": 73
+  },
+  {
+   "src": "fl-day1",
+   "n": 74
+  },
+  {
+   "src": "fl-day1",
+   "n": 75
+  },
+  {
+   "src": "fl-day1",
+   "n": 76
+  },
+  {
+   "src": "fl-day1",
+   "n": 77
+  },
+  {
+   "src": "fl-day1",
+   "n": 78
+  },
+  {
+   "src": "fl-day1",
+   "n": 79
+  },
+  {
+   "src": "fl-day1",
+   "n": 80
+  },
+  {
+   "src": "fl-day1",
+   "n": 81
+  },
+  {
+   "src": "fl-day1",
+   "n": 82
+  },
+  {
+   "src": "fl-day1",
+   "n": 83
+  },
+  {
+   "src": "fl-day1",
+   "n": 84
+  },
+  {
+   "src": "fl-day1",
+   "n": 85
+  },
+  {
+   "src": "fl-day1",
+   "n": 86
+  },
+  {
+   "src": "fl-day1",
+   "n": 87
+  },
+  {
+   "src": "fl-day1",
+   "n": 88
+  },
+  {
+   "src": "fl-day1",
+   "n": 89
+  },
+  {
+   "src": "fl-day1",
+   "n": 90
+  },
+  {
+   "src": "fl-day1",
+   "n": 91
+  },
+  {
+   "src": "fl-day1",
+   "n": 92
+  }
+ ],
+ "titles": [
+  "Family Law - Training Day 1",
+  "Objective",
+  "Training Agenda",
+  "Introduction to the Family Law",
+  "Introduction to the Family Law",
+  "Introduction to the Family Law",
+  "Introduction to the Family Law",
+  "Branches of Family Law: Divorce and Separation",
+  "Branches of Family Law: Child Custody and Visitation",
+  "Branches of Family Law: Child Support",
+  "Branches of Family Law: Adoption and Guardianship",
+  "Branches of Family Law: Paternity",
+  "Branches of Family Law: Domestic Violence",
+  "Branches of Family Law: Pre & Post Nuptial Agreements",
+  "About Family Law Firms: Remember!",
+  "Family Law Common Terms (Alimony to Divorce)",
+  "Family Law Common Terms (Dissolution to Evidence)",
+  "Family Law Common Terms (Exhibit to Interrogatories)",
+  "Family Law Common Terms (Judgment to Mediation)",
+  "Family Law Common Terms (Marital Property to Paternity)",
+  "Family Law Common Terms (Post-Judgment to Protective Order)",
+  "Family Law Common Terms (QDRO to Spouse)",
+  "Family Law Common Terms (Stipulation to Witness List)",
+  "Family Law Process Flow for Legal Assistants",
+  "Process Flow Step 1: Initial Contact and Intake",
+  "Process Flow Step 2: Case Assessment and Strategy Development",
+  "Process Flow Step 3: Case Initiation",
+  "Process Flow Step 4: Response from Opposing Party",
+  "Process Flow Step 5: Discovery",
+  "Process Flow Step 6: Negotiation and ADR",
+  "Process Flow Step 7: Pre-Trial Preparation",
+  "Process Flow Step 8: Trial and Judgment",
+  "Process Flow Step 9: Post-Judgment Actions",
+  "Process Flow Step 10: Case Closure",
+  "Family Law Sample Legal Process Flow",
+  "Foundations of Family Law: Key Principles",
+  "Core Areas: Marriage and Domestic Partnerships",
+  "Core Areas: Divorce and Separation",
+  "Core Areas: Child Custody and Support",
+  "Core Areas: Spousal Support (Alimony)",
+  "Core Areas: Property Division",
+  "Core Areas: Guardianship",
+  "Legal Framework",
+  "Key Procedures in Family Law Cases",
+  "Emerging Trends in Family Law",
+  "Marriage: Age Requirement",
+  "Marriage: Consent",
+  "Marriage: License and Ceremony",
+  "Marriage: Prohibited Marriages",
+  "Marriage: Rights",
+  "Marriage: Responsibilities",
+  "Marriage: Contracts",
+  "Civil Unions and Domestic Partnerships: Definition",
+  "Civil Unions and Domestic Partnerships: Legal Differences",
+  "Dissolution: Fault-Based Divorce",
+  "Dissolution: No-Fault Divorce",
+  "Dissolution: Divorce Process",
+  "Dissolution: Annulment",
+  "Property Division: Community Property",
+  "Property Division: Equitable Distribution",
+  "Dissolution: Spousal Support (Alimony)",
+  "Ethical Considerations: Confidentiality and Trauma Sensitivity",
+  "Ethical Considerations: Conflict of Interest and Informed Consent",
+  "Domestic Violence: Definition and Examples",
+  "Domestic Violence: Legal Protections",
+  "Domestic Violence: Impact on Custody",
+  "Domestic Violence: Impact on Divorce",
+  "Parenting and Children: Legal Custody",
+  "Parenting and Children: Physical Custody and Best Interest",
+  "Child Support: Calculation",
+  "Child Support: Enforcement (Post Decree)",
+  "Parental Rights: Paternity Establishment",
+  "Parental Rights: Adoption",
+  "Retainer Fees and Billable Hours",
+  "Retainer Fees",
+  "Two Main Types of Retainers",
+  "Retainer Fees: Retainer Amount",
+  "Billable Hours: Hourly Rates",
+  "Billable Hours: Tracked Services",
+  "Billable Hours: Flat Fees",
+  "Evergreen Retainers",
+  "How an Evergreen Retainer Works (1)",
+  "How an Evergreen Retainer Works (2)",
+  "Trust Balances",
+  "Client Trust Accounts and Fund Management",
+  "Types of Funds Held in Trust (1)",
+  "Types of Funds Held in Trust (2)",
+  "Trust Accounting Rules and Compliance (1)",
+  "Trust Accounting Rules and Compliance (2)",
+  "Trust Balances in Divorce and Family Law Disputes",
+  "Importance of Proper Trust Balance Management",
+  "Thank You!"
+ ],
+ "handouts": {
+  "fl-day1": "/handouts/fl-day1.pdf"
+ },
+ "updates": {
+  "16": {
+   "kind": "Error corrected",
+   "title": "The state child support agency is DCSS, not 'CSSA'",
+   "text": "California's child support program is run by the Department of Child Support Services (DCSS), created in 1999, through local child support agencies in each county or region. In Los Angeles the local agency is the Child Support Services Department (CSSD). There is no state agency called the 'Child Support Services Agency'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "LA County CSSD: About us (DCSS and local agencies)",
+     "u": "https://cssd.lacounty.gov/about-us/"
+    },
+    {
+     "t": "CA Child Support Services",
+     "u": "https://childsupport.ca.gov/"
+    }
+   ]
+  },
+  "17": {
+   "kind": "Error corrected",
+   "title": "Dissolution is not a 'mutual agreement'",
+   "text": "Dissolution is the court case that ends a marriage. One spouse can file and get a divorce without the other spouse's agreement. The grounds are irreconcilable differences that have caused the irremediable breakdown of the marriage, or permanent legal incapacity to make decisions.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Divorce in California",
+     "u": "https://selfhelp.courts.ca.gov/divorce-california"
+    },
+    {
+     "t": "Cal. Family Code 2310 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    }
+   ]
+  },
+  "54": {
+   "kind": "Context added",
+   "title": "California registered domestic partners have the same rights as spouses",
+   "text": "Under Family Code 297.5, registered domestic partners have the same state-law rights, protections, benefits, responsibilities and duties as spouses, including community property. The slides described domestic partners as not legally married with only limited local rights. Federal law may still treat them differently from married couples (for example, for federal tax filing).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 297.5 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-297-5/"
+    }
+   ]
+  },
+  "29": {
+   "kind": "Error corrected",
+   "title": "Wrong step headings in the process flow",
+   "text": "Step 5 repeated the heading of step 2 ('Case Assessment and Strategy Development') and step 8 repeated the heading of step 4 ('Response from Opposing Party'). Based on their contents and the overview on slide 24, step 5 is Discovery and step 8 is Trial and Judgment.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: What to know about a divorce trial",
+     "u": "https://selfhelp.courts.ca.gov/divorce/trial"
+    },
+    {
+     "t": "California Courts Self-Help: Discovery in family law",
+     "u": "https://selfhelp.courts.ca.gov/discovery-divorce"
+    }
+   ]
+  },
+  "32": {
+   "kind": "Error corrected",
+   "title": "Wrong step headings in the process flow",
+   "text": "Step 5 repeated the heading of step 2 ('Case Assessment and Strategy Development') and step 8 repeated the heading of step 4 ('Response from Opposing Party'). Based on their contents and the overview on slide 24, step 5 is Discovery and step 8 is Trial and Judgment.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: What to know about a divorce trial",
+     "u": "https://selfhelp.courts.ca.gov/divorce/trial"
+    },
+    {
+     "t": "California Courts Self-Help: Discovery in family law",
+     "u": "https://selfhelp.courts.ca.gov/discovery-divorce"
+    }
+   ]
+  },
+  "35": {
+   "kind": "Rule updated",
+   "title": "The Order to Show Cause was replaced by the Request for Order (FL-300)",
+   "text": "Since July 1, 2012, family law requests for orders (custody, visitation, support, property and similar) are made on the Request for Order (form FL-300) under California Rules of Court, rule 5.92. The Request for Order replaced both the Order to Show Cause and the Notice of Motion (FL-301).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Rules of Court, rule 5.92",
+     "u": "https://courts.ca.gov/cms/rules/index.cfm?title=five&linkid=rule5_92"
+    },
+    {
+     "t": "California Courts Self-Help: Request for Order",
+     "u": "https://selfhelp.courts.ca.gov/request-order"
+    }
+   ]
+  },
+  "38": {
+   "kind": "Context added",
+   "title": "California has no fault-based divorce",
+   "text": "California is a no-fault state. The only grounds for dissolution or legal separation are irreconcilable differences and permanent legal incapacity to make decisions, and the petitioner does not have to prove misconduct. Fault-based grounds exist only in some other states.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 2310 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    },
+    {
+     "t": "Superior Court of Marin County: Divorce and legal separation",
+     "u": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+    }
+   ]
+  },
+  "55": {
+   "kind": "Context added",
+   "title": "California has no fault-based divorce",
+   "text": "California is a no-fault state. The only grounds for dissolution or legal separation are irreconcilable differences and permanent legal incapacity to make decisions, and the petitioner does not have to prove misconduct. Fault-based grounds exist only in some other states.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 2310 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    },
+    {
+     "t": "Superior Court of Marin County: Divorce and legal separation",
+     "u": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+    }
+   ]
+  },
+  "39": {
+   "kind": "Error corrected",
+   "title": "Custody types line repeated the divorce grounds",
+   "text": "Under 'Custody Types' the slide repeated 'Fault-based vs. no-fault divorce'. The custody types are legal custody (who makes major decisions about health, education and welfare) and physical custody (where the child lives), and each can be joint or sole.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Child custody",
+     "u": "https://selfhelp.courts.ca.gov/child-custody"
+    }
+   ]
+  },
+  "58": {
+   "kind": "Error corrected",
+   "title": "Hiding an existing marriage makes a marriage void, not voidable for fraud",
+   "text": "If one spouse was still married to someone else, the later marriage is void as bigamous under Family Code 2201, not voidable for fraud. Fraud is a separate ground under Family Code 2210(d), which applies when a spouse's consent to the marriage was obtained by fraud. The slide's example was replaced with a general one.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 2201 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2201/"
+    },
+    {
+     "t": "Cal. Family Code 2210 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2210/"
+    }
+   ]
+  },
+  "67": {
+   "kind": "Error corrected",
+   "title": "Domestic violence does not change property division or speed up divorce",
+   "text": "California divides community property equally (Family Code 2550) and no divorce becomes final until six months after service or appearance (Family Code 2339). Domestic violence can matter for support and fees: under Family Code 4325, a domestic violence conviction creates a rebuttable presumption against awarding spousal support to the abusive spouse and affects how attorney fees are paid.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 2550 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2550/"
+    },
+    {
+     "t": "Cal. Family Code 2339 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2339/"
+    },
+    {
+     "t": "Cal. Family Code 4325 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4325/"
+    }
+   ]
+  },
+  "68": {
+   "kind": "Error corrected",
+   "title": "California has no preference for joint custody",
+   "text": "Family Code 3040(e) says the law establishes neither a preference nor a presumption for or against joint legal custody; the court decides based on the child's best interest. Separately, Family Code 3044 creates a rebuttable presumption against sole or joint custody to a parent found to have committed domestic violence in the previous five years.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code 3040 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-3040/"
+    },
+    {
+     "t": "Cal. Family Code 3044 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-3044/"
+    }
+   ]
+  },
+  "76": {
+   "kind": "Error corrected",
+   "title": "Only a true retainer can be non-refundable",
+   "text": "Under California Rule of Professional Conduct 1.5(d), a fee may be called 'earned on receipt' or 'non-refundable' only if it is a true retainer (paid only to secure the lawyer's availability, not for services) and the client agrees in writing. Advance fees for services must be refunded to the extent unearned (rule 1.16(e)(2)). Flat fees for specified services are allowed under rule 1.5(e).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "State Bar of California: Rule 1.5 (Fees for Legal Services)",
+     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+    }
+   ]
+  },
+  "84": {
+   "kind": "Error corrected",
+   "title": "Typo: 'repaid' retainers",
+   "text": "The slide said trust balances are 'typically repaid retainers'. It should read 'prepaid retainers'.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "State Bar of California: Rule 1.5 (advance fees and flat fees)",
+     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+    }
+   ]
+  },
+  "89": {
+   "kind": "Context added",
+   "title": "Unearned funds must be refunded promptly",
+   "text": "Under California Rule of Professional Conduct 1.16(e)(2), when representation ends the lawyer must promptly refund any part of a fee or expense paid in advance that has not been earned or incurred (except a true retainer). The slide's 'unless otherwise agreed upon' was removed, and its grammar was corrected ('Legal Assistants is responsible').",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "State Bar of California: Rule 1.16 (Declining or Terminating Representation)",
+     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
+    }
+   ]
+  }
+ }
+}

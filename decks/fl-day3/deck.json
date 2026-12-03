@@ -1,0 +1,909 @@
+{
+ "title": "Family Law Training · Day 3",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   7,
+   "Divorce: Types and Process"
+  ],
+  [
+   8,
+   20,
+   "LLPs and Paralegals in Divorce Cases"
+  ],
+  [
+   21,
+   34,
+   "Child Custody and Child Support"
+  ],
+  [
+   35,
+   39,
+   "Guardian ad Litem"
+  ],
+  [
+   40,
+   49,
+   "DCFS in Juvenile Cases"
+  ],
+  [
+   50,
+   70,
+   "Alimony / Spousal Support"
+  ],
+  [
+   71,
+   86,
+   "Debt Allocation"
+  ],
+  [
+   87,
+   94,
+   "Protective Orders and Paternity"
+  ],
+  [
+   95,
+   102,
+   "Modification and Enforcement"
+  ],
+  [
+   103,
+   112,
+   "Adoption and Name Change"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "fl-day3",
+   "n": 1
+  },
+  {
+   "src": "fl-day3",
+   "n": 2
+  },
+  {
+   "src": "fl-day3",
+   "n": 3
+  },
+  {
+   "src": "fl-day3",
+   "n": 4
+  },
+  {
+   "src": "fl-day3",
+   "n": 5
+  },
+  {
+   "src": "fl-day3",
+   "n": 6
+  },
+  {
+   "src": "fl-day3",
+   "n": 7
+  },
+  {
+   "src": "fl-day3",
+   "n": 8
+  },
+  {
+   "src": "fl-day3",
+   "n": 9
+  },
+  {
+   "src": "fl-day3",
+   "n": 10
+  },
+  {
+   "src": "fl-day3",
+   "n": 11
+  },
+  {
+   "src": "fl-day3",
+   "n": 12
+  },
+  {
+   "src": "fl-day3",
+   "n": 13
+  },
+  {
+   "src": "fl-day3",
+   "n": 14
+  },
+  {
+   "src": "fl-day3",
+   "n": 15
+  },
+  {
+   "src": "fl-day3",
+   "n": 16
+  },
+  {
+   "src": "fl-day3",
+   "n": 17
+  },
+  {
+   "src": "fl-day3",
+   "n": 18
+  },
+  {
+   "src": "fl-day3",
+   "n": 19
+  },
+  {
+   "src": "fl-day3",
+   "n": 20
+  },
+  {
+   "src": "fl-day3",
+   "n": 21
+  },
+  {
+   "src": "fl-day3",
+   "n": 22
+  },
+  {
+   "src": "fl-day3",
+   "n": 23
+  },
+  {
+   "src": "fl-day3",
+   "n": 24
+  },
+  {
+   "src": "fl-day3",
+   "n": 25
+  },
+  {
+   "src": "fl-day3",
+   "n": 26
+  },
+  {
+   "src": "fl-day3",
+   "n": 27
+  },
+  {
+   "src": "fl-day3",
+   "n": 28
+  },
+  {
+   "src": "fl-day3",
+   "n": 29
+  },
+  {
+   "src": "fl-day3",
+   "n": 30
+  },
+  {
+   "src": "fl-day3",
+   "n": 31
+  },
+  {
+   "src": "fl-day3",
+   "n": 32
+  },
+  {
+   "src": "fl-day3",
+   "n": 33
+  },
+  {
+   "src": "fl-day3",
+   "n": 34
+  },
+  {
+   "src": "fl-day3",
+   "n": 35
+  },
+  {
+   "src": "fl-day3",
+   "n": 36
+  },
+  {
+   "src": "fl-day3",
+   "n": 37
+  },
+  {
+   "src": "fl-day3",
+   "n": 38
+  },
+  {
+   "src": "fl-day3",
+   "n": 39
+  },
+  {
+   "src": "fl-day3",
+   "n": 40
+  },
+  {
+   "src": "fl-day3",
+   "n": 41
+  },
+  {
+   "src": "fl-day3",
+   "n": 42
+  },
+  {
+   "src": "fl-day3",
+   "n": 43
+  },
+  {
+   "src": "fl-day3",
+   "n": 44
+  },
+  {
+   "src": "fl-day3",
+   "n": 45
+  },
+  {
+   "src": "fl-day3",
+   "n": 46
+  },
+  {
+   "src": "fl-day3",
+   "n": 47
+  },
+  {
+   "src": "fl-day3",
+   "n": 48
+  },
+  {
+   "src": "fl-day3",
+   "n": 49
+  },
+  {
+   "src": "fl-day3",
+   "n": 50
+  },
+  {
+   "src": "fl-day3",
+   "n": 51
+  },
+  {
+   "src": "fl-day3",
+   "n": 52
+  },
+  {
+   "src": "fl-day3",
+   "n": 53
+  },
+  {
+   "src": "fl-day3",
+   "n": 54
+  },
+  {
+   "src": "fl-day3",
+   "n": 55
+  },
+  {
+   "src": "fl-day3",
+   "n": 56
+  },
+  {
+   "src": "fl-day3",
+   "n": 57
+  },
+  {
+   "src": "fl-day3",
+   "n": 58
+  },
+  {
+   "src": "fl-day3",
+   "n": 59
+  },
+  {
+   "src": "fl-day3",
+   "n": 60
+  },
+  {
+   "src": "fl-day3",
+   "n": 61
+  },
+  {
+   "src": "fl-day3",
+   "n": 62
+  },
+  {
+   "src": "fl-day3",
+   "n": 63
+  },
+  {
+   "src": "fl-day3",
+   "n": 64
+  },
+  {
+   "src": "fl-day3",
+   "n": 65
+  },
+  {
+   "src": "fl-day3",
+   "n": 66
+  },
+  {
+   "src": "fl-day3",
+   "n": 67
+  },
+  {
+   "src": "fl-day3",
+   "n": 68
+  },
+  {
+   "src": "fl-day3",
+   "n": 69
+  },
+  {
+   "src": "fl-day3",
+   "n": 70
+  },
+  {
+   "src": "fl-day3",
+   "n": 71
+  },
+  {
+   "src": "fl-day3",
+   "n": 72
+  },
+  {
+   "src": "fl-day3",
+   "n": 73
+  },
+  {
+   "src": "fl-day3",
+   "n": 74
+  },
+  {
+   "src": "fl-day3",
+   "n": 75
+  },
+  {
+   "src": "fl-day3",
+   "n": 76
+  },
+  {
+   "src": "fl-day3",
+   "n": 77
+  },
+  {
+   "src": "fl-day3",
+   "n": 78
+  },
+  {
+   "src": "fl-day3",
+   "n": 79
+  },
+  {
+   "src": "fl-day3",
+   "n": 80
+  },
+  {
+   "src": "fl-day3",
+   "n": 81
+  },
+  {
+   "src": "fl-day3",
+   "n": 82
+  },
+  {
+   "src": "fl-day3",
+   "n": 83
+  },
+  {
+   "src": "fl-day3",
+   "n": 84
+  },
+  {
+   "src": "fl-day3",
+   "n": 85
+  },
+  {
+   "src": "fl-day3",
+   "n": 86
+  },
+  {
+   "src": "fl-day3",
+   "n": 87
+  },
+  {
+   "src": "fl-day3",
+   "n": 88
+  },
+  {
+   "src": "fl-day3",
+   "n": 89
+  },
+  {
+   "src": "fl-day3",
+   "n": 90
+  },
+  {
+   "src": "fl-day3",
+   "n": 91
+  },
+  {
+   "src": "fl-day3",
+   "n": 92
+  },
+  {
+   "src": "fl-day3",
+   "n": 93
+  },
+  {
+   "src": "fl-day3",
+   "n": 94
+  },
+  {
+   "src": "fl-day3",
+   "n": 95
+  },
+  {
+   "src": "fl-day3",
+   "n": 96
+  },
+  {
+   "src": "fl-day3",
+   "n": 97
+  },
+  {
+   "src": "fl-day3",
+   "n": 98
+  },
+  {
+   "src": "fl-day3",
+   "n": 99
+  },
+  {
+   "src": "fl-day3",
+   "n": 100
+  },
+  {
+   "src": "fl-day3",
+   "n": 101
+  },
+  {
+   "src": "fl-day3",
+   "n": 102
+  },
+  {
+   "src": "fl-day3",
+   "n": 103
+  },
+  {
+   "src": "fl-day3",
+   "n": 104
+  },
+  {
+   "src": "fl-day3",
+   "n": 105
+  },
+  {
+   "src": "fl-day3",
+   "n": 106
+  },
+  {
+   "src": "fl-day3",
+   "n": 107
+  },
+  {
+   "src": "fl-day3",
+   "n": 108
+  },
+  {
+   "src": "fl-day3",
+   "n": 109
+  },
+  {
+   "src": "fl-day3",
+   "n": 110
+  },
+  {
+   "src": "fl-day3",
+   "n": 111
+  },
+  {
+   "src": "fl-day3",
+   "n": 112
+  }
+ ],
+ "titles": [
+  "Family Law Training Day 3",
+  "Objective",
+  "Training Agenda",
+  "Divorce: Definition",
+  "Types of Divorce",
+  "Process of Divorce (Steps 1-3)",
+  "Process of Divorce (Steps 4-7)",
+  "Licensed Legal Practitioners (LLPs)",
+  "LLPs: Scope of Practice",
+  "LLPs: Document Preparation and Filing",
+  "LLPs: Legal Advice and Consultation",
+  "LLPs: Negotiations and Mediations",
+  "LLPs: Support in Family Law Matters",
+  "Paralegals: Limits",
+  "Paralegal Duties: Document Preparation",
+  "Paralegal Duties: Client Communication",
+  "Paralegal Duties: Legal Research",
+  "Paralegal Duties: Filing and Organizing",
+  "Paralegal Duties: Trial Preparation",
+  "Paralegal Duties: Administrative Support",
+  "Child Custody: Definition",
+  "Child Support: Definition",
+  "Determining Child Support: State Guidelines",
+  "State Guidelines: Income Shares Model",
+  "State Guidelines: Percentage of Income Model",
+  "Factors: Income of Both Parents",
+  "Factors: Child's Needs",
+  "Factors: Parenting Time",
+  "Factors: Healthcare",
+  "Modification of Child Support",
+  "Enforcement of Child Support",
+  "Important Considerations: Parental Communication",
+  "Important Considerations: Legal Assistance",
+  "Important Considerations: Best Interests of the Child",
+  "Guardian ad Litem (GAL): Definition",
+  "GAL: Key Roles",
+  "GAL: Responsibilities",
+  "GAL: Requirements (Qualifications)",
+  "GAL: Requirements (Child's Voice)",
+  "DCFS in Juvenile Cases",
+  "Key Roles of DCFS: Child Protection",
+  "Key Roles of DCFS: Supervising Family Welfare",
+  "Key Roles of DCFS: Court Involvement",
+  "Key Roles of DCFS: Foster Care and Adoption",
+  "Key Roles of DCFS: Juvenile Justice Cases",
+  "Key Roles of DCFS: Collaborating with Agencies",
+  "DCFS Role in Court",
+  "Importance of DCFS",
+  "Importance of DCFS: Summary",
+  "Alimony / Spousal Support: Definition",
+  "Types of Alimony: Temporary",
+  "Types of Alimony: Rehabilitative",
+  "Types of Alimony: Permanent",
+  "Types of Alimony: Reimbursement",
+  "Types of Alimony: Lump-Sum",
+  "Factors: Length of the Marriage",
+  "Factors: Contributions",
+  "Factors: Earning Capacity",
+  "Factors: Standard of Living",
+  "Factors: Age and Health",
+  "Factors: Financial and Property Distribution",
+  "Factors: Conduct of the Parties",
+  "Alimony Modification",
+  "Alimony Termination",
+  "Alimony and Death",
+  "Enforcement of Alimony: Court Enforcement",
+  "Enforcement of Alimony: Contempt",
+  "Considerations: Document Financial Needs",
+  "Considerations: Seek Legal Counsel",
+  "Considerations: Negotiation",
+  "Debt Allocation: Definition",
+  "Marital vs. Separate Debt: Marital Debt",
+  "Marital vs. Separate Debt: Separate Debt",
+  "Factors: State Laws",
+  "Factors: Who Incurred the Debt",
+  "Factors: Ability to Pay",
+  "Common Marital Debt: Mortgage",
+  "Common Marital Debt: Credit Card",
+  "Common Marital Debt: Student Loans",
+  "Common Marital Debt: Car Loans",
+  "Common Marital Debt: Personal Loans",
+  "Considerations and Tips: Documentation",
+  "Considerations and Tips: Negotiation and Settlement",
+  "Considerations and Tips: Impact on Future Finances",
+  "Considerations and Tips: Debt and Bankruptcy",
+  "Considerations and Tips: Enforcement",
+  "Other Court Proceedings in Family Law",
+  "Protective Orders",
+  "Types of Protective Orders: Domestic Violence",
+  "Types of Protective Orders: Emergency",
+  "Types of Protective Orders: Civil Harassment",
+  "Protective Orders Process",
+  "Paternity Actions",
+  "Paternity Actions: When Needed",
+  "Modification Proceedings",
+  "Reasons for Modification: Change in Income",
+  "Reasons for Modification: Changes in Custody",
+  "Reasons for Modification: Relocation",
+  "Modification Proceedings Process",
+  "Enforcement Actions",
+  "Common Enforcement Actions: Wage Garnishment",
+  "Enforcement Actions Process",
+  "Child Adoption Proceedings",
+  "Types of Adoption: Domestic",
+  "Types of Adoption: International",
+  "Types of Adoption: Step-Parent",
+  "Child Adoption Proceedings Process",
+  "Name Change Proceedings",
+  "Name Change: Reasons",
+  "Name Change Proceedings Process",
+  "Conclusion",
+  "Thank You"
+ ],
+ "handouts": {
+  "fl-day3": "/handouts/fl-day3.pdf"
+ },
+ "updates": {
+  "5": {
+   "kind": "Context added",
+   "title": "California has no fault divorce",
+   "text": "California is a no-fault state. A divorce may be based only on irreconcilable differences that have caused the irremediable breakdown of the marriage, or on permanent legal incapacity to make decisions. Misconduct such as infidelity is not a ground for divorce in California, although domestic violence can matter for custody and support.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 2310 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    }
+   ]
+  },
+  "6": {
+   "kind": "Context added",
+   "title": "California filing, response and waiting period",
+   "text": "In California the divorce starts with a Petition (form FL-100), and spouses may file without a lawyer. The respondent usually has 30 days after service to file a Response (FL-120), or the petitioner may ask for a default. A judgment cannot end the marriage until six months after service of the summons and petition or the respondent's appearance, whichever is first.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Respond to divorce papers",
+     "u": "https://selfhelp.courts.ca.gov/divorce/respond-options"
+    },
+    {
+     "t": "Cal. Family Code § 2339 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2339/"
+    }
+   ]
+  },
+  "7": {
+   "kind": "Context added",
+   "title": "California filing, response and waiting period",
+   "text": "In California the divorce starts with a Petition (form FL-100), and spouses may file without a lawyer. The respondent usually has 30 days after service to file a Response (FL-120), or the petitioner may ask for a default. A judgment cannot end the marriage until six months after service of the summons and petition or the respondent's appearance, whichever is first.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Respond to divorce papers",
+     "u": "https://selfhelp.courts.ca.gov/divorce/respond-options"
+    },
+    {
+     "t": "Cal. Family Code § 2339 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2339/"
+    }
+   ]
+  },
+  "8": {
+   "kind": "Context added",
+   "title": "California does not license LLPs",
+   "text": "Licensed legal paraprofessional programs exist only in some states, and California has no LLP license. The State Bar's paraprofessional proposal was paused by AB 2958 in 2022. In California, non-lawyers who prepare documents for self-represented people are registered Legal Document Assistants, and they may not give legal advice.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "State Bar of California: Archived Paraprofessional Program Working Group",
+     "u": "https://www.calbar.ca.gov/About-Us/Who-We-Are/Committees/California-Paraprofessional-Program-Working-Group"
+    },
+    {
+     "t": "Cal. Bus. & Prof. Code § 6400 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-6400/"
+    }
+   ]
+  },
+  "10": {
+   "kind": "Error corrected",
+   "title": "Typos and numbering",
+   "text": "Slide 8 read 'Not all firms has'; it now reads 'have'. Slides 10 to 13 read 'handled by attorney'; they now read 'by attorneys'. On slide 60 the Age and Health factor was numbered 4, repeating the number of Standard of Living; it is factor 5. (California's own spousal support factors, including age and health, are listed in Family Code 4320.)",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  "11": {
+   "kind": "Error corrected",
+   "title": "Typos and numbering",
+   "text": "Slide 8 read 'Not all firms has'; it now reads 'have'. Slides 10 to 13 read 'handled by attorney'; they now read 'by attorneys'. On slide 60 the Age and Health factor was numbered 4, repeating the number of Standard of Living; it is factor 5. (California's own spousal support factors, including age and health, are listed in Family Code 4320.)",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  "12": {
+   "kind": "Error corrected",
+   "title": "Typos and numbering",
+   "text": "Slide 8 read 'Not all firms has'; it now reads 'have'. Slides 10 to 13 read 'handled by attorney'; they now read 'by attorneys'. On slide 60 the Age and Health factor was numbered 4, repeating the number of Standard of Living; it is factor 5. (California's own spousal support factors, including age and health, are listed in Family Code 4320.)",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  "13": {
+   "kind": "Error corrected",
+   "title": "Typos and numbering",
+   "text": "Slide 8 read 'Not all firms has'; it now reads 'have'. Slides 10 to 13 read 'handled by attorney'; they now read 'by attorneys'. On slide 60 the Age and Health factor was numbered 4, repeating the number of Standard of Living; it is factor 5. (California's own spousal support factors, including age and health, are listed in Family Code 4320.)",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  "60": {
+   "kind": "Error corrected",
+   "title": "Typos and numbering",
+   "text": "Slide 8 read 'Not all firms has'; it now reads 'have'. Slides 10 to 13 read 'handled by attorney'; they now read 'by attorneys'. On slide 60 the Age and Health factor was numbered 4, repeating the number of Standard of Living; it is factor 5. (California's own spousal support factors, including age and health, are listed in Family Code 4320.)",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  "25": {
+   "kind": "Context added",
+   "title": "California's child support guideline",
+   "text": "California does not use a simple percentage-of-income model. It uses its own statewide uniform guideline formula, based on both parents' net disposable incomes and the higher earner's share of parenting time (CS = K[HN - (H%)(TN)]).",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4055 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4055/"
+    }
+   ]
+  },
+  "30": {
+   "kind": "Context added",
+   "title": "Modification is retroactive only to the filing date",
+   "text": "In California an order modifying or ending child or spousal support can be made retroactive only to the date the request was filed, or a later date. Clients should file as soon as circumstances change, because missed time usually cannot be recovered.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 3653 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-3653/"
+    }
+   ]
+  },
+  "45": {
+   "kind": "Error corrected",
+   "title": "Juvenile delinquency is handled by probation and the DA",
+   "text": "In California, juvenile delinquency (Welfare and Institutions Code 602) cases are started by the Probation Department or the District Attorney, and the probation officer supervises the youth. DCFS handles dependency (abuse and neglect) cases and stays involved only when a youth is also in the dependency system.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Juvenile justice court process",
+     "u": "https://selfhelp.courts.ca.gov/juvenile-justice/court-process"
+    }
+   ]
+  },
+  "47": {
+   "kind": "Context added",
+   "title": "Who petitions and who decides in dependency cases",
+   "text": "A dependency case is started when the county social worker files a petition with the juvenile court. The court, not DCFS, decides whether a child is removed and selects the permanent plan, such as adoption or legal guardianship.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Welf. & Inst. Code § 325 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/welfare-and-institutions-code/wic-sect-325/"
+    }
+   ]
+  },
+  "56": {
+   "kind": "Context added",
+   "title": "Length of marriage in California",
+   "text": "In California a marriage of 10 years or more (from marriage to separation) is presumed to be of long duration, and the court keeps jurisdiction over spousal support indefinitely. For shorter marriages, a reasonable period for the supported spouse to become self-supporting is generally one-half the length of the marriage.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4336 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4336/"
+    },
+    {
+     "t": "Cal. Family Code § 4320 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4320/"
+    }
+   ]
+  },
+  "64": {
+   "kind": "Error corrected",
+   "title": "What ends spousal support in California",
+   "text": "Unless the parties agree otherwise in writing, spousal support ends on the death of either party or the remarriage of the supported party. Cohabitation with a partner creates only a rebuttable presumption of decreased need, which can lead to a modification or termination. A payer's financial hardship is a reason to ask for a modification, not an automatic end.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 4337 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4337/"
+    },
+    {
+     "t": "Cal. Family Code § 4323 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-4323/"
+    }
+   ]
+  },
+  "79": {
+   "kind": "Context added",
+   "title": "Education loans in California",
+   "text": "In California, a loan incurred during the marriage for one spouse's education or training is not divided as a community debt. It is assigned to the spouse who received the education, and the community may be reimbursed for community funds spent on that education.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 2641 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2641/"
+    }
+   ]
+  },
+  "90": {
+   "kind": "Context added",
+   "title": "How long an EPO lasts in California",
+   "text": "A California Emergency Protective Order is requested by a law enforcement officer and expires at the end of the fifth court day or on the seventh calendar day after it is issued, whichever is earlier. A person who needs longer protection must ask the court for a restraining order; a temporary order then lasts until the hearing, usually within 21 days.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 6256 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-6256/"
+    },
+    {
+     "t": "Cal. Family Code § 242 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-242/"
+    },
+    {
+     "t": "California Courts Self-Help: Guide to Protective Orders",
+     "u": "https://selfhelp.courts.ca.gov/guide-protective-orders"
+    }
+   ]
+  },
+  "104": {
+   "kind": "Error corrected",
+   "title": "Wrong heading on the adoption slides",
+   "text": "These three slides describe types of adoption (domestic, international and stepparent) but were headed 'Common Enforcement Actions'. The heading now reads 'Types of Adoption'. California's self-help guide lists stepparent, independent, agency, international (intercountry), adult adoption and adoption to confirm parentage.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Guide to adoptions in California",
+     "u": "https://selfhelp.courts.ca.gov/adoptions"
+    }
+   ]
+  },
+  "105": {
+   "kind": "Error corrected",
+   "title": "Wrong heading on the adoption slides",
+   "text": "These three slides describe types of adoption (domestic, international and stepparent) but were headed 'Common Enforcement Actions'. The heading now reads 'Types of Adoption'. California's self-help guide lists stepparent, independent, agency, international (intercountry), adult adoption and adoption to confirm parentage.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Guide to adoptions in California",
+     "u": "https://selfhelp.courts.ca.gov/adoptions"
+    }
+   ]
+  },
+  "106": {
+   "kind": "Error corrected",
+   "title": "Wrong heading on the adoption slides",
+   "text": "These three slides describe types of adoption (domestic, international and stepparent) but were headed 'Common Enforcement Actions'. The heading now reads 'Types of Adoption'. California's self-help guide lists stepparent, independent, agency, international (intercountry), adult adoption and adoption to confirm parentage.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Guide to adoptions in California",
+     "u": "https://selfhelp.courts.ca.gov/adoptions"
+    }
+   ]
+  },
+  "108": {
+   "kind": "Error corrected",
+   "title": "A former name can be restored in the divorce itself",
+   "text": "The slide said a name change is possible only once the divorce is concluded. In California, the court must restore a party's birth or former name in the divorce or nullity judgment when that party asks, even if the petition did not request it. A separate court petition is needed only for other name changes; a name can also change on marriage through the marriage license.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code § 2080 (FindLaw, current as of Jan. 1, 2026)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2080/"
+    }
+   ]
+  }
+ }
+}

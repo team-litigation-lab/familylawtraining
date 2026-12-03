@@ -1,0 +1,711 @@
+{
+ "title": "Family Law Training · Day 2",
+ "sections": [
+  [
+   1,
+   3,
+   "Overview"
+  ],
+  [
+   4,
+   7,
+   "Sources of Family Law and Statutory Law"
+  ],
+  [
+   8,
+   13,
+   "Statutory Law: Divorce, Custody and Child Support"
+  ],
+  [
+   14,
+   19,
+   "Statutory Law: Adoption, Domestic Violence, Spousal Support and Reproductive Law"
+  ],
+  [
+   20,
+   25,
+   "Examples of Statutory Laws in Family Law"
+  ],
+  [
+   26,
+   31,
+   "Importance and Challenges of Statutory Law"
+  ],
+  [
+   32,
+   40,
+   "Case Law"
+  ],
+  [
+   41,
+   48,
+   "Administrative Rules"
+  ],
+  [
+   49,
+   54,
+   "Constitutional Law"
+  ],
+  [
+   55,
+   59,
+   "International Treaties"
+  ],
+  [
+   60,
+   69,
+   "Handling Family Law Cases: Consultation, Strategy and Filing"
+  ],
+  [
+   70,
+   76,
+   "Handling Family Law Cases: Discovery, Mediation and Court"
+  ],
+  [
+   77,
+   83,
+   "Normal Cases in Family Law"
+  ],
+  [
+   84,
+   98,
+   "Steps for Handling Normal Cases"
+  ]
+ ],
+ "sources": [
+  {
+   "src": "fl-day2",
+   "n": 1
+  },
+  {
+   "src": "fl-day2",
+   "n": 2
+  },
+  {
+   "src": "fl-day2",
+   "n": 3
+  },
+  {
+   "src": "fl-day2",
+   "n": 4
+  },
+  {
+   "src": "fl-day2",
+   "n": 5
+  },
+  {
+   "src": "fl-day2",
+   "n": 6
+  },
+  {
+   "src": "fl-day2",
+   "n": 7
+  },
+  {
+   "src": "fl-day2",
+   "n": 8
+  },
+  {
+   "src": "fl-day2",
+   "n": 9
+  },
+  {
+   "src": "fl-day2",
+   "n": 10
+  },
+  {
+   "src": "fl-day2",
+   "n": 11
+  },
+  {
+   "src": "fl-day2",
+   "n": 12
+  },
+  {
+   "src": "fl-day2",
+   "n": 13
+  },
+  {
+   "src": "fl-day2",
+   "n": 14
+  },
+  {
+   "src": "fl-day2",
+   "n": 15
+  },
+  {
+   "src": "fl-day2",
+   "n": 16
+  },
+  {
+   "src": "fl-day2",
+   "n": 17
+  },
+  {
+   "src": "fl-day2",
+   "n": 18
+  },
+  {
+   "src": "fl-day2",
+   "n": 19
+  },
+  {
+   "src": "fl-day2",
+   "n": 20
+  },
+  {
+   "src": "fl-day2",
+   "n": 21
+  },
+  {
+   "src": "fl-day2",
+   "n": 22
+  },
+  {
+   "src": "fl-day2",
+   "n": 23
+  },
+  {
+   "src": "fl-day2",
+   "n": 24
+  },
+  {
+   "src": "fl-day2",
+   "n": 25
+  },
+  {
+   "src": "fl-day2",
+   "n": 26
+  },
+  {
+   "src": "fl-day2",
+   "n": 27
+  },
+  {
+   "src": "fl-day2",
+   "n": 28
+  },
+  {
+   "src": "fl-day2",
+   "n": 29
+  },
+  {
+   "src": "fl-day2",
+   "n": 30
+  },
+  {
+   "src": "fl-day2",
+   "n": 31
+  },
+  {
+   "src": "fl-day2",
+   "n": 32
+  },
+  {
+   "src": "fl-day2",
+   "n": 33
+  },
+  {
+   "src": "fl-day2",
+   "n": 34
+  },
+  {
+   "src": "fl-day2",
+   "n": 35
+  },
+  {
+   "src": "fl-day2",
+   "n": 36
+  },
+  {
+   "src": "fl-day2",
+   "n": 37
+  },
+  {
+   "src": "fl-day2",
+   "n": 38
+  },
+  {
+   "src": "fl-day2",
+   "n": 39
+  },
+  {
+   "src": "fl-day2",
+   "n": 40
+  },
+  {
+   "src": "fl-day2",
+   "n": 41
+  },
+  {
+   "src": "fl-day2",
+   "n": 42
+  },
+  {
+   "src": "fl-day2",
+   "n": 43
+  },
+  {
+   "src": "fl-day2",
+   "n": 44
+  },
+  {
+   "src": "fl-day2",
+   "n": 45
+  },
+  {
+   "src": "fl-day2",
+   "n": 46
+  },
+  {
+   "src": "fl-day2",
+   "n": 47
+  },
+  {
+   "src": "fl-day2",
+   "n": 48
+  },
+  {
+   "src": "fl-day2",
+   "n": 49
+  },
+  {
+   "src": "fl-day2",
+   "n": 50
+  },
+  {
+   "src": "fl-day2",
+   "n": 51
+  },
+  {
+   "src": "fl-day2",
+   "n": 52
+  },
+  {
+   "src": "fl-day2",
+   "n": 53
+  },
+  {
+   "src": "fl-day2",
+   "n": 54
+  },
+  {
+   "src": "fl-day2",
+   "n": 55
+  },
+  {
+   "src": "fl-day2",
+   "n": 56
+  },
+  {
+   "src": "fl-day2",
+   "n": 57
+  },
+  {
+   "src": "fl-day2",
+   "n": 58
+  },
+  {
+   "src": "fl-day2",
+   "n": 59
+  },
+  {
+   "src": "fl-day2",
+   "n": 60
+  },
+  {
+   "src": "fl-day2",
+   "n": 61
+  },
+  {
+   "src": "fl-day2",
+   "n": 62
+  },
+  {
+   "src": "fl-day2",
+   "n": 63
+  },
+  {
+   "src": "fl-day2",
+   "n": 64
+  },
+  {
+   "src": "fl-day2",
+   "n": 65
+  },
+  {
+   "src": "fl-day2",
+   "n": 66
+  },
+  {
+   "src": "fl-day2",
+   "n": 67
+  },
+  {
+   "src": "fl-day2",
+   "n": 68
+  },
+  {
+   "src": "fl-day2",
+   "n": 69
+  },
+  {
+   "src": "fl-day2",
+   "n": 70
+  },
+  {
+   "src": "fl-day2",
+   "n": 71
+  },
+  {
+   "src": "fl-day2",
+   "n": 72
+  },
+  {
+   "src": "fl-day2",
+   "n": 73
+  },
+  {
+   "src": "fl-day2",
+   "n": 74
+  },
+  {
+   "src": "fl-day2",
+   "n": 75
+  },
+  {
+   "src": "fl-day2",
+   "n": 76
+  },
+  {
+   "src": "fl-day2",
+   "n": 77
+  },
+  {
+   "src": "fl-day2",
+   "n": 78
+  },
+  {
+   "src": "fl-day2",
+   "n": 79
+  },
+  {
+   "src": "fl-day2",
+   "n": 80
+  },
+  {
+   "src": "fl-day2",
+   "n": 81
+  },
+  {
+   "src": "fl-day2",
+   "n": 82
+  },
+  {
+   "src": "fl-day2",
+   "n": 83
+  },
+  {
+   "src": "fl-day2",
+   "n": 84
+  },
+  {
+   "src": "fl-day2",
+   "n": 85
+  },
+  {
+   "src": "fl-day2",
+   "n": 86
+  },
+  {
+   "src": "fl-day2",
+   "n": 87
+  },
+  {
+   "src": "fl-day2",
+   "n": 88
+  },
+  {
+   "src": "fl-day2",
+   "n": 89
+  },
+  {
+   "src": "fl-day2",
+   "n": 90
+  },
+  {
+   "src": "fl-day2",
+   "n": 91
+  },
+  {
+   "src": "fl-day2",
+   "n": 92
+  },
+  {
+   "src": "fl-day2",
+   "n": 93
+  },
+  {
+   "src": "fl-day2",
+   "n": 94
+  },
+  {
+   "src": "fl-day2",
+   "n": 95
+  },
+  {
+   "src": "fl-day2",
+   "n": 96
+  },
+  {
+   "src": "fl-day2",
+   "n": 97
+  },
+  {
+   "src": "fl-day2",
+   "n": 98
+  }
+ ],
+ "titles": [
+  "Family Law - Training Day 2",
+  "Objective",
+  "Training Agenda",
+  "Sources of Family Law",
+  "Statutory Law: Definition",
+  "Statutory Law: Marriage and Domestic Partnerships",
+  "Statutory Law: Domestic Partnerships and Civil Unions",
+  "Statutory Law: Divorce and Separation",
+  "Statutory Law: Child Custody and Visitation",
+  "Statutory Law: Parenting Plans",
+  "Statutory Law: Child Support Guidelines",
+  "Statutory Law: Enforcement of Child Support",
+  "Statutory Law: Child Support Agencies",
+  "Statutory Law: Adoption Statutes",
+  "Statutory Law: Interstate Adoption",
+  "Statutory Law: Domestic Violence Laws",
+  "Statutory Law: Mandatory Reporting",
+  "Statutory Law: Alimony or Spousal Support",
+  "Statutory Law: Reproductive Law",
+  "Examples of Statutory Laws: FMLA",
+  "Examples of Statutory Laws: UCCJEA",
+  "Examples of Statutory Laws: UCCJEA Home State Example",
+  "Examples of Statutory Laws: Domestic Violence Prevention Acts",
+  "Examples of Statutory Laws: CAPTA",
+  "Examples of Statutory Laws: Adoption and Safe Families Act",
+  "Importance of Statutory Law: Predictability and Stability",
+  "Importance of Statutory Law: Uniformity",
+  "Importance of Statutory Law: Legal Protections",
+  "Challenges in Statutory Family Law: State Variability",
+  "Challenges in Statutory Family Law: Complexity",
+  "Challenges in Statutory Family Law: Changing Social Norms",
+  "Case Law: Definition",
+  "Case Law: Divorce and Separation",
+  "Case Law: Child Custody and Visitation",
+  "Case Law: Child Support",
+  "Case Law: Adoption",
+  "Case Law: Domestic Violence",
+  "Case Law: Marriage and Annulment",
+  "Case Law: Same-Sex Marriage and Parenting",
+  "Case Law: Paternity and Parental Rights",
+  "Administrative Rules",
+  "Administrative Rules: Force of Law",
+  "Components of Administrative Rules (1)",
+  "Components of Administrative Rules (2)",
+  "Examples of Administrative Rules (1)",
+  "Examples of Administrative Rules (2)",
+  "Administrative Rulemaking Process (1)",
+  "Administrative Rulemaking Process (2)",
+  "Constitutional Law",
+  "Key Elements of Constitutional Law: Separation of Powers",
+  "Key Elements of Constitutional Law: Federalism",
+  "Key Elements of Constitutional Law: Civil Liberties",
+  "Key Elements of Constitutional Law: Constitutional Provisions",
+  "Key Elements of Constitutional Law: Judicial Review",
+  "International Treaties",
+  "Characteristics of Treaties: Bilateral Treaties",
+  "Characteristics of Treaties: Multilateral Treaties",
+  "Characteristics of Treaties: Charters or Conventions",
+  "Characteristics of Treaties: Key Features",
+  "Handling Family Law Cases",
+  "Handling Family Law Cases: The Legal Assistant's Role",
+  "Steps to Handle Family Law Cases: 1. Initial Consultation",
+  "Steps to Handle Family Law Cases: 1. Set Expectations",
+  "Steps to Handle Family Law Cases: 2. Legal Research",
+  "Steps to Handle Family Law Cases: 2. Define Objectives",
+  "Steps to Handle Family Law Cases: 2. Develop a Plan",
+  "Steps to Handle Family Law Cases: 3. Petitions and Complaints",
+  "Steps to Handle Family Law Cases: 3. Motions",
+  "Steps to Handle Family Law Cases: 3. Responses",
+  "Steps to Handle Family Law Cases: 4. Gather Evidence",
+  "Steps to Handle Family Law Cases: 4. Use Formal Tools",
+  "Steps to Handle Family Law Cases: 4. Document Review",
+  "Steps to Handle Family Law Cases: 5. Explore Settlement",
+  "Steps to Handle Family Law Cases: 5. Attend Mediation",
+  "Steps to Handle Family Law Cases: 6. Prepare for Hearings",
+  "Steps to Handle Family Law Cases: 6. Present the Case",
+  "Normal Cases",
+  "Normal Cases in Family Law: Divorce",
+  "Normal Cases in Family Law: Child Custody and Support",
+  "Normal Cases in Family Law: Road Map for Child Custody and Support Cases",
+  "Normal Cases in Family Law: Spousal Support",
+  "Normal Cases in Family Law: Adoption",
+  "Normal Cases in Family Law: Adoption (repeated)",
+  "Steps for Handling Normal Cases: 1. Understand the Problem",
+  "Steps for Handling Normal Cases: 1. Determine Jurisdiction",
+  "Steps for Handling Normal Cases: 1. Assess the Merits",
+  "Steps for Handling Normal Cases: 1. Set Expectations",
+  "Steps for Handling Normal Cases: 2. Demand Letters or Notices",
+  "Steps for Handling Normal Cases: 2. Negotiation",
+  "Steps for Handling Normal Cases: 3. Drafting Pleadings",
+  "Steps for Handling Normal Cases: 3. Serving Notices",
+  "Steps for Handling Normal Cases: 4. Information Exchange",
+  "Steps for Handling Normal Cases: 4. Evidence Collection",
+  "Steps for Handling Normal Cases: 5. Settlement",
+  "Steps for Handling Normal Cases: 5. Trial Preparation",
+  "Steps for Handling Normal Cases: 6. Enforcement",
+  "Steps for Handling Normal Cases: 6. Appeals",
+  "Thank You"
+ ],
+ "handouts": {
+  "fl-day2": "/handouts/fl-day2.pdf"
+ },
+ "updates": {
+  "8": {
+   "kind": "Context added",
+   "title": "California is a no-fault divorce state",
+   "text": "The slide's fault-based examples (adultery, cruelty) apply only in some states. In California, a dissolution or legal separation can be based only on irreconcilable differences that have caused the irremediable breakdown of the marriage, or on permanent legal incapacity to make decisions (Family Code section 2310). No one has to prove wrongdoing. The slide now says this.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code section 2310 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-2310/"
+    },
+    {
+     "t": "Superior Court of San Francisco: Divorce, Separation and Annulment",
+     "u": "https://sf.courts.ca.gov/self-help/divorce-separation-annulment"
+    }
+   ]
+  },
+  "13": {
+   "kind": "Context added",
+   "title": "ORS is Utah's agency; California uses DCSS",
+   "text": "The Office of Recovery Services (ORS) is Utah's child support agency. In California, the Department of Child Support Services (DCSS) and the local child support agencies establish parentage, get and change support and medical support orders, find missing parents, and collect and track payments. They do not handle custody, visitation, divorce, restraining orders or spousal support, and they do not represent either parent. The slide now names the California agency.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Department of Child Support Services",
+     "u": "https://childsupport.ca.gov/"
+    }
+   ]
+  },
+  "22": {
+   "kind": "Context added",
+   "title": "The UCCJEA home-state rule is six consecutive months",
+   "text": "The home-state test is not simply six months in the state. The child must have lived in the state with a parent (or a person acting as a parent) for at least six consecutive months immediately before the custody case is filed. For a child under six months old, it is the state where the child has lived since birth, and temporary absences count as part of the period. California's version is Family Code section 3402(g), matching Utah's. The slide wording is corrected.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Family Code section 3402 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-3402/"
+    }
+   ]
+  },
+  "42": {
+   "kind": "Error corrected",
+   "title": "Grammar: 'It cover' should be 'They cover'",
+   "text": "The second sentence refers to administrative rules (plural), so it should read 'They cover areas too specific or technical to be addressed directly by legislatures.'",
+   "reviewed": "December 3, 2026",
+   "sources": []
+  },
+  "59": {
+   "kind": "Context added",
+   "title": "How states become bound by treaties, and the U.S. and the Vienna Convention",
+   "text": "Signature and ratification are not the only way to join a treaty. Under Article 11 of the Vienna Convention on the Law of Treaties, consent can also be given by acceptance, approval or accession, among other means. The United States signed the Vienna Convention in 1970 but has never ratified it, although it treats much of it as customary international law. The slide now reflects both points.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Vienna Convention on the Law of Treaties (UN text), Article 11",
+     "u": "https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf"
+    },
+    {
+     "t": "Cornell LII: Vienna Convention on the Law of Treaties",
+     "u": "https://www.law.cornell.edu/wex/vienna_convention_on_the_law_of_treaties"
+    }
+   ]
+  },
+  "63": {
+   "kind": "Context added",
+   "title": "Possible outcomes are discussed by the attorney",
+   "text": "Explaining potential outcomes, such as likely custody decisions or settlement value, is legal advice. In California a paralegal works under the direction and supervision of an attorney and may not provide legal advice (Business and Professions Code section 6450). The legal assistant can help prepare cost estimates and timelines, but the attorney explains the process, outcomes and fees to the client. Slides 63 and 87 now say this.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Business and Professions Code section 6450 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-6450/"
+    }
+   ]
+  },
+  "87": {
+   "kind": "Context added",
+   "title": "Possible outcomes are discussed by the attorney",
+   "text": "Explaining potential outcomes, such as likely custody decisions or settlement value, is legal advice. In California a paralegal works under the direction and supervision of an attorney and may not provide legal advice (Business and Professions Code section 6450). The legal assistant can help prepare cost estimates and timelines, but the attorney explains the process, outcomes and fees to the client. Slides 63 and 87 now say this.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "Cal. Business and Professions Code section 6450 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-6450/"
+    }
+   ]
+  },
+  "66": {
+   "kind": "Error corrected",
+   "title": "Grammar fixes",
+   "text": "Slide 66: 'ensuring the process is runs smoothly' is corrected to 'ensuring the process runs smoothly'. Slide 71: 'Legal Assistants helps' is corrected to 'Legal Assistants help'.",
+   "reviewed": "December 3, 2026",
+   "sources": []
+  },
+  "71": {
+   "kind": "Error corrected",
+   "title": "Grammar fixes",
+   "text": "Slide 66: 'ensuring the process is runs smoothly' is corrected to 'ensuring the process runs smoothly'. Slide 71: 'Legal Assistants helps' is corrected to 'Legal Assistants help'.",
+   "reviewed": "December 3, 2026",
+   "sources": []
+  },
+  "80": {
+   "kind": "Context added",
+   "title": "The custody road map is a Utah court chart",
+   "text": "This flowchart comes from the Utah courts (note the '21 days (in UT)' answer deadline). In California, a custody and support case between parents who are not married usually starts with a Petition for Custody and Support of Minor Children (FL-260), or a Petition to Determine Parental Relationship (FL-200) if parentage is not yet established. The other parent has 30 days after service to respond, and contested custody or visitation issues must be sent to mediation (Family Code section 3170). The slide is now labelled as a Utah example.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Serve your papers (30 days to respond)",
+     "u": "https://www.selfhelp.courts.ca.gov/node/106"
+    },
+    {
+     "t": "California Courts Self-Help: Form FL-260",
+     "u": "https://selfhelp.courts.ca.gov/jcc-form/FL-260"
+    },
+    {
+     "t": "Cal. Family Code section 3170 (FindLaw)",
+     "u": "https://codes.findlaw.com/ca/family-code/fam-sect-3170/"
+    }
+   ]
+  },
+  "91": {
+   "kind": "Context added",
+   "title": "The first papers must be served personally; e-service needs consent",
+   "text": "Electronic service is not the general rule. The summons and petition (the first papers) generally must be personally served by someone at least 18 who is not a party to the case. Later documents can be served by mail or other permitted methods, and electronically only when the person has consented to electronic service or the court requires it under Code of Civil Procedure section 1010.6 and Rule of Court 2.251. Self-represented parties are served by non-electronic methods unless they affirmatively consent. The slide is corrected.",
+   "reviewed": "December 3, 2026",
+   "sources": [
+    {
+     "t": "California Courts Self-Help: Serving court papers",
+     "u": "https://selfhelp.courts.ca.gov/court-basics/service"
+    },
+    {
+     "t": "California Rules of Court, rule 2.251 (Electronic service)",
+     "u": "https://courts.ca.gov/cms/rules/index.cfm?title=two&linkid=rule2_251"
+    }
+   ]
+  }
+ }
+}
