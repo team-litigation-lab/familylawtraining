@@ -1,0 +1,160 @@
+/* =====================================================================================================================
+   LSH Nexus design standard (visual layer only)
+   The brand tokens, type and component looks of the LSH Nexus master standard, laid over the course's existing markup.
+   Loaded last; every rule is scoped under N (three :not(#id) steps) so it outranks the earlier layers' !important rules.
+   Nothing here changes a route, a button's action, a stored key or the scoring: only colour, type, radius and spacing.
+   ===================================================================================================================== */
+:root{
+  --nx-navy:#1A2238; --nx-navy2:#1E2742; --nx-slate:#253052; --nx-slate2:#2B3654;
+  --nx-gold:#E8B84B; --nx-gold2:#E5A93B; --nx-gold-grad:linear-gradient(135deg,#E8B84B 0%,#D49A2A 100%);
+  --nx-orange:#D97724; --nx-canvas:#F4F6F9; --nx-white:#FFFFFF;
+  --nx-ink:#1A2238; --nx-body:#1E293B; --nx-muted:#64748B; --nx-line:#E2E8F0; --nx-line2:#CBD5E1;
+  --nx-on-dark2:#CBD5E1; --nx-sub:#E2E8F0;
+  --nx-ui:'Plus Jakarta Sans','Inter',system-ui,sans-serif; --nx-serif:'Merriweather',Georgia,serif; --nx-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+
+/* ---------- canvas: soft cool off-white over a faint, desaturated photo watermark ---------- */
+html:root body:not(#n1):not(#n2):not(#n3){background:var(--nx-canvas) !important;font-family:var(--nx-ui) !important;color:var(--nx-body) !important;}
+html:root body:not(#n1):not(#n2):not(#n3)::before{opacity:.14 !important;filter:grayscale(1) contrast(.9) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(button,input,select,textarea,.btn){font-family:var(--nx-ui) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.mono,.step-count,.num,.di-strip small,.stat .num){font-variant-numeric:tabular-nums !important;}
+
+/* ---------- 1. the top bar: 56px midnight navy, the LSH monogram top-left, the gold track title, a pill dock ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) .topbar{background:var(--nx-navy) !important;background-image:none !important;box-shadow:0 1px 0 rgba(255,255,255,.12),0 6px 18px -10px rgba(10,14,30,.6) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar-inner{min-height:56px !important;padding-top:6px !important;padding-bottom:6px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .brand{gap:14px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .brand .brand-mark,
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .brand .brand-mark.brand-logo{display:block !important;height:44px !important;width:auto !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .brand-text b{font-family:var(--nx-ui) !important;font-size:15px !important;font-weight:800 !important;letter-spacing:.08em !important;text-transform:uppercase !important;
+  background:none !important;-webkit-background-clip:border-box !important;background-clip:border-box !important;-webkit-text-fill-color:var(--nx-gold) !important;color:var(--nx-gold) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .who{color:var(--nx-on-dark2) !important;font-weight:600 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .nav{background:rgba(255,255,255,.06) !important;border:1px solid rgba(255,255,255,.12) !important;border-radius:10px !important;padding:4px !important;gap:2px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .nav > :is(button,a){border-radius:9999px !important;font-size:13px !important;font-weight:700 !important;color:#fff !important;background:transparent !important;border:1px solid transparent !important;padding:7px 13px !important;box-shadow:none !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .nav > :is(button,a):hover{background:var(--nx-slate) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .nav > button.active{background:var(--nx-gold-grad) !important;color:var(--nx-navy) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .topbar .nav > .nav-portal{border-color:rgba(255,255,255,.4) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .mobile-menu-btn{border-radius:9999px !important;}
+
+/* ---------- the footer ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) .footer-note{background:var(--nx-navy) !important;color:var(--nx-on-dark2) !important;border-top:3px solid var(--nx-gold) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .footer-note :is(b,span){color:var(--nx-on-dark2) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .footer-note b{color:#fff !important;}
+
+/* ---------- 2. the dashboard hero: navy, a warm amber glow on the right, the 64px monogram, the serif title between sparkles ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-top{border-radius:14px !important;border:1px solid rgba(255,255,255,.12) !important;
+  background:radial-gradient(120% 140% at 100% 50%,rgba(232,184,75,.22) 0%,rgba(232,184,75,0) 45%),var(--nx-navy) !important;box-shadow:0 14px 30px -18px rgba(26,34,56,.7) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .lsh-hero-logo{height:88px !important;width:auto !important;margin-left:24px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero .eyebrow{font-family:var(--nx-ui) !important;font-size:11.5px !important;font-weight:700 !important;letter-spacing:.08em !important;text-transform:uppercase !important;
+  color:var(--nx-gold) !important;background:rgba(232,184,75,.1) !important;border:1px solid rgba(232,184,75,.45) !important;border-radius:9999px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero h1{font-family:var(--nx-serif) !important;font-weight:700 !important;font-size:28px !important;letter-spacing:-.01em !important;color:#fff !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero h1 .hl{color:#fff !important;-webkit-text-fill-color:#fff !important;background:none !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .hero-spark path{fill:var(--nx-gold) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero p:not(.eyebrow){font-family:var(--nx-ui) !important;font-size:14px !important;font-weight:600 !important;color:var(--nx-sub) !important;}
+
+/* ---------- the onboarding card (🧰 Know Your Tools): slate navy, a white-outlined pill title, a gold Start → ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .kt-card{background:var(--nx-navy2) !important;border:1px solid rgba(255,255,255,.12) !important;border-left:4px solid var(--nx-gold) !important;border-radius:14px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .kt-card b{display:inline-block !important;align-self:flex-start !important;font-family:var(--nx-ui) !important;font-size:16px !important;font-weight:700 !important;color:#fff !important;
+  border:1px solid rgba(255,255,255,.75) !important;border-radius:9999px !important;padding:4px 16px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .kt-card small{font-family:var(--nx-ui) !important;color:var(--nx-on-dark2) !important;font-weight:600 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .kt-card .btn.btn-ghost{background:var(--nx-gold-grad) !important;color:var(--nx-navy) !important;border:0 !important;border-radius:9999px !important;font-weight:800 !important;min-width:150px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .kt-card .btn.btn-ghost:hover{filter:brightness(1.06) !important;}
+
+/* ---------- lesson (Day) cards: white, 12px, a 1.5px line, a gold top line, a navy action bar ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean{background:#fff !important;background-image:none !important;border:1.5px solid var(--nx-line) !important;border-top:3px solid var(--nx-gold) !important;border-radius:12px !important;
+  box-shadow:0 10px 22px -16px rgba(26,34,56,.45) !important;padding:0 !important;overflow:hidden !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean::before,
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean::after{display:none !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .module-head{background:#fff !important;border:0 !important;padding:12px 12px 6px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mh-day{font-family:var(--nx-ui) !important;font-size:11.5px !important;font-weight:800 !important;letter-spacing:.08em !important;color:#9A6A0C !important;background-color:#fff !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mh-title{font-family:var(--nx-ui) !important;font-size:15.5px !important;font-weight:700 !important;color:var(--nx-ink) !important;background:none !important;border:0 !important;box-shadow:none !important;text-align:center !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mc-grid{border-radius:0 !important;background:var(--nx-navy) !important;gap:0 !important;margin:0 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mc-grid > .module-start-btn{background:var(--nx-navy) !important;color:var(--nx-gold) !important;font-weight:800 !important;letter-spacing:.1em !important;border-radius:0 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mc-grid > .module-start-btn:hover{background:var(--nx-slate) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mc-grid > .module-finish-btn{background:#F8FAFC !important;color:var(--nx-ink) !important;border-radius:0 !important;border:0 !important;border-top:1px solid var(--nx-line) !important;
+  font-size:11.5px !important;font-weight:700 !important;letter-spacing:.04em !important;text-transform:uppercase !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .mc-grid > .module-finish-btn + .module-finish-btn{border-left:1px solid var(--nx-line) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .module-card.mc-clean .dc-status{color:var(--nx-muted) !important;}
+
+/* ---------- the KPI band: navy split tiles ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-side{background:var(--nx-navy) !important;background-image:none !important;border-radius:14px !important;border:1px solid rgba(255,255,255,.12) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-side .stat{background:var(--nx-navy2) !important;border:1px solid rgba(255,255,255,.12) !important;border-radius:12px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-side .stat .num{font-family:var(--nx-ui) !important;font-weight:800 !important;color:#fff !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-side .stat .lbl{font-family:var(--nx-ui) !important;color:var(--nx-on-dark2) !important;letter-spacing:.06em !important;}
+html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-side .stat-link{border-color:var(--nx-gold2) !important;}
+
+/* ---------- 3. a day's Objectives page (Before you start) ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) .di-card{border-radius:14px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .di-kicker{font-family:var(--nx-ui) !important;letter-spacing:.08em !important;color:#8A5A00 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .di-title{font-family:var(--nx-serif) !important;font-weight:700 !important;color:var(--nx-ink) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .day-headline h1{font-family:var(--nx-ui) !important;font-weight:800 !important;color:var(--nx-ink) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .day-headline .mono{font-family:var(--nx-mono) !important;color:#8A5A00 !important;}
+
+/* ---------- 4. the lesson player: navy title block (left, gold 60x3 bar), slate sub-banner, a light dock ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) .stage{background:var(--nx-navy) !important;background-image:none !important;border-radius:14px !important;border:1px solid rgba(255,255,255,.12) !important;box-shadow:0 16px 32px -20px rgba(26,34,56,.8) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .corner{display:none !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-title{font-family:var(--nx-ui) !important;font-size:22px !important;font-weight:800 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;text-align:left !important;letter-spacing:-.01em !important;
+  position:relative !important;padding-bottom:10px !important;margin-bottom:10px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-title::after{content:"" !important;position:absolute !important;left:0 !important;bottom:0 !important;width:60px !important;height:3px !important;background:var(--nx-gold) !important;border-radius:2px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-banner{order:-1 !important;font-family:var(--nx-ui) !important;font-size:11.5px !important;font-weight:700 !important;letter-spacing:.08em !important;text-transform:uppercase !important;text-align:left !important;
+  color:var(--nx-gold) !important;background:var(--nx-slate2) !important;border:0 !important;border-bottom:2px solid var(--nx-gold) !important;border-radius:8px !important;padding:7px 12px !important;margin:0 0 10px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-banner::before,
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-banner::after{display:none !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-chiprow{justify-content:flex-start !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-chip{background:#fff !important;color:var(--nx-ink) !important;border:1px solid var(--nx-line2) !important;border-radius:9999px !important;font-size:12.5px !important;font-weight:700 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .frame{border-radius:12px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage :is(.qa-list,.guide,.lab-box,.done-box,.doc-frame){border-radius:12px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage :is(.tool-card,.agenda-item){border-radius:12px !important;border-top-color:var(--nx-gold) !important;}
+
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar{background:#F8FAFC !important;background-image:none !important;border:1px solid var(--nx-line) !important;border-radius:12px !important;box-shadow:0 10px 24px -18px rgba(26,34,56,.6) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .btn{border-radius:9999px !important;font-weight:700 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .btn.btn-ghost{background:#fff !important;color:var(--nx-ink) !important;border:1px solid var(--nx-line2) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .btn.btn-orange{background:#fff !important;color:var(--nx-ink) !important;border:1px solid var(--nx-gold2) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .next-btn{background:var(--nx-gold-grad) !important;color:var(--nx-navy) !important;border:0 !important;font-weight:800 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .step-count{font-family:var(--nx-mono) !important;color:var(--nx-muted) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .pb-next{display:inline-flex !important;flex-direction:column !important;justify-content:center !important;min-width:0 !important;max-width:240px !important;
+  background:var(--nx-navy) !important;border-radius:9999px !important;padding:5px 16px !important;line-height:1.2 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .pb-next small{font-size:9px !important;font-weight:800 !important;letter-spacing:.1em !important;text-transform:uppercase !important;color:var(--nx-gold) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar .pb-next b{font-size:12px !important;font-weight:700 !important;color:#fff !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;}
+@media (max-width:1499px){html:root body:not(#n1):not(#n2):not(#n3) .player-bar .pb-next{display:none !important;}}
+
+/* ---------- 5. the Scorecard, the Practice Lab and the Knowledge Check ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) :is(.page-hero,.sc-hero){background:radial-gradient(120% 140% at 100% 50%,rgba(232,184,75,.2) 0%,rgba(232,184,75,0) 45%),var(--nx-navy) !important;border-radius:14px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.page-hero,.sc-hero) h1{font-family:var(--nx-serif) !important;font-weight:700 !important;color:#fff !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.page-hero,.sc-hero) :is(.eyebrow,.kicker){color:var(--nx-gold) !important;border-radius:9999px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.card,.sc-card,.overlay-card){border-radius:14px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) textarea{border:1px solid var(--nx-line2) !important;border-radius:8px !important;}
+
+/* ---------- radii, uniformly: 14px outer cards, 12px directory cards, 8px inner bars, full pills ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) :is(.pill,.chip,.tag,.badge,.status-pill){border-radius:9999px !important;}
+
+/* ---------- the earlier layer's navy-to-orange frames give way to the Nexus navy / gold ---------- */
+html:root body:not(#n1):not(#n2):not(#n3) :is(.stage,.player-bar,.stage-shell)::before{display:none !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .player-bar::after{background-image:linear-gradient(90deg,#E8B84B,#D49A2A) !important;border-radius:9999px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-title{background-image:none !important;border-bottom:1px solid rgba(255,255,255,.12) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .stage-banner{align-self:stretch !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage-shell{background:var(--nx-navy) !important;border-radius:14px !important;border:1px solid rgba(255,255,255,.12) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage-shell .obj-wrap{border-radius:12px !important;box-shadow:inset 0 3px 0 #E8B84B !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage-bar .btn-primary{background:var(--nx-gold-grad) !important;color:var(--nx-navy) !important;border-radius:9999px !important;border:0 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage-bar .btn:not(.btn-primary){border-radius:9999px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .di-box{border-radius:12px !important;border:1.5px solid var(--nx-line) !important;box-shadow:inset 0 3px 0 #E8B84B,0 12px 26px -20px rgba(26,34,56,.6) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .di-box.di-navy{box-shadow:inset 0 3px 0 #1A2238,0 12px 26px -20px rgba(26,34,56,.6) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .di-box .obj-list li::before{background:var(--nx-gold2) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .di-strip > *{background:#FFFBEB !important;background-image:none !important;border:1px solid #FDE68A !important;border-radius:12px !important;}
+
+/* ---------- the shared colour tokens re-pointed at the Nexus palette (every earlier component follows) ---------- */
+html:root body:not(#n1):not(#n2):not(#n3){
+  --navy:#1A2238 !important; --navy-deep:#141B2E !important; --navy-soft:#2B3654 !important;
+  --orange:#E5A93B !important; --orange-soft:#F3D89A !important; --orange-deep:#B07A12 !important;
+  --dk-gold:#E8B84B !important; --dk-gold-soft:#F3D89A !important; --dk-navy:#1A2238 !important; --dk-navy-2:#2B3654 !important;
+  --bg:#F4F6F9 !important; --line:#E2E8F0 !important; --el-keel:inset 0 3px 0 #E8B84B !important; --g-navy:linear-gradient(135deg,#141B2E 0%,#1A2238 55%,#2B3654 100%) !important; --gold:#E8B84B !important; --gold-ink:#1A2238 !important;
+}
+/* the Knowledge Check / Practice Lab card: the serif title, gold accents, a gold Start */
+html:root body:not(#n1):not(#n2):not(#n3) .px-card{border-radius:14px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .px-card > h3{font-family:var(--nx-serif) !important;font-weight:700 !important;color:var(--nx-ink) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .px-opt{border-radius:8px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .stage .btn-primary:not(.next-btn){background:var(--nx-gold-grad) !important;color:var(--nx-navy) !important;border:0 !important;border-radius:9999px !important;box-shadow:0 8px 18px -10px rgba(212,154,42,.8) !important;}
+/* phones: no LSH logo in the hero (it is in the top bar), as the Portal does */
+@media (max-width:760px){html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .lsh-hero-logo{display:none !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero h1{font-size:22px !important;}}
+@media (max-width:760px){html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero{grid-template-columns:1fr !important;padding-left:0 !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero-text{grid-column:1 / -1 !important;text-align:center !important;}}
