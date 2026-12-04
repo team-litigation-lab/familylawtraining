@@ -191,3 +191,9 @@ html:root body:not(#n1):not(#n2):not(#n3) .stage .btn-primary:not(.next-btn){bac
   html:root body:not(#n1):not(#n2):not(#n3) .px-step .px-opts{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;}
   html:root body:not(#n1):not(#n2):not(#n3) .px-step .px-opts .px-opt{margin:0 !important;}
 }
+
+/* ---------- 🧰 Know Your Tools: four cards to a row (the last row centred) ---------- */
+@media (min-width:901px){
+  html:root body:not(#n1):not(#n2):not(#n3) .tools-grid{display:flex !important;flex-wrap:wrap !important;justify-content:center !important;gap:14px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .tools-grid > .tool-card{flex:0 0 calc((100% - 3 * 14px) / 4) !important;max-width:calc((100% - 3 * 14px) / 4) !important;}
+}
