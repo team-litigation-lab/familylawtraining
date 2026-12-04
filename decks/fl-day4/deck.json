@@ -83,7 +83,7 @@
   ],
   [
    93,
-   101,
+   100,
    "Legal Considerations, Challenges and Reforms"
   ]
  ],
@@ -487,10 +487,6 @@
   {
    "src": "fl-day4",
    "n": 100
-  },
-  {
-   "src": "fl-day4",
-   "n": 101
   }
  ],
  "titles": [
@@ -593,8 +589,7 @@
   "Challenges in Juvenile Law and Child Welfare: Balancing Rights",
   "Reforms and Recommendations (1)",
   "Reforms and Recommendations (2)",
-  "Conclusion",
-  "Thank You"
+  "Conclusion"
  ],
  "handouts": {
   "fl-day4": "/handouts/fl-day4.pdf"

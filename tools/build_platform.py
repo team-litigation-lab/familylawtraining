@@ -57,12 +57,22 @@ def notes_for(d, s, sec):
     return f"{lead}{text}"
 
 
+def lesson_slides(d):
+    """The deck the trainee steps through: the closing "Thank You" slide is left out (the day goes on to its Practice Lab and
+    Knowledge Check, so the day isn't finished there). It stays in the full-deck PDF handout."""
+    sl = d["slides"]
+    return sl[:-1] if sl and re.match(r"\s*thank you\b", sl[-1]["title"], re.I) else sl
+
+
 def write_deck(d):
     n = d["day"]
     deck = f"fl-day{n}"
     out = ROOT / "decks" / deck
     out.mkdir(parents=True, exist_ok=True)
-    slides = d["slides"]
+    slides = lesson_slides(d)
+    last = slides[-1]["n"]
+    for x in d["slides"][len(slides):]:   # a left-out slide's image goes too
+        (out / f"{x['n']:02d}.webp").unlink(missing_ok=True)
     if not NO_IMAGES:
         for old in out.glob("*.webp"):
             old.unlink()
@@ -74,7 +84,7 @@ def write_deck(d):
     notes = [notes_for(d, s, sec_of(s["n"])) for s in slides]
     spec = {
         "title": deck_title(n),
-        "sections": [[x["start"], x["end"], x["title"]] for x in d["sections"]],
+        "sections": [[x["start"], min(x["end"], last), x["title"]] for x in d["sections"] if x["start"] <= last],
         "sources": [{"src": deck, "n": s["n"]} for s in slides],
         "titles": [s["title"] for s in slides],
         "handouts": {deck: f"/handouts/{deck}.pdf"},
@@ -86,7 +96,7 @@ def write_deck(d):
     (out / "notes.json").write_text(json.dumps(notes, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "deck.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
     if not NO_IMAGES:
-        pages = [Image.open(ROOT / f"assets/slides/day{n}/{s['n']}.webp").convert("RGB").resize((1280, 720), Image.LANCZOS) for s in slides]
+        pages = [Image.open(ROOT / f"assets/slides/day{n}/{s['n']}.webp").convert("RGB").resize((1280, 720), Image.LANCZOS) for s in d["slides"]]
         (ROOT / "handouts").mkdir(exist_ok=True)
         pages[0].save(ROOT / f"handouts/{deck}.pdf", "PDF", save_all=True, append_images=pages[1:], resolution=96, quality=72)
     return deck
@@ -249,7 +259,7 @@ def course_day(d, deck):
              "note": "Every tool the family law legal assistant uses. Open each one now, and keep them to hand every day.",
              "items": TOOLS}] if n == 1 else []
     mods += [
-        {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(d["slides"])},
+        {"id": f"d{n}-deck", "kind": "slides", "deck": deck, "title": deck_title(n), "slides": len(lesson_slides(d))},
     ]
     mods += [
         {"id": f"d{n}-sim", "kind": "practice", "sim": f"fl{n}-sim", "title": d["practiceLab"]["title"], "label": "Practice Lab",

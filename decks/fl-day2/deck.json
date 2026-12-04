@@ -68,7 +68,7 @@
   ],
   [
    84,
-   98,
+   97,
    "Steps for Handling Normal Cases"
   ]
  ],
@@ -460,10 +460,6 @@
   {
    "src": "fl-day2",
    "n": 97
-  },
-  {
-   "src": "fl-day2",
-   "n": 98
   }
  ],
  "titles": [
@@ -563,8 +559,7 @@
   "Steps for Handling Normal Cases: 5. Settlement",
   "Steps for Handling Normal Cases: 5. Trial Preparation",
   "Steps for Handling Normal Cases: 6. Enforcement",
-  "Steps for Handling Normal Cases: 6. Appeals",
-  "Thank You"
+  "Steps for Handling Normal Cases: 6. Appeals"
  ],
  "handouts": {
   "fl-day2": "/handouts/fl-day2.pdf"

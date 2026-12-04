@@ -1320,18 +1320,6 @@ window.CS_DECKS = {
     "from": "Family Law Training · Day 1, slide 91",
     "handout": "/handouts/fl-day1.pdf",
     "notes": "Trust Balances: Financial Transparency: clients can track legal expenses accurately. Legal & Ethical Compliance: attorneys follow strict guidelines to protect client funds. Fair Asset Distribution: ensures equitable handling of financial matters in divorce and custody cases. Client Protection: prevents misuse or misallocation of client funds."
-   },
-   {
-    "n": 92,
-    "img": "/decks/fl-day1/92.webp",
-    "title": "Thank You!",
-    "section": "Trust Balances",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures beside scales of justice and a gavel."
-    ],
-    "from": "Family Law Training · Day 1, slide 92",
-    "handout": "/handouts/fl-day1.pdf",
-    "notes": "Trust Balances: Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures beside scales of justice and a gavel."
    }
   ]
  },
@@ -2638,18 +2626,6 @@ window.CS_DECKS = {
     "from": "Family Law Training · Day 2, slide 97",
     "handout": "/handouts/fl-day2.pdf",
     "notes": "6. Post-Judgment Actions. Appeals: assist in reviewing trial records and identifying potential grounds for appeal. Help organize and prepare necessary documents for filing an appeal, if required."
-   },
-   {
-    "n": 98,
-    "img": "/decks/fl-day2/98.webp",
-    "title": "Thank You",
-    "section": "Steps for Handling Normal Cases",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures, scales of justice and a gavel."
-    ],
-    "from": "Family Law Training · Day 2, slide 98",
-    "handout": "/handouts/fl-day2.pdf",
-    "notes": "Steps for Handling Normal Cases: Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures, scales of justice and a gavel."
    }
   ]
  },
@@ -4267,18 +4243,6 @@ window.CS_DECKS = {
     "from": "Family Law Training · Day 3, slide 111",
     "handout": "/handouts/fl-day3.pdf",
     "notes": "Adoption and Name Change: Other court proceedings in Family Law address a wide range of issues beyond divorce, including protection orders, paternity, child custody modifications, enforcement of support orders, and adoption. Each requires careful attention to the facts, legal requirements, and the best interests of the parties involved, especially in cases involving children."
-   },
-   {
-    "n": 112,
-    "img": "/decks/fl-day3/112.webp",
-    "title": "Thank You",
-    "section": "Adoption and Name Change",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures beside a gavel and scales of justice."
-    ],
-    "from": "Family Law Training · Day 3, slide 112",
-    "handout": "/handouts/fl-day3.pdf",
-    "notes": "Adoption and Name Change: Closing slide: 'Thank You!' with the Legal Support Help logo and an image of wooden family figures beside a gavel and scales of justice."
    }
   ]
  },
@@ -5607,18 +5571,6 @@ window.CS_DECKS = {
     "from": "Family Law Training · Day 4, slide 100",
     "handout": "/handouts/fl-day4.pdf",
     "notes": "Legal Considerations, Challenges and Reforms: Juvenile law and child welfare systems protect children's rights by addressing abuse, neglect, and delinquency. They emphasize rehabilitation and family support for minors' safety. Continuous reforms are needed to address systemic disparities, improve access to resources, and strengthen preventive measures."
-   },
-   {
-    "n": 101,
-    "img": "/decks/fl-day4/101.webp",
-    "title": "Thank You",
-    "section": "Legal Considerations, Challenges and Reforms",
-    "text": [
-     "Closing slide: 'Thank You!' with the Legal Support Help logo and a photo of wooden family figures, scales of justice and a gavel."
-    ],
-    "from": "Family Law Training · Day 4, slide 101",
-    "handout": "/handouts/fl-day4.pdf",
-    "notes": "Legal Considerations, Challenges and Reforms: Closing slide: 'Thank You!' with the Legal Support Help logo and a photo of wooden family figures, scales of justice and a gavel."
    }
   ]
  },
@@ -6980,18 +6932,6 @@ window.CS_DECKS = {
     "from": "Family Law Training · Day 5, slide 94",
     "handout": "/handouts/fl-day5.pdf",
     "notes": "Being a Family Law Legal Assistant goes beyond paperwork: it involves helping individuals rebuild lives, protect rights, and secure futures, making a significant impact on both the legal profession and the families assisted."
-   },
-   {
-    "n": 95,
-    "img": "/decks/fl-day5/95.webp",
-    "title": "Thank You",
-    "section": "Conclusion",
-    "text": [
-     "Thank You! In collaboration with John Arthur Ramos / John 'Mikee' Dela Cruz. Image of wooden family figures, scales, and a gavel."
-    ],
-    "from": "Family Law Training · Day 5, slide 95",
-    "handout": "/handouts/fl-day5.pdf",
-    "notes": "Conclusion: Thank You! In collaboration with John Arthur Ramos / John 'Mikee' Dela Cruz. Image of wooden family figures, scales, and a gavel."
    }
   ]
  }

@@ -63,7 +63,7 @@
   ],
   [
    90,
-   95,
+   94,
    "Conclusion"
   ]
  ],
@@ -443,10 +443,6 @@
   {
    "src": "fl-day5",
    "n": 94
-  },
-  {
-   "src": "fl-day5",
-   "n": 95
   }
  ],
  "titles": [
@@ -543,8 +539,7 @@
   "Conclusion",
   "Conclusion",
   "Conclusion",
-  "Conclusion",
-  "Thank You"
+  "Conclusion"
  ],
  "handouts": {
   "fl-day5": "/handouts/fl-day5.pdf"

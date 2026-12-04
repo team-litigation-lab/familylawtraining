@@ -58,7 +58,7 @@
   ],
   [
    84,
-   92,
+   91,
    "Trust Balances"
   ]
  ],
@@ -426,10 +426,6 @@
   {
    "src": "fl-day1",
    "n": 91
-  },
-  {
-   "src": "fl-day1",
-   "n": 92
   }
  ],
  "titles": [
@@ -523,8 +519,7 @@
   "Trust Accounting Rules and Compliance (1)",
   "Trust Accounting Rules and Compliance (2)",
   "Trust Balances in Divorce and Family Law Disputes",
-  "Importance of Proper Trust Balance Management",
-  "Thank You!"
+  "Importance of Proper Trust Balance Management"
  ],
  "handouts": {
   "fl-day1": "/handouts/fl-day1.pdf"

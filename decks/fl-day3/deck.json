@@ -53,7 +53,7 @@
   ],
   [
    103,
-   112,
+   111,
    "Adoption and Name Change"
   ]
  ],
@@ -501,10 +501,6 @@
   {
    "src": "fl-day3",
    "n": 111
-  },
-  {
-   "src": "fl-day3",
-   "n": 112
   }
  ],
  "titles": [
@@ -618,8 +614,7 @@
   "Name Change Proceedings",
   "Name Change: Reasons",
   "Name Change Proceedings Process",
-  "Conclusion",
-  "Thank You"
+  "Conclusion"
  ],
  "handouts": {
   "fl-day3": "/handouts/fl-day3.pdf"

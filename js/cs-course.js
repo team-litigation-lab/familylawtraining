@@ -132,7 +132,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "fl-day1",
      "title": "Family Law Training · Day 1",
-     "slides": 92
+     "slides": 91
     },
     {
      "id": "d1-sim",
@@ -225,7 +225,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "fl-day2",
      "title": "Family Law Training · Day 2",
-     "slides": 98
+     "slides": 97
     },
     {
      "id": "d2-sim",
@@ -309,7 +309,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "fl-day3",
      "title": "Family Law Training · Day 3",
-     "slides": 112
+     "slides": 111
     },
     {
      "id": "d3-sim",
@@ -411,7 +411,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "fl-day4",
      "title": "Family Law Training · Day 4",
-     "slides": 101
+     "slides": 100
     },
     {
      "id": "d4-sim",
@@ -501,7 +501,7 @@ window.LN_COURSE = {
      "kind": "slides",
      "deck": "fl-day5",
      "title": "Family Law Training · Day 5",
-     "slides": 95
+     "slides": 94
     },
     {
      "id": "d5-sim",
