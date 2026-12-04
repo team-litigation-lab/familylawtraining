@@ -158,3 +158,36 @@ html:root body:not(#n1):not(#n2):not(#n3) .stage .btn-primary:not(.next-btn){bac
   html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero h1{font-size:22px !important;}}
 @media (max-width:760px){html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero{grid-template-columns:1fr !important;padding-left:0 !important;}
   html:root body:not(#n1):not(#n2):not(#n3) main.main-dash .dash-hero-text{grid-column:1 / -1 !important;text-align:center !important;}}
+
+/* ---------- 🏅 the Scorecard's Day tabs (one day at a time, so the card fits one screen) ---------- */
+.sc-dtabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 10px;}
+.sc-dtab{display:inline-flex;align-items:center;gap:8px;border:1px solid #CBD5E1;background:#fff;color:#1A2238;border-radius:9999px;padding:6px 14px;font:700 13px/1.2 'Plus Jakarta Sans','Inter',sans-serif;cursor:pointer;}
+.sc-dtab span{font-variant-numeric:tabular-nums;}
+.sc-dtab:hover{border-color:#E5A93B;}
+.sc-dtab.on{background:#1A2238;color:#fff;border-color:#1A2238;}
+.sc-dtab.on .sc-num,.sc-dtab.on .sc-dash{color:#E8B84B !important;}
+/* the Scorecard page: a compact hero, the card below it */
+@media (min-width:901px) and (min-height:560px){
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-score{padding-top:14px !important;padding-bottom:14px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-score .page-hero{padding:16px 26px !important;margin-bottom:12px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-score .page-hero h1{font-size:26px !important;margin:6px 0 4px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-score .page-hero .lead{font-size:14px !important;margin:0 !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-score .sc-card{padding:14px 18px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) main.main-score .sc-tile{padding:10px 14px !important;}
+}
+
+/* ---------- a Practice Lab question fits one screen: the case file flows in columns across the width, and the
+   practice's own chip gives its row back to the question (laptop and desktop only) ---------- */
+@media (min-width:901px) and (min-height:560px){
+  html:root body:not(#n1):not(#n2):not(#n3) .stage-module:has(.px-box) .stage-chiprow,
+  html:root body:not(#n1):not(#n2):not(#n3) .stage-module:has(.tools-grid) .stage-chiprow{display:none !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .px-brief ul{columns:3 280px !important;column-gap:28px !important;column-rule:1px solid #E2E8F0 !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .px-brief li{break-inside:avoid !important;}
+}
+@media (min-width:901px) and (min-height:560px){
+  html:root body:not(#n1):not(#n2):not(#n3) .stage-module:has(.px-box) .stage-title{font-size:18px !important;padding-bottom:6px !important;margin-bottom:6px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .stage-module:has(.px-box) .stage-banner{padding:5px 12px !important;margin-bottom:6px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .stage-module:has(.px-box){padding-top:12px !important;padding-bottom:12px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .px-step .px-opts{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;}
+  html:root body:not(#n1):not(#n2):not(#n3) .px-step .px-opts .px-opt{margin:0 !important;}
+}

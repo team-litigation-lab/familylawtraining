@@ -656,7 +656,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <script src="/js/fl-practice.js?v=2026.12.03a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
-<script src="/js/cs-scorecard.js?v=2026.12.03b"></script>
+<script src="/js/cs-scorecard.js?v=2026.12.04a"></script>
 <script src="/js/cs-course.js?v=2026.12.04a"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
@@ -1502,7 +1502,7 @@ function render(){
   else if(state.view === "desk") main = LNDesk.view();
   else if(state.view === "scorecard" && !state.isAdmin) main = CSScore.view();
   else { state.view = "dashboard"; main = viewDashboard(); }
-  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : ""}">${main}</main>` + footer();
+  app.innerHTML = (state.view === "pendingApproval" ? "" : topbar()) + `<main class="${state.view === "desk" ? "main-wide" : state.view === "player" || state.view === "day" ? "main-player" : state.view === "dashboard" ? "main-dash" : state.view === "scorecard" ? "main-score" : ""}">${main}</main>` + footer();
   fitDayIntro();
   if(window.CSPresenter) CSPresenter.refresh();
   if(document.querySelector(".ld-sheet")) LNDesk.after();   // the Lien Desk, or a Net Sheet embedded in a day's step
@@ -1515,9 +1515,35 @@ function fitDayIntro(){
   card.style.zoom = 1;
   if(window.matchMedia("(max-width: 900px)").matches) return;
   const room = wrap.clientHeight - 16;
-  for(let z = 1; z > 0.6 && card.getBoundingClientRect().height > room; z -= 0.03) card.style.zoom = z.toFixed(2);
+  for(let z = 1; z > 0.6 && (card.getBoundingClientRect().height > room || wrap.scrollHeight > wrap.clientHeight + 1); z -= 0.03) card.style.zoom = z.toFixed(2);
 }
 window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
+
+/* ---------- 📐 one screen, no scrolling ----------
+   On a laptop or desktop every page fits the window: a panel whose content runs longer than its room (the agenda's lists,
+   Know Your Tools, a Practice Lab's case file, a question with its exhibits, the Scorecard) draws its content a little smaller
+   until it fits, down to FIT_MIN. Display only: nothing is moved, hidden or re-ordered, and a phone keeps its normal flow. */
+const FIT_MIN = 0.55;
+const FIT_BOXES = "main .ag-list, main .ag-focus, main .lab-box, main .qa-list, main .guide, main .done-box, main .stage-body";
+const fitOff = () => window.matchMedia("(max-width: 900px), (max-height: 559px)").matches;
+function fitKids(box, over){
+  const kids = [...box.children]; kids.forEach((k) => { k.style.zoom = ""; });
+  if(fitOff() || !over()) return;
+  for(let z = 0.97; z >= FIT_MIN; z -= 0.03){ kids.forEach((k) => { k.style.zoom = z.toFixed(2); }); if(!over()) return; }
+}
+function fitScreen(){
+  document.querySelectorAll(FIT_BOXES).forEach((b) => {
+    if(b.querySelector(".frame-box")) return;   // a slide or a video already fills its room
+    fitKids(b, () => b.scrollHeight > b.clientHeight + 1);
+  });
+  const m = document.querySelector("main.main-score");
+  if(m) fitKids(m, () => document.documentElement.scrollHeight > window.innerHeight + 1);
+}
+let fitQueued = false;
+function fitSoon(){ if(!fitQueued){ fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitScreen(); }); } }
+window.addEventListener("resize", fitSoon);
+if(window.MutationObserver) new MutationObserver(fitSoon).observe(document.documentElement, {childList: true, subtree: true});
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitSoon);
 
 /* ---------- boot ---------- */
 (async function boot(){

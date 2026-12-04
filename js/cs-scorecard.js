@@ -167,16 +167,21 @@ function rowHtml(x){
 }
 
 // The card: the totals, then each day (its score, result and remark) with a row per graded piece explaining its score.
-function cardHtml(rec, prog){
+// One day at a time (Day 1–5 tabs), so the card fits one screen: the day shown is the one picked, else the first not yet passed.
+let dayAt = 0;
+function cardHtml(rec, prog, who){
   const s = compute(rec, prog), n = COURSE().days.length;
+  const at = dayAt >= 1 && dayAt <= n ? dayAt : ((s.days.find((x) => x.result !== "Passed") || s.days[0] || {}).day || 1);
+  const tabs = `<div class="sc-dtabs" role="tablist" aria-label="Day">${s.days.map((x) => `<button type="button" role="tab" aria-selected="${x.day === at}" class="sc-dtab${x.day === at ? " on" : ""}" onclick="CSScore.day(${x.day}${who ? `,'${E(who)}'` : ""})"><b>Day ${x.day}</b><span>${num(x.score)}</span></button>`).join("")}</div>`;
   return `<div class="sc-tiles">
       <div class="sc-tile"><span>Days completed</span><b>${s.daysDone}<small>/${n}</small></b></div>
       <div class="sc-tile"><span>Average score</span><b>${s.average == null ? "—" : s.average}</b></div>
       <div class="sc-tile"><span>Graded pieces passed</span><b>${s.piecesPassed}<small>/${s.piecesTotal}</small></b></div>
       <div class="sc-tile"><span>Result</span>${pill(s.result)}</div>
     </div>
+    ${tabs}
     <div class="sc-sw"><table class="sc-st-t"><thead><tr><th>Activity</th><th>Score</th><th>🧾 Why this score</th><th>⭐ What you did great</th><th>❌ What was wrong</th><th>💡 What could have been done better</th></tr></thead>
-      ${s.days.map((x, i) => { const d = COURSE().days[i], rows = rowsOf(d, rec, prog); return `<tbody>
+      ${s.days.map((x, i) => { if(x.day !== at) return ""; const d = COURSE().days[i], rows = rowsOf(d, rec, prog); return `<tbody>
       <tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>Day ${x.day}</b> <span class="sc-day-t">${E(x.title)}</span></span>
         <span class="sc-day-s">Day score ${num(x.score)}</span>${pill(x.result)}<span class="sc-remark">${E(x.remark)}</span></th></tr>
       ${rows.length ? rows.map(rowHtml).join("") : `<tr class="sc-act"><td colspan="6"><i>No graded pieces this day.</i></td></tr>`}</tbody>`; }).join("")}
@@ -206,11 +211,13 @@ function adminSection(){
 }
 function show(id){
   const S = window.state, r = (S.admin.rows || []).find((x) => x.id === id); if(!r) return;
-  window.overlay(`<div class="mh-day">${E(r.batch || "")} · Scorecard</div><div class="mh-title">${E(r.name || r.id)}</div>`, `<div class="sc-card">${cardHtml(r, (S.admin.progress || {})[id])}</div>`);
+  window.overlay(`<div class="mh-day">${E(r.batch || "")} · Scorecard</div><div class="mh-title">${E(r.name || r.id)}</div>`, `<div class="sc-card">${cardHtml(r, (S.admin.progress || {})[id], id)}</div>`);
 }
+// a Day tab: the trainee's own page draws again; a trainer's panel opens again on that day
+function day(n, id){ dayAt = Number(n) || 0; if(id) show(id); else window.render(); }
 
 // Trainers open the batch's Scorecards from 🏅 Scorecards in the top bar.
 function openAdmin(){ window.goto("admin"); setTimeout(() => { const el = document.getElementById("sc-admin"); if(el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }, 350); }
 
-window.CSScore = { PASS, compute, rowsOf, view, cardHtml, adminSection, show, openAdmin };
+window.CSScore = { PASS, compute, rowsOf, view, cardHtml, adminSection, show, openAdmin, day };
 })();
