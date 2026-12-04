@@ -166,13 +166,19 @@ function rowHtml(x){
     <td class="sc-n">${cellList(x.better, has ? "Keep the same approach." : "—")}</td></tr>`;
 }
 
+// the Know Your Tools simulators' average best score (practice["tool-<sim>"]), or null before any is run
+function toolAvg(tools, prog){
+  const px = (prog || {}).practice || {}, v = tools.map((t) => px["tool-" + t.id]).filter((r) => r && isNum(r.best)).map((r) => r.best);
+  return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null;
+}
 // The card: the totals, then each day (its score, result and remark) with a row per graded piece explaining its score.
 // One day at a time (Day 1–5 tabs), so the card fits one screen: the day shown is the one picked, else the first not yet passed.
 let dayAt = 0;
 function cardHtml(rec, prog, who){
   const s = compute(rec, prog), n = COURSE().days.length;
-  const at = dayAt >= 1 && dayAt <= n ? dayAt : ((s.days.find((x) => x.result !== "Passed") || s.days[0] || {}).day || 1);
-  const tabs = `<div class="sc-dtabs" role="tablist" aria-label="Day">${s.days.map((x) => `<button type="button" role="tab" aria-selected="${x.day === at}" class="sc-dtab${x.day === at ? " on" : ""}" onclick="CSScore.day(${x.day}${who ? `,'${E(who)}'` : ""})"><b>Day ${x.day}</b><span>${num(x.score)}</span></button>`).join("")}</div>`;
+  const tools = window.FLTools ? window.FLTools.list() : [], onTools = dayAt === -1 && tools.length;
+  const at = onTools ? -1 : dayAt >= 1 && dayAt <= n ? dayAt : ((s.days.find((x) => x.result !== "Passed") || s.days[0] || {}).day || 1);
+  const tabs = `<div class="sc-dtabs" role="tablist" aria-label="Day">${s.days.map((x) => `<button type="button" role="tab" aria-selected="${x.day === at}" class="sc-dtab${x.day === at ? " on" : ""}" onclick="CSScore.day(${x.day}${who ? `,'${E(who)}'` : ""})"><b>Day ${x.day}</b><span>${num(x.score)}</span></button>`).join("")}${tools.length ? `<button type="button" role="tab" aria-selected="${!!onTools}" class="sc-dtab sc-ttab${onTools ? " on" : ""}" onclick="CSScore.day(-1${who ? `,'${E(who)}'` : ""})"><b>🧰 Tools</b><span>${num(toolAvg(tools, prog))}</span></button>` : ""}</div>`;
   return `<div class="sc-tiles">
       <div class="sc-tile"><span>Days completed</span><b>${s.daysDone}<small>/${n}</small></b></div>
       <div class="sc-tile"><span>Average score</span><b>${s.average == null ? "—" : s.average}</b></div>
@@ -181,6 +187,9 @@ function cardHtml(rec, prog, who){
     </div>
     ${tabs}
     <div class="sc-sw"><table class="sc-st-t"><thead><tr><th>Activity</th><th>Score</th><th>🧾 Why this score</th><th>⭐ What you did great</th><th>❌ What was wrong</th><th>💡 What could have been done better</th></tr></thead>
+      ${onTools ? `<tbody><tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>🧰 Know Your Tools</b> <span class="sc-day-t">Simulators</span></span>
+        <span class="sc-day-s">Average ${num(toolAvg(tools, prog))}</span><span class="sc-remark">Practice on each tool, from Day 1 · Know Your Tools. Not part of a day's score.</span></th></tr>
+        ${tools.map((t) => rowHtml(practiceRow({ day: 1 }, { id: "tool-" + t.id, title: t.title + " simulator" }, prog))).join("")}</tbody>` : ""}
       ${s.days.map((x, i) => { if(x.day !== at) return ""; const d = COURSE().days[i], rows = rowsOf(d, rec, prog); return `<tbody>
       <tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>Day ${x.day}</b> <span class="sc-day-t">${E(x.title)}</span></span>
         <span class="sc-day-s">Day score ${num(x.score)}</span>${pill(x.result)}<span class="sc-remark">${E(x.remark)}</span></th></tr>
@@ -214,7 +223,8 @@ function show(id){
   window.overlay(`<div class="mh-day">${E(r.batch || "")} · Scorecard</div><div class="mh-title">${E(r.name || r.id)}</div>`, `<div class="sc-card">${cardHtml(r, (S.admin.progress || {})[id], id)}</div>`);
 }
 // a Day tab: the trainee's own page draws again; a trainer's panel opens again on that day
-function day(n, id){ dayAt = Number(n) || 0; if(id) show(id); else window.render(); }
+function day(n, id){ dayAt = Number(n) || 0;   // -1: the 🧰 Tools tab
+  if(id) show(id); else window.render(); }
 
 // Trainers open the batch's Scorecards from 🏅 Scorecards in the top bar.
 function openAdmin(){ window.goto("admin"); setTimeout(() => { const el = document.getElementById("sc-admin"); if(el) el.scrollIntoView({ behavior: "smooth", block: "start" }); }, 350); }
