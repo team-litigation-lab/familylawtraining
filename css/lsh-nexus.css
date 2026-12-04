@@ -197,3 +197,10 @@ html:root body:not(#n1):not(#n2):not(#n3) .stage .btn-primary:not(.next-btn){bac
   html:root body:not(#n1):not(#n2):not(#n3) .tools-grid{display:flex !important;flex-wrap:wrap !important;justify-content:center !important;gap:14px !important;}
   html:root body:not(#n1):not(#n2):not(#n3) .tools-grid > .tool-card{flex:0 0 calc((100% - 3 * 14px) / 4) !important;max-width:calc((100% - 3 * 14px) / 4) !important;}
 }
+
+/* ---------- the lesson content's standard font: League Spartan (the lesson player, the Objectives page, the agenda,
+   Know Your Tools, the Practice Lab and the Knowledge Check). The top bar, the dock and the dashboard keep Plus Jakarta Sans. ---------- */
+html:root body:not(#n1):not(#n2):not(#n3){--nx-lesson:'League Spartan','Plus Jakarta Sans','Inter',sans-serif;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.stage,.di-card) :is(*,*::before,*::after):not(.mono):not(code):not(.px-head):not(.px-head *){font-family:var(--nx-lesson) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.stage,.di-card){font-family:var(--nx-lesson) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) :is(.stage-body,.di-card) :is(p,li,small,dd,.px-opt,.px-q){letter-spacing:.005em !important;}
