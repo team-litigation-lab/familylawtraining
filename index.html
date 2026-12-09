@@ -649,7 +649,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-elite.css?v=2026.11.27b">
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.04b">
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.09a">
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.04a"></script>
 <script src="/js/cs-practice.js?v=2026.11.27a"></script>
@@ -657,7 +657,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.04b"></script>
-<script src="/js/fl-tools.js?v=2026.12.04b"></script>
+<script src="/js/fl-tools.js?v=2026.12.09a"></script>
 <script src="/js/cs-course.js?v=2026.12.04a"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
@@ -1210,6 +1210,7 @@ function moduleBody(m){
   }
   if(m.kind === "tools"){
     if(window.FLTools && FLTools.active()) return FLTools.html();
+    if(window.FLTools && m.items.some((t) => t.sim)) return FLTools.overview(m);
     return `${m.note ? `<p class="vc-note">${esc(m.note)}</p>` : ""}<div class="tools-grid">${m.items.map((t) => `<div class="tool-card"><div class="tool-ic">${t.icon}</div><div><b>${esc(t.name)}</b><p>${esc(t.what)}</p><small>${esc(t.how)}</small>
       <span class="tool-btns">${t.sim && window.FLTools ? `<button type="button" class="btn btn-sm btn-primary" onclick="FLTools.open('${t.sim}')">🎮 Practice${(() => { const b = (((state.progress || {}).practice) || {})["tool-" + t.sim]; return b && typeof b.best === "number" ? ` · ${b.best}` : ""; })()}</button>` : ""}${t.go ? `<button class="btn btn-sm btn-primary" onclick="goto('${t.go}')">Open →</button>` : t.link ? `<a class="btn btn-sm btn-ghost" href="${esc(t.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}</span></div></div>`).join("")}</div>`;
   }
@@ -1528,7 +1529,7 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
    Know Your Tools, a Practice Lab's case file, a question with its exhibits, the Scorecard) draws its content a little smaller
    until it fits, down to FIT_MIN. Display only: nothing is moved, hidden or re-ordered, and a phone keeps its normal flow. */
 const FIT_MIN = 0.55;
-const FIT_BOXES = "main .ag-list, main .ag-focus, main .lab-box, main .qa-list, main .guide, main .done-box, main .stage-body, main .tsim-screen, main .tsim-side";
+const FIT_BOXES = "main .ag-list, main .ag-focus, main .lab-box, main .qa-list, main .guide, main .done-box, main .stage-body, main .tsim-screen, main .tl-todo, main .tl-side, main .ktv-seq, main .ktv-main";
 const fitOff = () => window.matchMedia("(max-width: 900px), (max-height: 559px)").matches;
 function fitKids(box, over){
   const kids = [...box.children]; kids.forEach((k) => { k.style.zoom = ""; });

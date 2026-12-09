@@ -356,21 +356,82 @@ const ORDER = Object.keys(SIMS);
 
 /* ---------- the frame every simulator shares ---------- */
 function bestOf(id){ const p = (((S().progress || {}).practice) || {})["tool-" + id]; return p && typeof p.best === "number" ? p : null; }
+/* the tool each simulator practises, from the course's Know Your Tools module (its icon, name, what it is, and the real site) */
+function toolOf(id){
+  for(const d of ((window.LN_COURSE || {}).days || [])) for(const m of d.modules) if(m.kind === "tools"){ const t = (m.items || []).find((x) => x.sim === id); if(t) return Object.assign({ day: d.day }, t); }
+  return { day: 1, icon: "🧰", name: SIMS[id].title, what: "", how: "" };
+}
+const TAKE = {
+  clientfile: ["The Client File", "the record of every matter: parties, calendar, documents and trust money."],
+  famcode: ["Family Code", "find the section a slide cites; the attorney applies it."],
+  forms: ["Judicial Council Forms", "build each packet, and download the current revision."],
+  deadlines: ["Rules of Court", "count the days; a weekend or court holiday moves to the next court day."],
+  support: ["Guideline Calculator", "you gather the numbers; the attorney runs the figure."],
+  lasc: ["LA Superior Court", "Case Access, the courthouse, and e-filing through the EFSP."],
+  selfhelp: ["Self-Help", "share a court guide; legal advice goes to the attorney."]
+};
+const FLOW = [["clientfile", "Intake"], ["famcode", "Research"], ["forms", "Draft"], ["deadlines", "Calendar"], ["support", "Support"], ["lasc", "File"], ["selfhelp", "Client"]];
+const status = (id) => { const b = bestOf(id); return !b ? "todo" : b.best >= 80 ? "done" : "low"; };
+
+/* View 2 · Module Overview & Classroom Activity: the activity & task sequence (35%) beside today's focus,
+   the objective and the key takeaways with the toolkit's flow diagram (65%) */
+function overview(m){
+  const n = ORDER.length, passed = ORDER.filter((id) => status(id) === "done").length;
+  const rows = (m.items || []).map((t, i) => { const b = t.sim && bestOf(t.sim), st = t.sim ? status(t.sim) : "todo";
+    return `<li class="ktv-li ktv-${st}"><button type="button" class="ktv-row" ${t.sim ? `onclick="FLTools.open('${t.sim}')"` : ""} title="${E(t.what)}">
+        <b class="ktv-n">${pad(i + 1)}</b><span class="ktv-t">${E(t.icon)} ${E(t.name)}</span>
+        <span class="ktv-badge ${st === "done" ? "ok" : st === "low" ? "bad" : ""}">${b ? (st === "done" ? "✓ " : "") + b.best : "READ &amp; DO"}</span></button>
+      ${t.link ? `<a class="ktv-open" href="${E(t.link)}" target="_blank" rel="noopener" title="Open the real ${E(t.name)}" aria-label="Open the real ${E(t.name)}">↗</a>` : `<span class="ktv-open ktv-none"></span>`}</li>`; }).join("");
+  const W = 700, step = W / FLOW.length;
+  const svg = `<svg class="ktv-flow" viewBox="0 0 ${W} 92" role="img" aria-label="The toolkit across a family law matter: ${FLOW.map((f) => f[1]).join(", ")}">
+    ${FLOW.map((f, i) => { const x = step * i + step / 2, st = status(f[0]), next = FLOW.findIndex((g) => status(g[0]) !== "done") === i;
+      return `${i ? `<path class="ktv-arrow" d="M${x - step + 26} 34 H${x - 26}" />` : ""}
+      <g class="ktv-node ktv-${st}${next ? " ktv-next" : ""}" onclick="FLTools.open('${f[0]}')"><circle cx="${x}" cy="34" r="22"/><text x="${x}" y="41" class="ktv-ic">${E(toolOf(f[0]).icon)}</text>
+      <text x="${x}" y="80" class="ktv-lb">${E(f[1])}</text></g>`; }).join("")}</svg>`;
+  return `<div class="ktv">
+    <div class="ktv-sub"><span>CLASSROOM ACTIVITY</span></div>
+    <div class="ktv-split">
+      <section class="ktv-seq" aria-label="Activity and task sequence"><p class="ktv-k">ACTIVITY &amp; TASK SEQUENCE</p><ol class="ktv-list">${rows}</ol>
+        <p class="ktv-foot">${passed} of ${n} simulators passed · ↗ opens the real site</p></section>
+      <section class="ktv-main">
+        <p class="ktv-k2">TODAY'S FOCUS</p><h3 class="ktv-focus"><i aria-hidden="true"></i>The family law legal assistant's toolkit</h3>
+        <p class="ktv-k2">🎯 OBJECTIVE</p>
+        <p class="ktv-obj">Know the seven tools you use every day, what each is for and when you reach for it. Then work each one on the Pierce matter in its simulator, scoring <b>80 or more</b> on each.</p>
+        <p class="ktv-k2">KEY TAKEAWAYS</p>
+        <ul class="ktv-take">${ORDER.map((id) => `<li><b>${E(TAKE[id][0])}:</b> ${E(TAKE[id][1])}</li>`).join("")}</ul>
+        ${svg}
+      </section>
+    </div></div>`;
+}
+
+/* View 4 · Interactive Practice Lab: the breadcrumb, Day 1's activities (25%), and the activity (75%): its header with
+   Tips, Your Case, What to do beside the tool, and the action buttons */
 function html(){
-  const sim = SIMS[cur.id], r = cur.result, b = bestOf(cur.id);
-  const total = sim.tasks.reduce((a, t) => a + t.pts, 0);
+  const sim = SIMS[cur.id], r = cur.result, b = bestOf(cur.id), tool = toolOf(cur.id), at = ORDER.indexOf(cur.id);
+  const total = sim.tasks.reduce((a, t) => a + t.pts, 0), nextId = ORDER[at + 1];
+  const acts = ORDER.map((id, i) => { const st = id === cur.id ? "on" : status(id), bb = bestOf(id);
+    return `<li><button type="button" class="tl-act tl-${st}" onclick="FLTools.open('${id}')"><span class="tl-n">${st === "done" ? "✓" : i + 1}</span><span class="tl-t">${E(SIMS[id].title)}</span>${bb ? `<small>${bb.best}</small>` : ""}</button></li>`; }).join("");
   const tasks = sim.tasks.map((t, i) => { const x = r && r.per[i];
-    return `<li class="${x ? (x.got >= t.pts ? "ok" : x.got > 0 ? "part" : "no") : ""}"><span class="ts-tk">${x ? (x.got >= t.pts ? "✓" : x.got > 0 ? "½" : "✗") : i + 1}</span><div><b>${E(t.t)}</b> <small class="ts-pts">${x ? `${Math.round(x.got * 10) / 10}/` : ""}${t.pts} pt${t.pts === 1 ? "" : "s"}</small>${x ? `${x.got < t.pts ? `<p>${E(t.no)}</p>` : ""}` : ""}</div></li>`; }).join("");
-  return `<div class="tsim" data-sim="${cur.id}">
-    <div class="tsim-head"><button type="button" class="btn btn-sm btn-ghost" onclick="FLTools.close()">← All tools</button>
-      <div class="tsim-t"><b>🎮 ${E(sim.title)} · Simulator</b><small title="${E(sim.intro)}">${E(sim.intro)}</small></div>
-      <span class="tsim-best">${r ? `This run <b>${r.score}</b>` : ""}${b ? ` · Best <b>${b.best}</b>` : ""}</span></div>
-    <div class="tsim-body">
-      <div class="tsim-app"><div class="tsim-chrome"><i></i><i></i><i></i><span>🔒 ${E(sim.url)}</span><em>SIMULATION</em></div>
-        <div class="tsim-screen">${sim.screen()}</div></div>
-      <aside class="tsim-side"><details class="tsim-brief"${r ? "" : " open"}><summary>📁 Case file</summary><ul>${sim.brief.map((l) => `<li>${E(l)}</li>`).join("")}</ul></details>
-        <p class="tsim-k">Your tasks · ${total} points</p><ol class="tsim-tasks">${tasks}</ol>
-        <div class="tsim-btns"><button type="button" class="btn btn-primary btn-sm" onclick="FLTools.check()">✓ Check my work</button><button type="button" class="btn btn-ghost btn-sm" onclick="FLTools.reset()">↺ Start over</button></div></aside>
+    return `<li class="${x ? (x.got >= t.pts ? "ok" : x.got > 0 ? "part" : "no") : ""}"><span class="ts-tk">${x ? (x.got >= t.pts ? "✓" : x.got > 0 ? "½" : "✗") : i + 1}</span><div><b>${E(t.t)}</b> <small class="ts-pts">${x ? `${Math.round(x.got * 10) / 10}/` : ""}${t.pts} pt${t.pts === 1 ? "" : "s"}</small>${x && x.got < t.pts ? `<p>${E(t.no)}</p>` : ""}</div></li>`; }).join("");
+  return `<div class="tsim tl" data-sim="${cur.id}">
+    <div class="tl-crumb"><button type="button" class="tl-back" onclick="FLTools.close()">← Back to Day ${tool.day}</button>
+      <span class="tl-trail">PRACTICE LAB · DAY ${tool.day} · ACTIVITY ${at + 1} OF ${ORDER.length} · <b>${E(sim.title)}</b></span>
+      <span class="tsim-best">${r ? `This run <b>${r.score}</b>` : ""}${b ? `${r ? " · " : ""}Best <b>${b.best}</b>` : ""}</span></div>
+    <div class="tl-split">
+      <aside class="tl-side"><p class="tl-k">DAY ${tool.day}'S ACTIVITIES</p><ol class="tl-acts">${acts}</ol></aside>
+      <section class="tl-main">
+        <header class="tl-head"><div class="tl-hd"><h3>${E(tool.icon)} ${E(sim.title)} <span class="tl-badge">SKILL ACTIVITY</span></h3><p><b>Your task:</b> ${E(sim.intro)}</p></div>
+          <button type="button" class="tl-tips${cur.tips ? " on" : ""}" onclick="FLTools.tips()" aria-expanded="${!!cur.tips}">💡 Tips</button></header>
+        ${cur.tips ? `<div class="tl-tipbox"><b>${E(TAKE[cur.id][0])}:</b> ${E(TAKE[cur.id][1])}${tool.how ? ` <span>When you use it: ${E(tool.how)}</span>` : ""}</div>` : ""}
+        <div class="tl-work">
+          <div class="tl-todo"><details class="tl-case"${r ? "" : " open"}><summary><span class="tl-case-ic" aria-hidden="true">📁</span><b>Your Case</b>${r ? `<small>show the case facts</small>` : ""}</summary><ul>${sim.brief.map((l) => `<li>${E(l)}</li>`).join("")}</ul></details>
+            <p class="tl-k">WHAT TO DO · ${total} POINTS</p><ol class="tsim-tasks">${tasks}</ol></div>
+          <div class="tsim-app"><div class="tsim-chrome"><i></i><i></i><i></i><span>🔒 ${E(sim.url)}</span><em>SIMULATION</em></div><div class="tsim-screen">${sim.screen()}</div></div>
+        </div>
+        <div class="tl-actions"><button type="button" class="tl-btn tl-gold" onclick="FLTools.check()">✓ Check my work</button><button type="button" class="tl-btn" onclick="FLTools.reset()">↺ Start over</button>
+          ${tool.link ? `<a class="tl-btn" href="${E(tool.link)}" target="_blank" rel="noopener">${E(tool.icon)} Open the real site ↗</a>` : ""}
+          ${nextId ? `<button type="button" class="tl-btn tl-next" onclick="FLTools.open('${nextId}')" title="${E(SIMS[nextId].title)}">Next activity →</button>` : `<button type="button" class="tl-btn tl-next" onclick="FLTools.close()">Back to Day ${tool.day} →</button>`}</div>
+      </section>
     </div></div>`;
 }
 function grade(){
@@ -395,7 +456,8 @@ const redraw = () => window.render();
 
 window.FLTools = {
   CASE, SIMS, list: () => ORDER.map((id) => ({ id, title: SIMS[id].title })),
-  active: () => !!cur, html,
+  active: () => !!cur, html, overview,
+  tips(){ if(cur){ cur.tips = !cur.tips; redraw(); } },
   open(id){ if(!SIMS[id]) return; cur = { id, ui: SIMS[id].init(), result: null }; redraw(); },
   close(){ cur = null; redraw(); },
   leave(){ cur = null; },

@@ -92,7 +92,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
           await p.click('.ho-card >> nth=0'); await p.waitForSelector('#lecture-viewer-pane.open'); await p.click('#lecture-viewer-close');
         }
         if (await p.locator('.vl-lock').count()) assert.equal(await p.locator('.frame iframe').count(), 0, what + ': a recorded video stays locked until the trainer opens it');
-        if (await p.locator('.tool-card').count()) assert.ok((await p.locator('.tool-card').count()) >= 6, what + ': Know Your Tools');
+        if (await p.locator('.ktv').count()) assert.ok((await p.locator('.ktv-row').count()) >= 6, what + ': Know Your Tools');
         if (await p.locator('.ns-embed').count()) assert.equal(await p.locator('.ns-embed .ld-sheet').count(), 1, what + ': the embedded Net Sheet');
         if (await p.locator('.vcard').count()) {
           // the Standard's video cards: a click plays it in the pop-out viewer

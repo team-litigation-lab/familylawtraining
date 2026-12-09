@@ -1,5 +1,5 @@
-// 🎮 Know Your Tools simulators: each opens from its tool card, fits one screen without scrolling at 1366×768 and
-// 1280×720, scores 100 when worked right and 0 when left empty, saves its best score, and shows on the Scorecard's 🧰 Tools tab.
+// 🎮 Know Your Tools (View 2) and its simulators (View 4): each opens from its row in the task sequence, fits one screen
+// without scrolling at 1366×768, 1440×900 and 1280×720, scores 100 when worked right and 0 when left empty, saves its best score, and shows on the Scorecard's 🧰 Tools tab.
 // Usage: node .github/scripts/sims.cjs http://localhost:8787/ [screenshot-dir]   (server.mjs with PORTAL_SSO_SECRET=ci-portal)
 const { chromium } = require('playwright');
 const crypto = require('node:crypto');
@@ -72,18 +72,20 @@ const SOLVE = {
 
 (async () => {
   const browser = await chromium.launch(), fail = [];
-  for (const vp of [{ width: 1366, height: 768 }, { width: 1280, height: 720 }]) {
+  for (const vp of [{ width: 1366, height: 768 }, { width: 1440, height: 900 }, { width: 1280, height: 720 }]) {
     const p = await browser.newPage({ viewport: vp }), errs = [];
     p.on('pageerror', (e) => errs.push(e.message));
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Sim', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
-    await p.click('.kt-card .btn'); await p.waitForSelector('.tools-grid');
-    const sims = await p.$$eval('.tool-card button[onclick^="FLTools.open"]', (bs) => bs.map((b) => b.getAttribute('onclick').match(/'(\w+)'/)[1]));
+    await p.click('.kt-card .btn'); await p.waitForSelector('.ktv');
+    await settle(p); for (const x of await scrolls(p)) fail.push(`${vp.width}×${vp.height} Know Your Tools overview: ${x}`);
+    if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/ktv.png` });
+    const sims = await p.$$eval('.ktv-row[onclick^="FLTools.open"]', (bs) => bs.map((b) => b.getAttribute('onclick').match(/'(\w+)'/)[1]));
     assert.deepStrictEqual(sims.sort(), Object.keys(SOLVE).sort(), 'every tool card has its simulator');
     for (const id of Object.keys(SOLVE)) {
       const tag = `${vp.width}×${vp.height} ${id}`;
-      await p.click(`.tool-card button[onclick="FLTools.open('${id}')"]`); await p.waitForSelector('.tsim');
+      await p.click(`.ktv-row[onclick="FLTools.open('${id}')"]`); await p.waitForSelector('.tsim');
       await p.click('.tsim button:has-text("Check my work")');
       if (!/This run <b>0<\/b>/.test(await p.innerHTML('.tsim-best'))) fail.push(`${tag}: an empty run should score 0`);
       await settle(p); for (const x of await scrolls(p)) fail.push(`${tag} (every task missed, all the feedback shown): ${x}`);
@@ -97,8 +99,8 @@ const SOLVE = {
       if (!/This run <b>100<\/b>/.test(best)) fail.push(`${tag}: the right work scored ${best.replace(/<[^>]+>/g, '')}; missed: ${missed.join(' | ')}`);
       await settle(p); for (const x of await scrolls(p)) fail.push(`${tag} (checked): ${x}`);
       if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/sim-${id}-checked.png` });
-      await p.click('.tsim button:has-text("All tools")'); await p.waitForSelector('.tools-grid');
-      if (!(await p.textContent(`.tool-card button[onclick="FLTools.open('${id}')"]`)).includes('100')) fail.push(`${tag}: the card doesn't show the best score`);
+      await p.click('.tl-back'); await p.waitForSelector('.ktv');
+      if (!(await p.textContent(`.ktv-row[onclick="FLTools.open('${id}')"]`)).includes('100')) fail.push(`${tag}: the card doesn't show the best score`);
     }
     await p.click('.nav button:has-text("Scorecard")'); await p.waitForSelector('.sc-card');
     await p.click('.sc-ttab'); await p.waitForSelector('.sc-st-t tbody .sc-act');
