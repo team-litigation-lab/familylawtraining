@@ -491,3 +491,5 @@ html:root body:not(#n1):not(#n2):not(#n3) .tl .tsim-tasks li{padding:4px 7px !im
 }
 @media (max-height: 740px) and (min-width: 901px){ html:root body:not(#n1):not(#n2):not(#n3) .tl .ts-dl{margin-bottom:5px !important;} html:root body:not(#n1):not(#n2):not(#n3) .tl .ts-cal-h{margin-bottom:2px !important;} html:root body:not(#n1):not(#n2):not(#n3) .tl .ts-days{gap:2px !important;} }
 html:root body:not(#n1):not(#n2):not(#n3) .tl-gold:hover,html:root body:not(#n1):not(#n2):not(#n3) .tl-gold:focus-visible{background:linear-gradient(180deg,#FCD34D,var(--lx-gold)) !important;color:var(--lx-navy) !important;}
+/* amber text on white uses the deep amber #B45309 (5.0:1, WCAG AA); the brighter amber stays for fills, borders and text on navy */
+html:root body:not(#n1):not(#n2):not(#n3) :is(.ktv-k2,.ktv-obj b,.tl-side .tl-k,.tl-todo .tl-k,.tl .ts-k,.tl .tsim-k){color:#B45309 !important;}
