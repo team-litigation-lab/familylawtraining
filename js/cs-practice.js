@@ -366,10 +366,61 @@ window.CS_PRACTICE = {
 
   function scoreOf(r){ const e = r.got.reduce((a, g) => a + g[0], 0), w = r.got.reduce((a, g) => a + g[1], 0); return w ? Math.round(100 * e / w) : 0; }
 
+  /* ---------- the Practice Lab layout (a sim of several activities: the day's Practice Lab) ----------
+     The LSH Practice Lab frame: a breadcrumb bar (← Back to Day N · PRACTICE LAB · DAY N · ACTIVITY x OF y · title),
+     Day N's Activities down the left (each activity's status: Not started, In progress, Done with its score), and the
+     lab: its title with the Activity, Step and Score chips, the case file on the left and Your Move on the right. */
+  const isLab = (sim) => sim.scenarios.length > 1;
+  function dayOf(m){ const d = ((window.LN_COURSE || {}).days || []).find((x) => x.modules.some((y) => y.id === m.id)); return d ? d.day : null; }
+  function actState(sim, r, si){   // an activity's status in this run
+    const all = steps(sim), idx = all.map((x, i) => x.si === si ? i : -1).filter((i) => i >= 0);
+    const got = idx.map((i) => r.got[i]).filter(Boolean), e = got.reduce((a, g) => a + g[0], 0), w = got.reduce((a, g) => a + g[1], 0);
+    if(r.started && r.at < all.length && all[r.at].si === si) return { st: "on", label: `In progress · step ${r.at - idx[0] + 1} of ${idx.length}` };
+    if(got.length === idx.length) return { st: "done", label: `Done · ${w ? Math.round(100 * e / w) : 0}/100` };
+    return { st: "todo", label: "Not started" };
+  }
+  function caseHtml(sc){   // the case file: the situation, then each 📎 exhibit as its own document
+    const docs = [], intro = [];
+    sc.brief.forEach((b) => { if(/^📎/.test(b)) docs.push({ t: b.replace(/^📎\s*/, ""), lines: [] }); else if(docs.length) docs[docs.length - 1].lines.push(b); else intro.push(b); });
+    return `${intro.map((b) => `<p class="pl-sit">${E(b)}</p>`).join("")}<div class="pl-docs">${docs.map((d) => `<div class="pl-doc"><p class="pl-doc-h">📎 ${E(d.t)}</p>${d.lines.map((l) => `<p class="${/^[-•]\s/.test(l) ? "pl-li" : /^[A-Z][A-Za-z ./'&-]{1,24}:\s/.test(l) ? "pl-kv" : /^[A-Z0-9 ,.&'()-]{6,}$/.test(l) ? "pl-cap" : ""}">${E(l)}</p>`).join("")}</div>`).join("")}</div>`;
+  }
+  function labFrame(m, sim, r, body, cur){
+    const n = sim.scenarios.length, all = steps(sim), day = dayOf(m), prev = saved(m.id);
+    const at = cur ? cur.si : r.at >= all.length ? n - 1 : 0;
+    const acts = sim.scenarios.map((sc, i) => { const a = actState(sim, r, i);
+      return `<li class="pl-act pl-${a.st}"><span class="pl-n">${a.st === "done" ? "✓" : i + 1}</span><span class="pl-at"><b>${E(sc.title)}</b><small>${E(a.label)}</small></span></li>`; }).join("");
+    return `<div class="pl">
+      <div class="pl-crumb">${day ? `<button type="button" class="pl-back" onclick="goto('day', ${day})">← Back to Day ${day}</button>` : ""}
+        <span class="pl-trail">PRACTICE LAB${day ? ` · DAY ${day}` : ""} · ACTIVITY ${at + 1} OF ${n} · <b>${E(sim.scenarios[at].title)}</b></span>
+        ${prev ? `<span class="pl-best">Best so far <b>${prev.best}</b></span>` : ""}</div>
+      <div class="pl-split">
+        <aside class="pl-side" aria-label="${day ? `Day ${day}'s activities` : "Activities"}"><p class="pl-k">${day ? `DAY ${day}'S ACTIVITIES` : "ACTIVITIES"}</p><ol class="pl-acts">${acts}</ol>
+          <p class="pl-every">🧪 ${n} activities · ${all.length} steps · scored out of 100</p></aside>
+        <section class="pl-main">
+          <div class="pl-title"><h3>${E(sim.title)}</h3><div class="pl-chips">${cur ? `<span>🎯 Activity ${cur.si + 1} of ${n}</span><span class="mono">Step ${r.at + 1} of ${all.length}</span>` : ""}<span class="mono">${r.at >= all.length ? "Final score" : "Score so far"}: ${scoreOf(r)}</span></div></div>
+          ${body}
+        </section>
+      </div></div>`;
+  }
+
   function html(m){
     const sim = simOf(m);
     if(!sim) return `<div class="empty">This practice session isn't set up yet.</div>`;
     const r = run(m.id), all = steps(sim), prev = saved(m.id);
+    if(isLab(sim)){
+      if(r.at >= all.length) return labFrame(m, sim, r, `<div class="pl-panes pl-one">${doneHtml(m, sim, r)}</div>`);
+      if(r.at === 0 && !r.started) return labFrame(m, sim, r, `<div class="pl-panes pl-one"><div class="px-card px-intro"><h3>🎯 Your case</h3><p>${E(sim.intro)}</p>
+        <p class="px-meta">${sim.scenarios.length} activities · ${all.length} steps · scored out of 100${prev ? ` · your best so far: <b>${prev.best}</b>` : ""}</p>
+        <button class="btn btn-primary" type="button" onclick="CSPractice.start('${m.id}')">Start the practice →</button></div></div>`);
+      const cur = all[r.at], sc = sim.scenarios[cur.si], st = cur.st;
+      // the two panes share the width by how much each holds: the case file's text against the step's question and answers
+      const caseLen = sc.brief.join(" ").length, moveLen = (st.q || "").length + (st.line || "").length + (st.options || []).reduce((a, o) => a + o.a.length + (r.answered ? (o.fb || "").length / 3 : 0), 0) + (st.items || []).join(" ").length * 1.6 + (st.fields || []).length * 160;
+      const share = Math.max(0.34, Math.min(0.7, caseLen / (caseLen + moveLen * 1.5)));
+      return labFrame(m, sim, r, `<div class="pl-panes" style="--pl-c:${(share * 100).toFixed(1)}%">
+        <div class="pl-case"><p class="pl-case-h">📁 Case file · ${E(sc.title)}</p>${caseHtml(sc)}</div>
+        <div class="pl-move px-step"><p class="pl-mk">YOUR MOVE</p>${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
+          <p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>`, cur);
+    }
     if(r.at >= all.length) return doneHtml(m, sim, r);
     if(r.at === 0 && !r.started) return `<div class="px-card px-intro"><h3>🎯 ${E(sim.title)}</h3><p>${E(sim.intro)}</p>
       <p class="px-meta">${sim.scenarios.length} scenario${sim.scenarios.length === 1 ? "" : "s"} · ${all.length} step${all.length === 1 ? "" : "s"} · scored out of 100${prev ? ` · your best so far: <b>${prev.best}</b>` : ""}</p>

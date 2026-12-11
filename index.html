@@ -649,16 +649,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-elite.css?v=2026.11.27b">
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.09a">
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.11a">
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
 <script src="/js/cs-decks.js?v=2026.12.04a"></script>
-<script src="/js/cs-practice.js?v=2026.11.27a"></script>
+<script src="/js/cs-practice.js?v=2026.12.11a"></script>
 <script src="/js/fl-practice.js?v=2026.12.03a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.04b"></script>
 <script src="/js/fl-tools.js?v=2026.12.09a"></script>
-<script src="/js/cs-course.js?v=2026.12.04a"></script>
+<script src="/js/cs-course.js?v=2026.12.11a"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
 <script>document.documentElement.classList.add("lsh-booting");setTimeout(function(){document.documentElement.classList.remove("lsh-booting");},4000);</script>
@@ -1529,17 +1529,17 @@ window.addEventListener("resize", () => requestAnimationFrame(fitDayIntro));
    Know Your Tools, a Practice Lab's case file, a question with its exhibits, the Scorecard) draws its content a little smaller
    until it fits, down to FIT_MIN. Display only: nothing is moved, hidden or re-ordered, and a phone keeps its normal flow. */
 const FIT_MIN = 0.55;
-const FIT_BOXES = "main .ag-list, main .ag-focus, main .lab-box, main .qa-list, main .guide, main .done-box, main .stage-body, main .tsim-screen, main .tl-todo, main .tl-side, main .ktv-seq, main .ktv-main";
+const FIT_BOXES = "main .ag-list, main .ag-focus, main .lab-box, main .qa-list, main .guide, main .done-box, main .stage-body, main .tsim-screen, main .tl-todo, main .tl-side, main .pl-side, main .pl-case, main .pl-move, main .ktv-seq, main .ktv-main";
 const fitOff = () => window.matchMedia("(max-width: 900px), (max-height: 559px)").matches;
-function fitKids(box, over){
+function fitKids(box, over, min){
   const kids = [...box.children]; kids.forEach((k) => { k.style.zoom = ""; });
   if(fitOff() || !over()) return;
-  for(let z = 0.97; z >= FIT_MIN; z -= 0.03){ kids.forEach((k) => { k.style.zoom = z.toFixed(2); }); if(!over()) return; }
+  for(let z = 0.97; z >= (min || FIT_MIN) - 0.001; z -= 0.03){ kids.forEach((k) => { k.style.zoom = z.toFixed(2); }); if(!over()) return; }
 }
 function fitScreen(){
   document.querySelectorAll(FIT_BOXES).forEach((b) => {
     if(b.querySelector(".frame-box")) return;   // a slide or a video already fills its room
-    fitKids(b, () => b.scrollHeight > b.clientHeight + 1);
+    fitKids(b, () => b.scrollHeight > b.clientHeight + 1, b.matches(".pl-case") ? 0.5 : FIT_MIN);   // a Practice Lab's long case file may go a little smaller
   });
   const m = document.querySelector("main.main-score");
   if(m) fitKids(m, () => document.documentElement.scrollHeight > window.innerHeight + 1);

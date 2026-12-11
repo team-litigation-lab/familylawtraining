@@ -98,7 +98,7 @@ window.LN_COURSE = {
        "name": "Judicial Council Forms",
        "what": "The mandatory and optional court forms: FL-100 Petition, FL-110 Summons, FL-140 and FL-150 disclosures, FL-300 Request for Order and more.",
        "how": "Days 2 to 5. Always download the current revision; the date is in the form's footer.",
-       "link": "https://courts.ca.gov/rules-forms/find-your-court-forms"
+       "link": "https://courts.ca.gov/forms-rules/court-forms"
       },
       {
        "icon": "⚖",
@@ -106,7 +106,7 @@ window.LN_COURSE = {
        "name": "California Rules of Court",
        "what": "The statewide court rules, including Title 5 (family and juvenile) on filing, service and hearings.",
        "how": "Whenever you calendar a deadline or prepare a filing.",
-       "link": "https://courts.ca.gov/rules-forms/rules-court"
+       "link": "https://courts.ca.gov/forms-rules/rules-court"
       },
       {
        "icon": "🧮",
