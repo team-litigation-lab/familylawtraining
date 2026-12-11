@@ -69,6 +69,66 @@ const SOLVE = {
     const a = [1, 7, 2, 7, 3, 7]; for (let i = 0; i < a.length; i++) await choose(p, 'm' + i, { index: a[i] });
   }
 };
+// 💻 Legal VA App Simulators
+const PIERCE = 'Pierce (26STFL04812)';
+const APPS = {
+  async inbox(p){
+    const want = [[PIERCE, 'Court notice', 1], [PIERCE, 'Opposing counsel', 2], [PIERCE, 'Client', 3], ['Not a client matter', 'Phishing', 4],
+      ['Castellanos (Dissolution)', 'Billing / trust', 5], [PIERCE, 'Court notice', 6]];
+    for (let i = 0; i < want.length; i++) {
+      await p.click(`.ts-mrow >> nth=${i}`);
+      await choose(p, 'm' + i, want[i][0]); await choose(p, 'l' + i, want[i][1]); await choose(p, 'n' + i, { index: want[i][2] });
+    }
+  },
+  async calendar(p){
+    const ev = async (o) => {
+      await fill(p, 'ev_title', o.t); await fill(p, 'ev_date', o.d); await choose(p, 'ev_time', o.time); await choose(p, 'ev_type', o.type); await fill(p, 'ev_loc', o.loc);
+      for (const k of o.on) await p.check(`.tsim [data-k="${k}"]`);
+      await p.click('.tsim button:has-text("Add event")');
+    };
+    await ev({ t: 'Pierce: RFO hearing', d: '03/04/2027', time: '8:30 AM', type: 'Hearing', loc: 'Dept. 2, Stanley Mosk', on: ['a_w', 'a_l', 'r_1w', 'r_1d'] });
+    await ev({ t: 'Pierce: reply papers due', d: '2/25/2027', time: 'All day', type: 'Deadline', loc: '', on: ['a_w'] });
+    await ev({ t: 'Pierce: CCRC', d: '02/10/2027', time: '9:00 AM', type: 'Appointment', loc: 'Family Court Services', on: ['a_w', 'a_l', 'r_1d'] });
+    assert.strictEqual(await p.$$eval('.ts-table tbody tr', (r) => r.length), 3, 'three events on the calendar');
+  },
+  async efile(p){
+    await choose(p, 'court', 'LASC · Family Law'); await fill(p, 'caseno', '26STFL04812'); await choose(p, 'ftype', 'Subsequent filing'); await choose(p, 'party', { index: 1 });
+    await tab(p, 'Documents'); const r = ['Lead document', 'Attachment', 'Attachment', "Don't file", "Don't file"]; for (let i = 0; i < r.length; i++) await choose(p, 'd' + i, r[i]);
+    await tab(p, 'Service'); await p.check('.tsim [data-k="es_m"]'); await p.check('.tsim [data-k="nt_w"]');
+    await tab(p, 'Notifications'); await choose(p, 'rej', { index: 1 });
+  },
+  async esign(p){
+    for (const [n, e, r] of [['Lauren Pierce', 'lauren.pierce@example.com', 'Needs to sign'], ['Atty. Elena Whitmore', 'ewhitmore@whitmorefamilylaw.example', 'Receives a copy']]) {
+      await fill(p, 'rn', n); await fill(p, 're', e); await choose(p, 'rr', r); await p.click('.tsim button:has-text("+ Add")');
+    }
+    await choose(p, 'sA', 'Date signed'); await choose(p, 'sB', 'Full name'); await choose(p, 'sC', 'Signature');
+    await fill(p, 'subj', 'Pierce: please sign your FL-150'); await choose(p, 'reply', { index: 1 });
+  },
+  async time(p){
+    const rows = [[PIERCE, '0.3', 'Billable'], [PIERCE, '.4', 'Billable'], ['Firm / administrative', '0.1', 'Non-billable'], ['Castellanos (Dissolution)', '0.4', 'Billable'], [PIERCE, '0.2', 'Billable']];
+    for (let i = 0; i < rows.length; i++) { await choose(p, 'tm' + i, rows[i][0]); await fill(p, 'th' + i, rows[i][1]); await choose(p, 'tb' + i, rows[i][2]); }
+    await fill(p, 'tot', '1.3'); await fill(p, 'amt', '$162.50');
+  },
+  async serve(p){
+    await fill(p, 'who', 'Daniel Pierce'); await fill(p, 'addr', '4410 Larkspur Lane, Glendale, CA 91206');
+    await choose(p, 'server', 'Registered process server'); await choose(p, 'method', 'Personal service');
+    for (const f of ['FL-100', 'FL-110', 'FL-105', 'FL-120']) await p.check(`.ts-form:has(b:text-is("${f}")) input`);
+    await fill(p, 'notes', 'Home after 6:00 pm on weekdays. Do not serve him at the children\'s school.');
+    await tab(p, 'Proof of service'); await fill(p, 'pdate', '11/09/2026'); await choose(p, 'pform', { index: 1 }); await fill(p, 'rdue', '12/09/2026');
+  },
+  async portal(p){ for (let i = 0; i < 6; i++) await choose(p, 'p' + i, { index: i + 1 }); },
+  async vault(p){
+    const v = [['Pleadings', '2026-11-02 FL-100 Petition - Lauren Pierce'], ['Financial', '2026-11-30 Pay stub - Lauren Pierce'], ['Pleadings', '2026-11-09 FL-115 Proof of Service - Daniel Pierce'],
+      ['Correspondence', '2026-12-03 Email re proposed stipulation - Marcus Lee'], ['Court notices', '2026-12-04 Notice of Hearing - LASC'], ['Billing', '2026-12-01 Invoice 1042 - Lauren Pierce']];
+    for (let i = 0; i < v.length; i++) { await choose(p, 'vf' + i, v[i][0]); await fill(p, 'vn' + i, v[i][1]); }
+    await p.check('.tsim [data-k="redact"]');
+  }
+};
+// each tools module: how to open it, its simulators' solvers, and its Scorecard tab
+const MODULES = [
+  { name: 'Know Your Tools', open: (p) => p.click('.kt-card .btn'), solve: SOLVE, tab: '🧰 Tools' },
+  { name: 'Legal VA App Simulators', open: (p) => p.evaluate(() => window.openModule(1, 'd1-apps')), solve: APPS, tab: '💻 VA Apps' }
+];
 
 (async () => {
   const browser = await chromium.launch(), fail = [];
@@ -78,11 +138,14 @@ const SOLVE = {
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Sim', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
-    await p.click('.kt-card .btn'); await p.waitForSelector('.ktv');
-    await settle(p); for (const x of await scrolls(p)) fail.push(`${vp.width}×${vp.height} Know Your Tools overview: ${x}`);
-    if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/ktv.png` });
+    for (const M of MODULES) {
+    await p.goto(BASE); await p.waitForSelector('.day-card');
+    await M.open(p); await p.waitForSelector('.ktv');
+    await settle(p); for (const x of await scrolls(p)) fail.push(`${vp.width}×${vp.height} ${M.name} overview: ${x}`);
+    if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/ktv-${M.tab.slice(-4).trim()}.png` });
     const sims = await p.$$eval('.ktv-row[onclick^="FLTools.open"]', (bs) => bs.map((b) => b.getAttribute('onclick').match(/'(\w+)'/)[1]));
-    assert.deepStrictEqual(sims.sort(), Object.keys(SOLVE).sort(), 'every tool card has its simulator');
+    assert.deepStrictEqual(sims.sort(), Object.keys(M.solve).sort(), `every ${M.name} row has its simulator`);
+    const SOLVE = M.solve;
     for (const id of Object.keys(SOLVE)) {
       const tag = `${vp.width}×${vp.height} ${id}`;
       await p.click(`.ktv-row[onclick="FLTools.open('${id}')"]`); await p.waitForSelector('.tsim');
@@ -103,14 +166,16 @@ const SOLVE = {
       if (!(await p.textContent(`.ktv-row[onclick="FLTools.open('${id}')"]`)).includes('100')) fail.push(`${tag}: the card doesn't show the best score`);
     }
     await p.click('.nav button:has-text("Scorecard")'); await p.waitForSelector('.sc-card');
-    await p.click('.sc-ttab'); await p.waitForSelector('.sc-st-t tbody .sc-act');
+    await p.click(`.sc-ttab:has-text("${M.tab}")`); await p.waitForSelector('.sc-st-t tbody .sc-act');
     const rows = await p.$$eval('.sc-st-t tbody .sc-act .sc-spill', (s) => s.map((x) => x.textContent));
-    if (rows.length !== 7 || rows.some((r) => r !== '100')) fail.push(`${vp.width}×${vp.height} Scorecard 🧰 Tools: ${rows.join(',')}`);
-    if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/sim-scorecard.png` });
+    const n = Object.keys(SOLVE).length;
+    if (rows.length !== n || rows.some((r) => r !== '100')) fail.push(`${vp.width}×${vp.height} Scorecard ${M.tab}: ${rows.join(',')}`);
+    if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/sim-scorecard-${n}.png` });
+    }
     if (errs.length) fail.push(`${vp.width}×${vp.height} page errors: ${errs.join(' | ')}`);
     await p.close();
   }
   await browser.close();
   if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
-  console.log('OK: each Know Your Tools simulator fits one screen, scores 100 when worked right, and shows on the Scorecard.');
+  console.log('OK: each Know Your Tools and VA App simulator fits one screen, scores 100 when worked right, and shows on the Scorecard.');
 })().catch((e) => { console.error(e); process.exit(1); });

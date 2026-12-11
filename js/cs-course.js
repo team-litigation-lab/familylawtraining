@@ -76,6 +76,9 @@ window.LN_COURSE = {
      "title": "Know Your Tools",
      "label": "Know Your Tools",
      "note": "Every tool the family law legal assistant uses. Open each one now, and keep them to hand every day.",
+     "focus": "The family law legal assistant's toolkit",
+     "tab": "🧰 Tools",
+     "objective": "Know the seven tools you use every day, what each is for and when you reach for it. Then work each one on the Pierce matter in its simulator, scoring 80 or more on each.",
      "items": [
       {
        "icon": "🗂",
@@ -131,6 +134,74 @@ window.LN_COURSE = {
        "what": "Plain-English guides to each family law process, useful for explaining steps (never advice) to clients.",
        "how": "When a client asks what happens next: share the guide, and send legal questions to Atty. Whitmore.",
        "link": "https://selfhelp.courts.ca.gov/"
+      }
+     ]
+    },
+    {
+     "id": "d1-apps",
+     "kind": "tools",
+     "title": "Legal VA App Simulators",
+     "label": "VA App Simulators",
+     "note": "The apps a legal VA works in all day, as LSH training replicas, on the Pierce matter.",
+     "focus": "The legal VA's everyday apps",
+     "tab": "💻 VA Apps",
+     "objective": "Work the eight apps a family law legal VA lives in: email, calendar, e-filing, e-signature, time, service, the client portal and the document vault. Each on the Pierce matter, scoring 80 or more on each.",
+     "items": [
+      {
+       "sim": "inbox",
+       "icon": "📧",
+       "name": "LSH InboxDesk™ (email)",
+       "what": "The firm's email: court notices, opposing counsel, the client, billing and the occasional phishing email.",
+       "how": "All day. Triage every email to its matter, label it, and take the right next step."
+      },
+      {
+       "sim": "calendar",
+       "icon": "📅",
+       "name": "LSH CourtCal™ (calendar)",
+       "what": "The firm calendar: hearings, deadlines and appointments, with attendees and reminders.",
+       "how": "Whenever a notice arrives. Calendar it the same day, to the matter, with reminders."
+      },
+      {
+       "sim": "efile",
+       "icon": "📤",
+       "name": "LSH eFile Gateway™ (e-filing)",
+       "what": "The e-filing service provider (EFSP) that files the firm's papers with the court.",
+       "how": "When Atty. Whitmore signs off. File the right documents, in the right order, and handle a rejection."
+      },
+      {
+       "sim": "esign",
+       "icon": "✍️",
+       "name": "LSH SignDesk™ (e-signature)",
+       "what": "The e-signature app: the client signs declarations from home, and the attorney gets a copy.",
+       "how": "For every client declaration. The right signer, the right fields, and never a signature for the client."
+      },
+      {
+       "sim": "time",
+       "icon": "⏱",
+       "name": "LSH TimeKeeper™ (time & billing)",
+       "what": "Time entries in tenths of an hour, to the right matter, billable or not.",
+       "how": "Every day, as you go. Six-minute increments, rounded up."
+      },
+      {
+       "sim": "serve",
+       "icon": "📨",
+       "name": "LSH ServeTrack™ (service of process)",
+       "what": "Service requests to the process server, and the proof of service when it comes back.",
+       "how": "When a petition or order must be served. The right papers, the right person, then file the proof."
+      },
+      {
+       "sim": "portal",
+       "icon": "💬",
+       "name": "LSH ClientPortal™ (secure messages)",
+       "what": "Secure messages with clients: documents in, questions out, and who you may talk to.",
+       "how": "Daily. Answer what you can, send legal questions to the attorney, and protect confidentiality."
+      },
+      {
+       "sim": "vault",
+       "icon": "🗄",
+       "name": "LSH DocVault™ (document management)",
+       "what": "The matter's documents: the right folder, the firm's naming convention, and redaction.",
+       "how": "Every document that arrives. File it, name it, and redact before anything is shared."
       }
      ]
     },

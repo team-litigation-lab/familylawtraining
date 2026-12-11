@@ -176,9 +176,11 @@ function toolAvg(tools, prog){
 let dayAt = 0;
 function cardHtml(rec, prog, who){
   const s = compute(rec, prog), n = COURSE().days.length;
-  const tools = window.FLTools ? window.FLTools.list() : [], onTools = dayAt === -1 && tools.length;
-  const at = onTools ? -1 : dayAt >= 1 && dayAt <= n ? dayAt : ((s.days.find((x) => x.result !== "Passed") || s.days[0] || {}).day || 1);
-  const tabs = `<div class="sc-dtabs" role="tablist" aria-label="Day">${s.days.map((x) => `<button type="button" role="tab" aria-selected="${x.day === at}" class="sc-dtab${x.day === at ? " on" : ""}" onclick="CSScore.day(${x.day}${who ? `,'${E(who)}'` : ""})"><b>Day ${x.day}</b><span>${num(x.score)}</span></button>`).join("")}${tools.length ? `<button type="button" role="tab" aria-selected="${!!onTools}" class="sc-dtab sc-ttab${onTools ? " on" : ""}" onclick="CSScore.day(-1${who ? `,'${E(who)}'` : ""})"><b>🧰 Tools</b><span>${num(toolAvg(tools, prog))}</span></button>` : ""}</div>`;
+  // one tab per tools module (🧰 Tools, 💻 VA Apps): dayAt -1, -2, …
+  const mods = window.FLTools && window.FLTools.modules ? window.FLTools.modules() : [], tm = dayAt < 0 ? mods[-dayAt - 1] : null;
+  const onTools = !!tm, tools = tm ? window.FLTools.list(tm) : [];
+  const at = onTools ? dayAt : dayAt >= 1 && dayAt <= n ? dayAt : ((s.days.find((x) => x.result !== "Passed") || s.days[0] || {}).day || 1);
+  const tabs = `<div class="sc-dtabs" role="tablist" aria-label="Day">${s.days.map((x) => `<button type="button" role="tab" aria-selected="${x.day === at}" class="sc-dtab${x.day === at ? " on" : ""}" onclick="CSScore.day(${x.day}${who ? `,'${E(who)}'` : ""})"><b>Day ${x.day}</b><span>${num(x.score)}</span></button>`).join("")}${mods.map((m, i) => `<button type="button" role="tab" aria-selected="${at === -i - 1}" class="sc-dtab sc-ttab${at === -i - 1 ? " on" : ""}" onclick="CSScore.day(${-i - 1}${who ? `,'${E(who)}'` : ""})"><b>${E(m.tab || "🧰 Tools")}</b><span>${num(toolAvg(window.FLTools.list(m), prog))}</span></button>`).join("")}</div>`;
   return `<div class="sc-tiles">
       <div class="sc-tile"><span>Days completed</span><b>${s.daysDone}<small>/${n}</small></b></div>
       <div class="sc-tile"><span>Average score</span><b>${s.average == null ? "—" : s.average}</b></div>
@@ -187,9 +189,9 @@ function cardHtml(rec, prog, who){
     </div>
     ${tabs}
     <div class="sc-sw"><table class="sc-st-t"><thead><tr><th>Activity</th><th>Score</th><th>🧾 Why this score</th><th>⭐ What you did great</th><th>❌ What was wrong</th><th>💡 What could have been done better</th></tr></thead>
-      ${onTools ? `<tbody><tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>🧰 Know Your Tools</b> <span class="sc-day-t">Simulators</span></span>
-        <span class="sc-day-s">Average ${num(toolAvg(tools, prog))}</span><span class="sc-remark">Practice on each tool, from Day 1 · Know Your Tools. Not part of a day's score.</span></th></tr>
-        ${tools.map((t) => rowHtml(practiceRow({ day: 1 }, { id: "tool-" + t.id, title: t.title + " simulator" }, prog))).join("")}</tbody>` : ""}
+      ${onTools ? `<tbody><tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>${E(tm.tab || "🧰 Tools")}</b> <span class="sc-day-t">${E(tm.title)} · Simulators</span></span>
+        <span class="sc-day-s">Average ${num(toolAvg(tools, prog))}</span><span class="sc-remark">Practice on each one, from Day ${tm.day} · ${E(tm.title)}. Not part of a day's score.</span></th></tr>
+        ${tools.map((t) => rowHtml(practiceRow({ day: tm.day }, { id: "tool-" + t.id, title: t.title + " simulator" }, prog))).join("")}</tbody>` : ""}
       ${s.days.map((x, i) => { if(x.day !== at) return ""; const d = COURSE().days[i], rows = rowsOf(d, rec, prog); return `<tbody>
       <tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>Day ${x.day}</b> <span class="sc-day-t">${E(x.title)}</span></span>
         <span class="sc-day-s">Day score ${num(x.score)}</span>${pill(x.result)}<span class="sc-remark">${E(x.remark)}</span></th></tr>
@@ -223,7 +225,7 @@ function show(id){
   window.overlay(`<div class="mh-day">${E(r.batch || "")} · Scorecard</div><div class="mh-title">${E(r.name || r.id)}</div>`, `<div class="sc-card">${cardHtml(r, (S.admin.progress || {})[id], id)}</div>`);
 }
 // a Day tab: the trainee's own page draws again; a trainer's panel opens again on that day
-function day(n, id){ dayAt = Number(n) || 0;   // -1: the 🧰 Tools tab
+function day(n, id){ dayAt = Number(n) || 0;   // -1, -2, …: a tools module's tab (🧰 Tools, 💻 VA Apps)
   if(id) show(id); else window.render(); }
 
 // Trainers open the batch's Scorecards from 🏅 Scorecards in the top bar.

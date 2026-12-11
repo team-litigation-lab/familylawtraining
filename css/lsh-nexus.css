@@ -572,3 +572,38 @@ html:root body:not(#n1):not(#n2):not(#n3) .pl-split{grid-template-columns:19fr 8
 html:root body:not(#n1):not(#n2):not(#n3) .pl-move .px-order li .px-should{display:block !important;font-size:12.5px !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .pl-panes:not(.pl-one){grid-template-columns:minmax(0,calc(var(--pl-case,.6) * 100fr)) minmax(0,calc((1 - var(--pl-case,.6)) * 100fr)) !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .pl-panes:not(.pl-one){grid-template-columns:minmax(0,var(--pl-c,58%)) minmax(0,1fr) !important;}
+
+/* ===== 💻 Legal VA App Simulators: the mock apps' own screens (InboxDesk, CourtCal, eFile, SignDesk, TimeKeeper, ServeTrack, DocVault) ===== */
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mail{display:grid !important;grid-template-columns:minmax(0,38%) minmax(0,1fr) !important;gap:10px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mlist{display:flex !important;flex-direction:column !important;gap:4px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow{display:grid !important;grid-template-columns:minmax(0,1fr) auto !important;gap:0 6px !important;text-align:left !important;background:#fff !important;border:1px solid #E1E4EC !important;border-left:3px solid #CBD5E1 !important;border-radius:7px !important;padding:5px 8px !important;cursor:pointer !important;color:#1B2240 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow b{font-size:12.5px !important;font-weight:800 !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow small{font-size:10.5px !important;color:#6A7089 !important;white-space:nowrap !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow span{grid-column:1 / -1 !important;font-size:12px !important;line-height:1.3 !important;color:#3A4160 !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow:hover{border-color:#F59E0B !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow.on{background:#FFF7E6 !important;border-color:#F59E0B !important;border-left-color:#D97706 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mrow.done{border-left-color:#10B981 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mread{border:1px solid #E1E4EC !important;border-radius:8px !important;padding:9px 12px !important;background:#FBFBFD !important;min-width:0 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mread h4{margin:0 0 4px !important;font-size:14.5px !important;line-height:1.3 !important;color:#1B2240 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-from{margin:0 0 6px !important;font-size:12px !important;color:#6A7089 !important;word-break:break-all !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-body{margin:0 0 8px !important;padding:0 0 8px !important;font-size:13px !important;line-height:1.45 !important;color:#1B2240 !important;border-bottom:1px solid #E1E4EC !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-mread .ts-grid{grid-template-columns:1fr 1fr !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-notice{border:1px solid #E1E4EC !important;border-left:4px solid #0F172A !important;border-radius:8px !important;padding:8px 12px !important;background:#FBFBFD !important;margin:0 0 8px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-notice p{margin:0 0 3px !important;font-size:12.5px !important;line-height:1.45 !important;color:#1B2240 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-wrap{flex-wrap:wrap !important;row-gap:4px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-lab{font-size:12px !important;font-weight:800 !important;color:#1B2240 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-check.ts-inl{margin:0 4px 0 0 !important;font-size:12.5px !important;gap:5px !important;white-space:nowrap !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-wrap .btn{margin-left:auto !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-x{background:none !important;border:0 !important;color:#EF4444 !important;font-weight:800 !important;cursor:pointer !important;padding:0 4px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-files{display:flex !important;flex-direction:column !important;gap:6px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-file{display:grid !important;grid-template-columns:minmax(0,1fr) 190px !important;gap:10px !important;align-items:center !important;border:1px solid #E1E4EC !important;border-radius:8px !important;padding:6px 10px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-file span{font:600 12.5px 'JetBrains Mono',monospace !important;color:#1B2240 !important;overflow:hidden !important;text-overflow:ellipsis !important;white-space:nowrap !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-page{border:1px solid #CBD5E1 !important;border-radius:6px !important;background:#fff !important;padding:7px 12px !important;margin:6px 0 8px !important;box-shadow:0 1px 4px rgba(15,23,42,.08) !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-slot{display:grid !important;grid-template-columns:minmax(0,1fr) 180px !important;gap:10px !important;align-items:center !important;padding:4px 0 !important;border-bottom:1px dashed #CBD5E1 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-slot:last-child{border-bottom:0 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-slot span{font:600 12px 'JetBrains Mono',monospace !important;color:#3A4160 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-table .ts-in{padding:3px 6px !important;font-size:12px !important;min-height:0 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-in.ts-s{max-width:110px !important;font-family:'JetBrains Mono',monospace !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-time td:nth-child(2),html:root body:not(#n1):not(#n2):not(#n3) .ts-vault td:nth-child(2){font-size:12px !important;line-height:1.3 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-vault td:first-child,html:root body:not(#n1):not(#n2):not(#n3) .ts-time td:first-child{white-space:nowrap !important;}
+@media (max-width:900px){html:root body:not(#n1):not(#n2):not(#n3) .ts-mail,html:root body:not(#n1):not(#n2):not(#n3) .ts-file,html:root body:not(#n1):not(#n2):not(#n3) .ts-slot{grid-template-columns:1fr !important;}}

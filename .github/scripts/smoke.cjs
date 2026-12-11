@@ -166,7 +166,7 @@ const DECK = /^https:\/\/www\.canva\.com\/design\/[\w-]+\/[\w-]+\/view\?embed$/,
   // 🖥 Presenter view: the trainer's notes and the speaker's notes, in a second window that follows the lesson.
   const [pv] = await Promise.all([a.context().waitForEvent('page'), a.click('.pb-pres')]);
   await pv.waitForSelector('#pv-side .notes');
-  await a.click('.next-btn'); await a.click('.next-btn'); await pv.waitForTimeout(300);   // past 🧰 Know Your Tools to the first slide
+  await a.click('.next-btn'); await a.click('.next-btn'); await a.click('.next-btn'); await pv.waitForTimeout(300);   // past 🧰 Know Your Tools and 💻 VA Apps to the first slide
   assert.equal(await pv.locator('.slide img').count(), 1, 'Presenter view shows the slide that is up');
   assert.ok((await pv.textContent('.notes')).length > 20, 'Presenter view shows the speaker\'s notes');
   const before = await pv.textContent('#pv-count'); await pv.click('#pv-next'); await pv.waitForTimeout(300);

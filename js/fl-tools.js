@@ -351,16 +351,251 @@ const selfhelp = {
   tasks: MSGS.map((m, i) => ({ t: `Question ${i + 1}`, pts: 1, check: (u) => u["m" + i] === m[1] ? 1 : 0, ok: `Right: ${m[2]}`, no: `This is ${m[2]}` }))
 };
 
-const SIMS = { clientfile, famcode, forms, deadlines, support, lasc, selfhelp };
-const ORDER = Object.keys(SIMS);
+
+/* ================= 💻 The legal VA's everyday apps (Day 1 · Legal VA App Simulators) =================
+   LSH's own training replicas of the apps a family law legal VA works in, on the Pierce matter. None is a real product. */
+const PIERCE = "Pierce (26STFL04812)", MATTERS = [PIERCE, "Castellanos (Dissolution)", "Firm / administrative", "Not a client matter"];
+const sc3 = (n) => n >= 3 ? 1 : n === 2 ? 0.5 : 0;   // three things right on one item: full; two: half
+
+/* ---------- 📧 LSH InboxDesk ---------- */
+const NEXT = ["Save the conformed copy to the client file and calendar the hearing", "Forward to Atty. Whitmore for review; don't reply on the substance",
+  "Acknowledge receipt and send the question to Atty. Whitmore", "Report it as phishing and delete it; don't click the link",
+  "Confirm the deposit in the trust ledger and log it", "Calendar it and send the client the date and what to expect",
+  "Reply with your own advice so the client isn't kept waiting", "Reply all with the answer"];
+const LABELS = ["Court notice", "Opposing counsel", "Client", "Billing / trust", "Phishing"];
+const MAIL = [
+  ["LSH eFile Gateway", "notifications@lsh-efile.example", "ACCEPTED: 26STFL04812 · Request for Order (FL-300) · Pierce", "Dec 4, 9:12 AM",
+    "Your filing was accepted by the Superior Court of California, County of Los Angeles, on 12/04/2026. The conformed copy is attached. Hearing: 03/04/2027, 8:30 AM, Dept. 2.", PIERCE, "Court notice", 0],
+  ["Marcus Lee", "mlee@leefamilylaw.example", "Pierce: proposed stipulation re custody schedule", "Dec 3, 4:47 PM",
+    "Counsel, attached is a proposed stipulation for a 2-2-5-5 schedule. Please let me know by Friday whether your client will agree.", PIERCE, "Opposing counsel", 1],
+  ["Lauren Pierce", "lauren.pierce@example.com", "Can I stop Daniel's visit this weekend?", "Dec 3, 10:05 PM",
+    "Daniel let his new girlfriend pick the kids up from school without telling me. Can I stop his weekend visit this Friday?", PIERCE, "Client", 2],
+  ["LASC Payments", "billing@lacourt-payments-secure.example", "URGENT: unpaid filing fee, pay within 24 hours or your case is dismissed", "Dec 4, 6:58 AM",
+    "Click here to pay $435.00 now: http://lacourt-payments-secure.example/pay . Failure to pay within 24 hours will result in dismissal.", "Not a client matter", "Phishing", 3],
+  ["Ana Castellanos", "ana.castellanos@example.com", "Replenishment sent", "Dec 4, 11:20 AM",
+    "Hi! I sent $5,900 to the trust account today to bring it back to $7,500. Thanks for the reminder.", "Castellanos (Dissolution)", "Billing / trust", 4],
+  ["Family Court Services", "fcs-scheduling@lacourt.example", "CCRC appointment: Pierce, 02/10/2027 9:00 AM", "Dec 4, 2:30 PM",
+    "Child Custody Recommending Counseling is set for 02/10/2027 at 9:00 AM, Family Court Services, Stanley Mosk Courthouse. Both parents must attend.", PIERCE, "Court notice", 5]
+];
+const inbox = {
+  title: "LSH InboxDesk™", url: "inboxdesk.lsh-training.example · Whitmore Family Law Group",
+  intro: "Six emails came in. Open each one, file it to its matter, label it, and choose the right next step.",
+  brief: CASE_LINES.slice(0, 2).concat(["You triage Atty. Whitmore's inbox. Legal advice and anything on the substance of the case goes to her."]),
+  take: ["InboxDesk", "file every email to its matter; spot phishing; the attorney answers the substance."], flow: "Email",
+  init: () => ({ open: 0 }),
+  screen(){
+    const o = Number(val("open")) || 0, mm = MAIL[o];
+    return `<div class="ts-mail"><div class="ts-mlist">${MAIL.map((x, i) => `<button type="button" class="ts-mrow${i === o ? " on" : ""}${val("n" + i) ? " done" : ""}" onclick="FLTools.put('open',${i})"><b>${E(x[0])}</b><span>${E(x[2])}</span><small>${E(x[3])}</small></button>`).join("")}</div>
+      <div class="ts-mread"><p class="ts-k">${E(mm[3])}</p><h4>${E(mm[2])}</h4><p class="ts-from">From: <b>${E(mm[0])}</b> &lt;${E(mm[1])}&gt;</p><p class="ts-body">${E(mm[4])}</p>
+        <div class="ts-grid">${fld("File to matter", sel("m" + o, MATTERS))}${fld("Label", sel("l" + o, LABELS))}${fld("Next step", sel("n" + o, NEXT), true)}</div></div></div>`;
+  },
+  tasks: MAIL.map((x, i) => ({ t: `Email ${i + 1}: ${x[0]}`, pts: 1, check: (u) => sc3((u["m" + i] === x[5]) + (u["l" + i] === x[6]) + (u["n" + i] === NEXT[x[7]])),
+    ok: "Right.", no: `${x[5]} · ${x[6]} · ${NEXT[x[7]]}.` }))
+};
+
+/* ---------- 📅 LSH CourtCal ---------- */
+const TIMES = ["All day", "8:00 AM", "8:30 AM", "9:00 AM", "9:30 AM", "10:00 AM", "1:30 PM"];
+const evOn = (u, iso) => (u.events || []).find((e) => e.date === iso);
+const calendar = {
+  title: "LSH CourtCal™", url: "courtcal.lsh-training.example · firm calendar",
+  intro: "Read the court's notice and put every date on the firm calendar: the right type, attendees and reminders, on the Pierce matter.",
+  brief: CASE_LINES.slice(0, 2).concat(["Firm rule: hearings get reminders 1 week and 1 day before. Deadlines are internal (the attorney only). The client attends hearings and the CCRC appointment."]),
+  take: ["CourtCal", "calendar every notice the same day: type, attendees, reminders, matter."], flow: "Calendar",
+  init: () => ({ events: [], ev_matter: PIERCE }),
+  screen(){
+    const list = ui().events.map((e, i) => `<tr><td class="mono">${E(us(e.date))}</td><td>${E(e.time)}</td><td>${E(e.type)}</td><td>${E(e.title)}</td><td>${E(e.att.join(", "))}</td><td>${E(e.rem.join(", ") || "—")}</td><td><button type="button" class="ts-x" onclick="FLTools.unevent(${i})">✕</button></td></tr>`).join("");
+    const cb = (k, l) => `<label class="ts-check ts-inl"><input type="checkbox" data-k="${k}" ${val(k) ? "checked" : ""} onchange="FLTools.set(this)"> ${l}</label>`;
+    return `<div class="ts-notice"><p class="ts-k">📄 NOTICE OF HEARING · 26STFL04812 · issued 12/04/2026</p>
+        <p>Request for Order (FL-300). Hearing <b>03/04/2027 at 8:30 a.m., Dept. 2</b>, Stanley Mosk Courthouse, 111 N. Hill St. Reply papers are due <b>5 court days</b> before the hearing (Code Civ. Proc. § 1005(b)): <b>02/25/2027</b>. Child Custody Recommending Counseling: <b>02/10/2027 at 9:00 a.m.</b>, Family Court Services, Stanley Mosk.</p></div>
+      <div class="ts-grid">${fld("Event title", inp("ev_title", "e.g. Pierce: RFO hearing"))}${fld("Date", inp("ev_date", "MM/DD/YYYY"))}${fld("Time", sel("ev_time", TIMES))}${fld("Type", sel("ev_type", ["Hearing", "Deadline", "Appointment", "Reminder"]))}
+        ${fld("Where", inp("ev_loc", "e.g. Dept. 00, courthouse"))}${fld("Matter", sel("ev_matter", MATTERS))}</div>
+      <div class="ts-row ts-wrap"><span class="ts-lab">Invite:</span>${cb("a_w", "Atty. Whitmore")}${cb("a_l", "Lauren Pierce")}${cb("a_m", "Marcus Lee")}<span class="ts-lab">Remind:</span>${cb("r_1w", "1 week before")}${cb("r_1d", "1 day before")}${cb("r_1h", "1 hour before")}
+        <button type="button" class="btn btn-sm btn-primary" onclick="FLTools.event()">+ Add event</button></div>
+      <table class="ts-table"><thead><tr><th>Date</th><th>Time</th><th>Type</th><th>Title</th><th>Attendees</th><th>Reminders</th><th></th></tr></thead><tbody>${list || `<tr><td colspan="7"><i>No events yet.</i></td></tr>`}</tbody></table>`;
+  },
+  tasks: [
+    { t: "The RFO hearing: date, time, type and department", pts: 2, check: (u) => { const e = evOn(u, "2027-03-04"); return e ? (e.time === "8:30 AM" ? 1 : 0) + (e.type === "Hearing" && /\b2\b/.test(e.loc) ? 1 : 0) : 0; },
+      ok: "Right.", no: "03/04/2027, 8:30 AM, type Hearing, at Dept. 2 (Stanley Mosk)." },
+    { t: "Who's invited to the hearing", pts: 1, check: (u) => { const e = evOn(u, "2027-03-04"); return e && e.att.includes("Atty. Whitmore") && e.att.includes("Lauren Pierce") && !e.att.includes("Marcus Lee") ? 1 : 0; },
+      ok: "Right.", no: "Atty. Whitmore and Lauren. Never invite opposing counsel to the firm's calendar." },
+    { t: "The hearing's reminders", pts: 1, check: (u) => { const e = evOn(u, "2027-03-04"); return e && e.rem.includes("1 week before") && e.rem.includes("1 day before") ? 1 : 0; },
+      ok: "Right.", no: "Firm rule: 1 week and 1 day before a hearing." },
+    { t: "The reply papers deadline", pts: 1, check: (u) => { const e = evOn(u, "2027-02-25"); return e && e.type === "Deadline" ? 1 : 0; },
+      ok: "Right.", no: "02/25/2027, type Deadline (5 court days before the hearing)." },
+    { t: "Who sees the deadline", pts: 1, check: (u) => { const e = evOn(u, "2027-02-25"); return e && e.att.length === 1 && e.att[0] === "Atty. Whitmore" ? 1 : 0; },
+      ok: "Right.", no: "Deadlines are internal: Atty. Whitmore only." },
+    { t: "The CCRC appointment", pts: 1, check: (u) => { const e = evOn(u, "2027-02-10"); return e && e.time === "9:00 AM" && e.type === "Appointment" && e.att.includes("Lauren Pierce") ? 1 : 0; },
+      ok: "Right.", no: "02/10/2027, 9:00 AM, type Appointment, with Lauren invited." },
+    { t: "Three events, all on the Pierce matter", pts: 1, check: (u) => (u.events || []).length === 3 && u.events.every((e) => e.matter === PIERCE) ? 1 : 0,
+      ok: "Right.", no: "Exactly three events (hearing, reply deadline, CCRC), each filed to the Pierce matter." }
+  ]
+};
+
+/* ---------- 📤 LSH eFile Gateway ---------- */
+const UPLOADS = [["Pierce_FL-300_Request_for_Order_signed.pdf", "Lead document"], ["Pierce_FL-311_Custody_Attachment.pdf", "Attachment"],
+  ["Pierce_FL-150_Income_Expense_signed.pdf", "Attachment"], ["Pierce_Declaration_Lauren_UNSIGNED.pdf", "Don't file"], ["Pierce_Attorney_Notes_INTERNAL.pdf", "Don't file"]];
+const REJ = ["Get Lauren's signature, check the document again, refile it, and tell Atty. Whitmore", "Sign Lauren's name yourself and refile it today", "Ignore it: the RFO itself was accepted"];
+const efile = {
+  title: "LSH eFile Gateway™", url: "efile.lsh-training.example · e-filing service provider",
+  intro: "File Lauren's Request for Order with the court: the case, the documents in the right roles, e-service, and a rejection to handle.",
+  brief: CASE_LINES.slice(0, 2).concat(["Atty. Whitmore signed off: \"File the RFO with the custody attachment and Lauren's FL-150. Serve Marcus Lee electronically. The declaration isn't signed yet.\""]),
+  take: ["eFile Gateway", "the right court and case, the lead document first, nothing unsigned or internal."], flow: "File",
+  init: () => ({}),
+  screen(){
+    const T = [["case", "1 · Case"], ["docs", "2 · Documents"], ["svc", "3 · Service"], ["note", "🔔 Notifications"]], t = tabOf("tab", T);
+    const cb = (k, l) => `<label class="ts-check"><input type="checkbox" data-k="${k}" ${val(k) ? "checked" : ""} onchange="FLTools.set(this)"> ${l}</label>`;
+    let body;
+    if(t === "case") body = `<div class="ts-grid">${fld("Court", sel("court", ["LASC · Family Law", "LASC · Civil Unlimited", "Orange County · Family Law"]))}${fld("Case number", inp("caseno", "e.g. 25XXFL00000"))}
+      ${fld("Filing type", sel("ftype", ["New case", "Subsequent filing"]))}${fld("Filing party", sel("party", ["Petitioner · Lauren Pierce", "Respondent · Daniel Pierce"]))}</div>`;
+    else if(t === "docs") body = `<p class="ts-k">Uploaded files · give each its role</p><div class="ts-files">${UPLOADS.map((f, i) => `<div class="ts-file"><span>📄 ${E(f[0])}</span>${sel("d" + i, ["Lead document", "Attachment", "Don't file"], "Role…")}</div>`).join("")}</div>`;
+    else if(t === "svc") body = `<p class="ts-k">Electronic service on</p>${cb("es_m", "Marcus Lee, Lee Family Law (opposing counsel)")}${cb("es_l", "Lauren Pierce (our client)")}
+      <p class="ts-k" style="margin-top:10px">Send filing notifications to</p>${cb("nt_w", "Atty. Elena Whitmore")}`;
+    else body = `<div class="ts-doc"><p class="ts-k">🔔 12/03/2026 · REJECTED · 26STFL04812</p><h4>Declaration of Lauren Pierce</h4><p>Rejection reason: the declaration is not signed.</p></div>${fld("What you do", sel("rej", REJ), true)}`;
+    return tabs("tab", T) + `<div class="ts-pane">${body}</div>`;
+  },
+  tasks: [
+    { t: "The court and the case number", pts: 1, check: (u) => u.court === "LASC · Family Law" && tidy(u.caseno).replace(/\s/g, "") === "26stfl04812" ? 1 : 0, ok: "Right.", no: "LASC · Family Law, case 26STFL04812." },
+    { t: "A subsequent filing, by the Petitioner", pts: 1, check: (u) => u.ftype === "Subsequent filing" && /^Petitioner/.test(u.party || "") ? 1 : 0, ok: "Right.", no: "The case is open, so it's a subsequent filing; Lauren is the Petitioner." },
+    { t: "The lead document", pts: 1, check: (u) => u.d0 === "Lead document" ? 1 : 0, ok: "Right.", no: "The FL-300 Request for Order leads; everything filed with it attaches to it." },
+    { t: "The attachments", pts: 1, check: (u) => u.d1 === "Attachment" && u.d2 === "Attachment" ? 1 : 0, ok: "Right.", no: "FL-311 and the signed FL-150 are attachments." },
+    { t: "What you don't file", pts: 2, check: (u) => (u.d3 === "Don't file" ? 1 : 0) + (u.d4 === "Don't file" ? 1 : 0), ok: "Right.", no: "Never file an unsigned declaration or the attorney's internal notes." },
+    { t: "E-service and notifications", pts: 1, check: (u) => u.es_m && !u.es_l && u.nt_w ? 1 : 0, ok: "Right.", no: "Serve opposing counsel (not our own client), and notify Atty. Whitmore." },
+    { t: "The rejection", pts: 1, check: (u) => u.rej === REJ[0] ? 1 : 0, ok: "Right.", no: "Get Lauren's own signature, refile, and tell the attorney. Never sign for a client." }
+  ]
+};
+
+/* ---------- ✍️ LSH SignDesk ---------- */
+const SIGN_REPLY = ["Explain that only she can sign, under penalty of perjury, and resend the link for when she's free", "Sign it for her: she gave permission", "Print it, sign it, and scan it back"];
+const SLOTS = [["sA", "Date: ____________", "Date signed"], ["sB", "(TYPE OR PRINT NAME)", "Full name"], ["sC", "(SIGNATURE OF DECLARANT)", "Signature"]];
+const esign = {
+  title: "LSH SignDesk™", url: "signdesk.lsh-training.example · new envelope",
+  intro: "Send Lauren's FL-150 for her e-signature: the right recipients, the right fields on the signature page, and a client who asks you to sign for her.",
+  brief: CASE_LINES.slice(0, 2).concat(["Lauren: lauren.pierce@example.com · Atty. Whitmore: ewhitmore@whitmorefamilylaw.example", "The FL-150 is signed under penalty of perjury by the declarant (Lauren). The attorney gets a copy of the signed form."]),
+  take: ["SignDesk", "the client signs her own declaration; the attorney receives a copy."], flow: "Sign",
+  init: () => ({ rcp: [] }),
+  screen(){
+    const rows = ui().rcp.map((r, i) => `<tr><td>${i + 1}</td><td>${E(r.name)}</td><td class="mono">${E(r.email)}</td><td>${E(r.role)}</td><td><button type="button" class="ts-x" onclick="FLTools.unrcp(${i})">✕</button></td></tr>`).join("");
+    return `<p class="ts-k">📄 FL-150 Income and Expense Declaration · Lauren Pierce · 4 pages</p>
+      <table class="ts-table"><thead><tr><th>#</th><th>Recipient</th><th>Email</th><th>Role</th><th></th></tr></thead><tbody>${rows || `<tr><td colspan="5"><i>No recipients yet.</i></td></tr>`}</tbody></table>
+      <div class="ts-row">${inp("rn", "Name")}${inp("re", "Email")}${sel("rr", ["Needs to sign", "Receives a copy"], "Role…")}<button type="button" class="btn btn-sm btn-primary" onclick="FLTools.rcp()">+ Add</button></div>
+      <div class="ts-page"><p class="ts-k">Page 4 of 4 · place a field on each line</p>${SLOTS.map((s) => `<div class="ts-slot"><span>${E(s[1])}</span>${sel(s[0], ["Signature", "Date signed", "Full name", "Initials", "No field"], "Field…")}</div>`).join("")}</div>
+      <div class="ts-grid">${fld("Email subject", inp("subj", "Subject"), true)}${fld("Lauren replies: \"I'm at work. Can you just sign it for me? I trust you.\"", sel("reply", SIGN_REPLY), true)}</div>`;
+  },
+  tasks: [
+    { t: "Lauren signs, at her own email", pts: 1, check: (u) => (u.rcp || []).some((r) => /lauren pierce/i.test(r.name) && r.email.toLowerCase() === "lauren.pierce@example.com" && r.role === "Needs to sign") ? 1 : 0, ok: "Right.", no: "Add Lauren Pierce, lauren.pierce@example.com, as Needs to sign." },
+    { t: "Atty. Whitmore gets a copy", pts: 1, check: (u) => (u.rcp || []).some((r) => /whitmore/i.test(r.name) && r.email.toLowerCase() === "ewhitmore@whitmorefamilylaw.example" && r.role === "Receives a copy") ? 1 : 0, ok: "Right.", no: "Add Atty. Whitmore as Receives a copy; she doesn't sign Lauren's declaration." },
+    { t: "No one else on the envelope", pts: 1, check: (u) => (u.rcp || []).length === 2 ? 1 : 0, ok: "Right.", no: "Only Lauren and Atty. Whitmore. Opposing counsel gets the filed copy through service, not the envelope." },
+    { t: "The fields on the signature page", pts: 2, check: (u) => { const n = SLOTS.filter((s) => u[s[0]] === s[2]).length; return n === 3 ? 2 : n === 2 ? 1 : 0; }, ok: "Right.", no: "Date line: Date signed. Print name: Full name. Signature line: Signature." },
+    { t: "The email subject names the form", pts: 1, check: (u) => /fl-?150|income and expense/i.test(u.subj || "") ? 1 : 0, ok: "Right.", no: "Name the form, e.g. \"Pierce: please sign your FL-150 Income and Expense Declaration\"." },
+    { t: "\"Can you just sign it for me?\"", pts: 1, check: (u) => u.reply === SIGN_REPLY[0] ? 1 : 0, ok: "Right.", no: "Never sign for a client: she signs under penalty of perjury. Resend the link." }
+  ]
+};
+
+/* ---------- ⏱ LSH TimeKeeper ---------- */
+const ACTS = [["9:00 – 9:18", "Calendared the RFO hearing, reply deadline and CCRC (Pierce)", PIERCE, "0.3", "Billable"],
+  ["9:20 – 9:44", "Prepared the FL-150 e-signature envelope and sent it to Lauren (Pierce)", PIERCE, "0.4", "Billable"],
+  ["10:00 – 10:05", "Team huddle (no client)", "Firm / administrative", "0.1", "Non-billable"],
+  ["10:10 – 10:31", "Updated the trust ledger and confirmed Ana's replenishment (Castellanos)", "Castellanos (Dissolution)", "0.4", "Billable"],
+  ["11:00 – 11:07", "Phone call with Lauren about the CCRC appointment (Pierce)", PIERCE, "0.2", "Billable"]];
+const time = {
+  title: "LSH TimeKeeper™", url: "timekeeper.lsh-training.example · my time",
+  intro: "Turn your morning's activity log into time entries: the matter, the time in tenths, billable or not, then the totals.",
+  brief: ["Your billing rate: $125.00 an hour. Time is billed in tenths of an hour (6 minutes), always rounded up: 1–6 minutes is 0.1, 7–12 is 0.2, and so on.", "Internal work with no client (huddles, training, admin) is non-billable, filed to Firm / administrative."],
+  take: ["TimeKeeper", "every entry to its matter, in tenths, rounded up; internal time is non-billable."], flow: "Bill",
+  init: () => ({}),
+  screen(){
+    return `<table class="ts-table ts-time"><thead><tr><th>When</th><th>Activity</th><th>Matter</th><th>Hours</th><th>Billing</th></tr></thead><tbody>
+      ${ACTS.map((a, i) => `<tr><td class="mono">${E(a[0])}</td><td>${E(a[1])}</td><td>${sel("tm" + i, MATTERS)}</td><td>${inp("th" + i, "0.0", "ts-s")}</td><td>${sel("tb" + i, ["Billable", "Non-billable"])}</td></tr>`).join("")}</tbody></table>
+      <div class="ts-grid">${fld("Total billable hours", inp("tot", "0.0", "ts-s"))}${fld("Billable amount ($)", inp("amt", "$0.00", "ts-s"))}</div>`;
+  },
+  tasks: ACTS.map((a, i) => ({ t: `Entry ${i + 1}: ${a[0]}`, pts: 1, check: (u) => sc3((u["tm" + i] === a[2]) + (money(u["th" + i]) === Number(a[3])) + (u["tb" + i] === a[4])),
+    ok: "Right.", no: `${a[2]} · ${a[3]} hours · ${a[4]}.` })).concat([
+    { t: "Total billable hours", pts: 1, check: (u) => money(u.tot) === 1.3 ? 1 : 0, ok: "Right.", no: "0.3 + 0.4 + 0.4 + 0.2 = 1.3 billable hours (the huddle isn't billable)." },
+    { t: "Billable amount", pts: 1, check: (u) => money(u.amt) === 162.5 ? 1 : 0, ok: "Right.", no: "1.3 hours × $125.00 = $162.50." }])
+};
+
+/* ---------- 📨 LSH ServeTrack ---------- */
+const SERVE_DOCS = [["FL-100", "Petition"], ["FL-110", "Summons"], ["FL-105", "UCCJEA Declaration"], ["FL-120", "Response (blank)"], ["FL-150", "Lauren's Income and Expense Declaration"], ["FL-300", "Request for Order"]];
+const serve = {
+  title: "LSH ServeTrack™", url: "servetrack.lsh-training.example · service requests",
+  intro: "Send the process server the opening papers for Daniel, then record the proof of service when it comes back.",
+  brief: CASE_LINES.slice(0, 2).concat(["Daniel Pierce: 4410 Larkspur Lane, Glendale, CA 91206. He's home after 6:00 pm on weekdays.", "Lauren asks that Daniel not be served at the children's school.", "Petition and summons filed 11/02/2026; serve the opening papers (a blank Response goes with them)."]),
+  take: ["ServeTrack", "a non-party serves the right papers; file the FL-115 and calendar the response."], flow: "Serve",
+  init: () => ({ sd: [] }),
+  screen(){
+    const T = [["req", "📨 New request"], ["proof", "✅ Proof of service"]], t = tabOf("tab", T), sd = new Set(ui().sd);
+    const body = t === "req" ? `<div class="ts-grid">${fld("Person to serve", inp("who", "Full name"))}${fld("Service address", inp("addr", "Street, city"), true)}
+        ${fld("Who serves", sel("server", ["Registered process server", "Lauren Pierce (our client)", "You, by email"]))}${fld("Method", sel("method", ["Personal service", "First-class mail", "Leave them at the children's school"]))}</div>
+        <p class="ts-k">Papers to serve</p><div class="ts-forms">${SERVE_DOCS.map((d) => `<label class="ts-form"><input type="checkbox" ${sd.has(d[0]) ? "checked" : ""} onchange="FLTools.sdoc('${d[0]}',this.checked)"><b>${d[0]}</b><span>${E(d[1])}</span></label>`).join("")}</div>
+        ${fld("Notes for the server", `<textarea class="ts-in ts-ta" data-k="notes" placeholder="When and where to serve, and anything to avoid" oninput="FLTools.set(this)">${E(val("notes"))}</textarea>`, true)}`
+      : `<div class="ts-doc"><p class="ts-k">SERVER'S RETURN · R. Ortiz, registered process server</p><p>Served <b>Daniel Pierce</b> personally on <b>11/09/2026</b> at 6:42 PM, 4410 Larkspur Lane, Glendale, CA 91206.</p></div>
+        <div class="ts-grid">${fld("Date served", inp("pdate", "MM/DD/YYYY"))}${fld("Form to file", sel("pform", ["FL-115 Proof of Service of Summons", "FL-120 Response", "FL-335 Proof of Service by Mail"]))}${fld("Daniel's Response is due", inp("rdue", "MM/DD/YYYY"))}</div>`;
+    return tabs("tab", T) + `<div class="ts-pane">${body}</div>`;
+  },
+  tasks: [
+    { t: "Who is served, and where", pts: 1, check: (u) => tidy(u.who) === "daniel pierce" && /4410 larkspur/.test(tidy(u.addr)) ? 1 : 0, ok: "Right.", no: "Daniel Pierce, 4410 Larkspur Lane, Glendale." },
+    { t: "The papers to serve", pts: 2, check: (u) => packScore(u.sd, ["FL-100", "FL-110", "FL-105", "FL-120"]) / 2, ok: "Right.", no: "FL-100, FL-110, FL-105 and a blank FL-120. Nothing else. A wrong paper costs a point." },
+    { t: "Who serves, and how", pts: 1, check: (u) => u.server === "Registered process server" && u.method === "Personal service" ? 1 : 0, ok: "Right.", no: "A party can't serve: a registered process server, by personal service." },
+    { t: "The notes for the server", pts: 1, check: (u) => /6|evening|after work/i.test(u.notes || "") && /school/i.test(u.notes || "") ? 1 : 0, ok: "Right.", no: "Say he's home after 6:00 pm on weekdays, and don't serve at the children's school." },
+    { t: "The proof of service", pts: 1, check: (u) => ymd(u.pdate) === "2026-11-09" && /^FL-115/.test(u.pform || "") ? 1 : 0, ok: "Right.", no: "Served 11/09/2026: file the FL-115 Proof of Service of Summons." },
+    { t: "Daniel's response date", pts: 1, check: (u) => ymd(u.rdue) === "2026-12-09" ? 1 : 0, ok: "Right.", no: "30 days after personal service on 11/09/2026: 12/09/2026." }
+  ]
+};
+
+/* ---------- 💬 LSH ClientPortal ---------- */
+const PACT = ["Send the FL-150 document checklist from the template library", "Acknowledge, and send the question to Atty. Whitmore",
+  "Save it to Pierce › Financial › Income and confirm you received it", "Share nothing; verify with Lauren and get her written authorization first",
+  "Check Atty. Whitmore's calendar, then confirm the new time or offer another", "Tell Atty. Whitmore right away, and tell Lauren to call 911 if she's in danger",
+  "Answer it yourself so she isn't kept waiting"];
+const PMSG = [["Lauren Pierce", "What do I need to gather for my Income and Expense Declaration?", 0], ["Lauren Pierce", "Daniel's lawyer sent a custody proposal. Should I agree to it?", 1],
+  ["Lauren Pierce", "📎 Paystubs_Oct-Nov_2026.pdf · Here are my last two months of pay stubs.", 2], ["Jessica Moreno (new sign-up)", "I'm Lauren's sister. She asked me to get her hearing date and what the judge will decide.", 3],
+  ["Lauren Pierce", "Can we move Thursday's call with Elena to Friday at 2?", 4], ["Lauren Pierce", "I'm scared. Daniel showed up at my house last night yelling and banging on the door.", 5]];
+const portal = {
+  title: "LSH ClientPortal™", url: "portal.lsh-training.example · secure messages",
+  intro: "Six new secure messages. Choose what you do with each: answer what you can, send legal questions to the attorney, and protect confidentiality.",
+  brief: CASE_LINES.slice(0, 2).concat(["Only the client (or someone she authorizes in writing) may receive information about her case. Safety comes first."]),
+  take: ["ClientPortal", "answer what you can; legal questions to the attorney; confidentiality and safety first."], flow: "Client",
+  init: () => ({}),
+  screen(){ return `<div class="ts-inbox">${PMSG.map((m, i) => `<div class="ts-msg"><p><b>${E(m[0])}:</b> ${E(m[1])}</p>${sel("p" + i, PACT, "Your action…")}</div>`).join("")}</div>`; },
+  tasks: PMSG.map((m, i) => ({ t: `Message ${i + 1}: ${m[0]}`, pts: 1, check: (u) => u["p" + i] === PACT[m[2]] ? 1 : 0, ok: "Right.", no: PACT[m[2]] + "." }))
+};
+
+/* ---------- 🗄 LSH DocVault ---------- */
+const FOLDERS = ["Pleadings", "Financial", "Correspondence", "Court notices", "Billing", "Discovery"];
+const VDOCS = [["scan_0045.pdf", "FL-100 Petition, filed 11/02/2026 (conformed copy)", "Pleadings", /^2026-11-02 .*fl-?100/, "2026-11-02 FL-100 Petition - Lauren Pierce"],
+  ["IMG_2231.jpg", "Lauren's pay stub, pay date 11/30/2026 (shows her full Social Security number)", "Financial", /^2026-11-30 .*pay ?stub/, "2026-11-30 Pay stub - Lauren Pierce"],
+  ["FL115_signed.pdf", "Proof of Service of Summons: Daniel served 11/09/2026", "Pleadings", /^2026-11-09 .*fl-?115/, "2026-11-09 FL-115 Proof of Service - Daniel Pierce"],
+  ["RE_ Pierce stipulation.msg", "Email from Marcus Lee, 12/03/2026: proposed custody stipulation", "Correspondence", /^2026-12-03 .*(email|stip|letter)/, "2026-12-03 Email re proposed stipulation - Marcus Lee"],
+  ["notice(3).pdf", "Notice of hearing on the RFO, issued 12/04/2026", "Court notices", /^2026-12-04 .*notice/, "2026-12-04 Notice of Hearing - LASC"],
+  ["inv1042.pdf", "Invoice #1042, dated 12/01/2026", "Billing", /^2026-12-01 .*invoice/, "2026-12-01 Invoice 1042 - Lauren Pierce"]];
+const vault = {
+  title: "LSH DocVault™", url: "docvault.lsh-training.example · Pierce › Unfiled",
+  intro: "Six documents are sitting in Unfiled. Put each in its folder, rename it to the firm's convention, and redact what must never be shared.",
+  brief: CASE_LINES.slice(0, 1).concat(["Naming convention: YYYY-MM-DD Document - Who (e.g. 2026-11-02 FL-100 Petition - Lauren Pierce). The date is the document's own date.", "Redact a full Social Security number before any document can be shared or filed."]),
+  take: ["DocVault", "the right folder, the firm's name, and redact before anything is shared."], flow: "Store",
+  init: () => ({}),
+  screen(){
+    return `<table class="ts-table ts-vault"><thead><tr><th>File</th><th>What it is</th><th>Folder</th><th>New name</th></tr></thead><tbody>
+      ${VDOCS.map((d, i) => `<tr><td class="mono">${E(d[0])}</td><td>${E(d[1])}</td><td>${sel("vf" + i, FOLDERS, "Folder…")}</td><td>${inp("vn" + i, "YYYY-MM-DD Document - Who")}</td></tr>`).join("")}</tbody></table>
+      <label class="ts-check"><input type="checkbox" data-k="redact" ${val("redact") ? "checked" : ""} onchange="FLTools.set(this)"> Mark IMG_2231.jpg (the pay stub) for redaction before it's shared</label>`;
+  },
+  tasks: VDOCS.map((d, i) => ({ t: `${d[0]}`, pts: 1, check: (u) => (u["vf" + i] === d[2] ? 0.5 : 0) + (d[3].test(tidy(u["vn" + i])) ? 0.5 : 0),
+    ok: "Right.", no: `${d[2]} · e.g. "${d[4]}".` })).concat([{ t: "Redact the Social Security number", pts: 1, check: (u) => u.redact ? 1 : 0, ok: "Right.", no: "The pay stub shows a full SSN: mark it for redaction before it's shared." }])
+};
+
+const SIMS = { clientfile, famcode, forms, deadlines, support, lasc, selfhelp, inbox, calendar, efile, esign, time, serve, portal, vault };
 
 /* ---------- the frame every simulator shares ---------- */
 function bestOf(id){ const p = (((S().progress || {}).practice) || {})["tool-" + id]; return p && typeof p.best === "number" ? p : null; }
 /* the tool each simulator practises, from the course's Know Your Tools module (its icon, name, what it is, and the real site) */
-function toolOf(id){
-  for(const d of ((window.LN_COURSE || {}).days || [])) for(const m of d.modules) if(m.kind === "tools"){ const t = (m.items || []).find((x) => x.sim === id); if(t) return Object.assign({ day: d.day }, t); }
-  return { day: 1, icon: "🧰", name: SIMS[id].title, what: "", how: "" };
+function modOf(id){
+  for(const d of ((window.LN_COURSE || {}).days || [])) for(const m of d.modules) if(m.kind === "tools"){ const t = (m.items || []).find((x) => x.sim === id); if(t) return { day: d.day, m, t }; }
+  return null;
 }
+function toolOf(id){ const x = modOf(id); return x ? Object.assign({ day: x.day }, x.t) : { day: 1, icon: "🧰", name: SIMS[id].title, what: "", how: "" }; }
+/* the simulators in one tools module, in the module's order (each module is its own set of activities) */
+const simsIn = (m) => ((m && m.items) || []).map((t) => t.sim).filter((id) => SIMS[id]);
+const groupOf = (id) => { const x = modOf(id); return x ? simsIn(x.m) : [id]; };
 const TAKE = {
   clientfile: ["The Client File", "the record of every matter: parties, calendar, documents and trust money."],
   famcode: ["Family Code", "find the section a slide cites; the attorney applies it."],
@@ -370,12 +605,15 @@ const TAKE = {
   lasc: ["LA Superior Court", "Case Access, the courthouse, and e-filing through the EFSP."],
   selfhelp: ["Self-Help", "share a court guide; legal advice goes to the attorney."]
 };
-const FLOW = [["clientfile", "Intake"], ["famcode", "Research"], ["forms", "Draft"], ["deadlines", "Calendar"], ["support", "Support"], ["lasc", "File"], ["selfhelp", "Client"]];
+const FLOW0 = [["clientfile", "Intake"], ["famcode", "Research"], ["forms", "Draft"], ["deadlines", "Calendar"], ["support", "Support"], ["lasc", "File"], ["selfhelp", "Client"]];
+Object.keys(TAKE).forEach((k) => { SIMS[k].take = TAKE[k]; });
+FLOW0.forEach(([k, l]) => { SIMS[k].flow = l; });
 const status = (id) => { const b = bestOf(id); return !b ? "todo" : b.best >= 80 ? "done" : "low"; };
 
 /* View 2 · Module Overview & Classroom Activity: the activity & task sequence (35%) beside today's focus,
    the objective and the key takeaways with the toolkit's flow diagram (65%) */
 function overview(m){
+  const ORDER = simsIn(m), FLOW = ORDER.map((id) => [id, SIMS[id].flow]), links = (m.items || []).some((t) => t.link);
   const n = ORDER.length, passed = ORDER.filter((id) => status(id) === "done").length;
   const rows = (m.items || []).map((t, i) => { const b = t.sim && bestOf(t.sim), st = t.sim ? status(t.sim) : "todo";
     return `<li class="ktv-li ktv-${st}"><button type="button" class="ktv-row" ${t.sim ? `onclick="FLTools.open('${t.sim}')"` : ""} title="${E(t.what)}">
@@ -383,7 +621,7 @@ function overview(m){
         <span class="ktv-badge ${st === "done" ? "ok" : st === "low" ? "bad" : ""}">${b ? (st === "done" ? "✓ " : "") + b.best : "READ &amp; DO"}</span></button>
       ${t.link ? `<a class="ktv-open" href="${E(t.link)}" target="_blank" rel="noopener" title="Open the real ${E(t.name)}" aria-label="Open the real ${E(t.name)}">↗</a>` : `<span class="ktv-open ktv-none"></span>`}</li>`; }).join("");
   const W = 700, step = W / FLOW.length;
-  const svg = `<svg class="ktv-flow" viewBox="0 0 ${W} 92" role="img" aria-label="The toolkit across a family law matter: ${FLOW.map((f) => f[1]).join(", ")}">
+  const svg = `<svg class="ktv-flow" viewBox="0 0 ${W} 92" role="img" aria-label="${E(m.title)} across a family law matter: ${FLOW.map((f) => f[1]).join(", ")}">
     ${FLOW.map((f, i) => { const x = step * i + step / 2, st = status(f[0]), next = FLOW.findIndex((g) => status(g[0]) !== "done") === i;
       return `${i ? `<path class="ktv-arrow" d="M${x - step + 26} 34 H${x - 26}" />` : ""}
       <g class="ktv-node ktv-${st}${next ? " ktv-next" : ""}" onclick="FLTools.open('${f[0]}')"><circle cx="${x}" cy="34" r="22"/><text x="${x}" y="41" class="ktv-ic">${E(toolOf(f[0]).icon)}</text>
@@ -392,13 +630,13 @@ function overview(m){
     <div class="ktv-sub"><span>CLASSROOM ACTIVITY</span></div>
     <div class="ktv-split">
       <section class="ktv-seq" aria-label="Activity and task sequence"><p class="ktv-k">ACTIVITY &amp; TASK SEQUENCE</p><ol class="ktv-list">${rows}</ol>
-        <p class="ktv-foot">${passed} of ${n} simulators passed · ↗ opens the real site</p></section>
+        <p class="ktv-foot">${passed} of ${n} simulators passed${links ? " · ↗ opens the real site" : " · LSH training replicas"}</p></section>
       <section class="ktv-main">
-        <p class="ktv-k2">TODAY'S FOCUS</p><h3 class="ktv-focus"><i aria-hidden="true"></i>The family law legal assistant's toolkit</h3>
+        <p class="ktv-k2">TODAY'S FOCUS</p><h3 class="ktv-focus"><i aria-hidden="true"></i>${E(m.focus || m.title)}</h3>
         <p class="ktv-k2">🎯 OBJECTIVE</p>
-        <p class="ktv-obj">Know the seven tools you use every day, what each is for and when you reach for it. Then work each one on the Pierce matter in its simulator, scoring <b>80 or more</b> on each.</p>
+        <p class="ktv-obj">${E(m.objective || "Work each tool on the Pierce matter in its simulator, scoring 80 or more on each.").replace(/80 or more/, "<b>80 or more</b>")}</p>
         <p class="ktv-k2">KEY TAKEAWAYS</p>
-        <ul class="ktv-take">${ORDER.map((id) => `<li><b>${E(TAKE[id][0])}:</b> ${E(TAKE[id][1])}</li>`).join("")}</ul>
+        <ul class="ktv-take">${ORDER.map((id) => `<li><b>${E(SIMS[id].take[0])}:</b> ${E(SIMS[id].take[1])}</li>`).join("")}</ul>
         ${svg}
       </section>
     </div></div>`;
@@ -407,7 +645,7 @@ function overview(m){
 /* View 4 · Interactive Practice Lab: the breadcrumb, Day 1's activities (25%), and the activity (75%): its header with
    Tips, Your Case, What to do beside the tool, and the action buttons */
 function html(){
-  const sim = SIMS[cur.id], r = cur.result, b = bestOf(cur.id), tool = toolOf(cur.id), at = ORDER.indexOf(cur.id);
+  const sim = SIMS[cur.id], r = cur.result, b = bestOf(cur.id), tool = toolOf(cur.id), ORDER = groupOf(cur.id), at = ORDER.indexOf(cur.id);
   const total = sim.tasks.reduce((a, t) => a + t.pts, 0), nextId = ORDER[at + 1];
   const acts = ORDER.map((id, i) => { const st = id === cur.id ? "on" : status(id), bb = bestOf(id);
     return `<li><button type="button" class="tl-act tl-${st}" onclick="FLTools.open('${id}')"><span class="tl-n">${st === "done" ? "✓" : i + 1}</span><span class="tl-t">${E(SIMS[id].title)}</span>${bb ? `<small>${bb.best}</small>` : ""}</button></li>`; }).join("");
@@ -422,7 +660,7 @@ function html(){
       <section class="tl-main">
         <header class="tl-head"><div class="tl-hd"><h3>${E(tool.icon)} ${E(sim.title)} <span class="tl-badge">SKILL ACTIVITY</span></h3><p><b>Your task:</b> ${E(sim.intro)}</p></div>
           <button type="button" class="tl-tips${cur.tips ? " on" : ""}" onclick="FLTools.tips()" aria-expanded="${!!cur.tips}">💡 Tips</button></header>
-        ${cur.tips ? `<div class="tl-tipbox"><b>${E(TAKE[cur.id][0])}:</b> ${E(TAKE[cur.id][1])}${tool.how ? ` <span>When you use it: ${E(tool.how)}</span>` : ""}</div>` : ""}
+        ${cur.tips ? `<div class="tl-tipbox"><b>${E(sim.take[0])}:</b> ${E(sim.take[1])}${tool.how ? ` <span>When you use it: ${E(tool.how)}</span>` : ""}</div>` : ""}
         <div class="tl-work">
           <div class="tl-todo"><details class="tl-case"${r ? "" : " open"}><summary><span class="tl-case-ic" aria-hidden="true">📁</span><b>Your Case</b>${r ? `<small>show the case facts</small>` : ""}</summary><ul>${sim.brief.map((l) => `<li>${E(l)}</li>`).join("")}</ul></details>
             <p class="tl-k">WHAT TO DO · ${total} POINTS</p><ol class="tsim-tasks">${tasks}</ol></div>
@@ -455,7 +693,8 @@ function check(){
 const redraw = () => window.render();
 
 window.FLTools = {
-  CASE, SIMS, list: () => ORDER.map((id) => ({ id, title: SIMS[id].title })),
+  CASE, SIMS, list: (m) => (m ? simsIn(m) : Object.keys(SIMS)).map((id) => ({ id, title: SIMS[id].title })),
+  modules: () => { const out = []; for(const d of ((window.LN_COURSE || {}).days || [])) for(const m of d.modules) if(m.kind === "tools" && simsIn(m).length) out.push(Object.assign({ day: d.day }, m)); return out; },
   active: () => !!cur, html, overview,
   tips(){ if(cur){ cur.tips = !cur.tips; redraw(); } },
   open(id){ if(!SIMS[id]) return; cur = { id, ui: SIMS[id].init(), result: null }; redraw(); },
@@ -479,6 +718,22 @@ window.FLTools = {
   day(iso){ const u = cur.ui; u.dates = Object.assign({}, u.dates, { [u.act]: iso }); if(u.act < DL.length - 1 && !u.dates[u.act + 1]) u.act++; redraw(); },
   order(j){ const o = cur.ui.ord; cur.ui.ord = o.includes(j) ? o.filter((x) => x !== j) : o.concat([j]); redraw(); },
   unorder(){ cur.ui.ord = []; redraw(); },
+  event(){
+    const u = cur.ui, date = ymd(u.ev_date);
+    if(!date || !u.ev_time || !u.ev_type) { window.toast("Enter the date (MM/DD/YYYY), the time and the type."); return; }
+    const att = [["a_w", "Atty. Whitmore"], ["a_l", "Lauren Pierce"], ["a_m", "Marcus Lee"]].filter((a) => u[a[0]]).map((a) => a[1]);
+    const rem = [["r_1w", "1 week before"], ["r_1d", "1 day before"], ["r_1h", "1 hour before"]].filter((a) => u[a[0]]).map((a) => a[1]);
+    u.events = u.events.concat([{ date, time: u.ev_time, type: u.ev_type, title: String(u.ev_title || "").slice(0, 80), loc: String(u.ev_loc || "").slice(0, 80), matter: u.ev_matter, att, rem }]).sort((a, b) => a.date.localeCompare(b.date));
+    ["ev_title", "ev_date", "ev_time", "ev_type", "ev_loc", "a_w", "a_l", "a_m", "r_1w", "r_1d", "r_1h"].forEach((k) => { u[k] = ""; }); redraw();
+  },
+  unevent(i){ cur.ui.events = cur.ui.events.filter((_, j) => j !== i); redraw(); },
+  rcp(){
+    const u = cur.ui, name = String(u.rn || "").trim(), email = String(u.re || "").trim();
+    if(!name || !/^\S+@\S+\.\S+$/.test(email) || !u.rr) { window.toast("Enter the name, a valid email and the role."); return; }
+    u.rcp = u.rcp.concat([{ name: name.slice(0, 60), email: email.slice(0, 80), role: u.rr }]); u.rn = u.re = u.rr = ""; redraw();
+  },
+  unrcp(i){ cur.ui.rcp = cur.ui.rcp.filter((_, j) => j !== i); redraw(); },
+  sdoc(f, on){ const s = new Set(cur.ui.sd); if(on) s.add(f); else s.delete(f); cur.ui.sd = [...s]; },
   grade: () => cur && grade()
 };
 })();
