@@ -27,6 +27,8 @@ jobs:
           node-version: 22
       - name: JavaScript syntax, local files, every module's deck and video embed
         run: node .github/scripts/check-site.mjs
+      - name: Every practical activity has its Why this activity card
+        run: node .github/scripts/why.cjs
       - name: Single sign-on and storage rules (the Portal is the only way a trainee gets in; a trainee touches only their own records)
         run: node .github/scripts/sso.cjs
       - name: The Worker builds (nothing is deployed)

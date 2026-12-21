@@ -1,7 +1,7 @@
-// 🧪 Each day's Practice Lab in the LSH Practice Lab frame: the breadcrumb (← Back to Day N · PRACTICE LAB · DAY N ·
+// 🧪 Each day's Practice Lab in the LSH Practice Lab frame: the breadcrumb (PRACTICE LAB · DAY N ·
 // ACTIVITY x OF y), Day N's Activities with each one's status, the lab's title and chips, the case file and Your Move.
 // Plays every lab through every step at 1366×768, 1440×900 and 1280×720: nothing scrolls, the sidebar marks the
-// activity in progress and the ones done, the chips count the steps, and ← Back to Day N opens that day.
+// activity in progress and the ones done, the chips count the steps, and ← Back to Progress, under the activity list (as in the CM course), opens that day.
 // Usage: node .github/scripts/labs.cjs http://localhost:8787/ [screenshot-dir]   (server.mjs with PORTAL_SSO_SECRET=ci-portal)
 const { chromium } = require('playwright');
 const crypto = require('node:crypto');
@@ -27,6 +27,12 @@ const scrolls = (p) => p.evaluate(() => {
     await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Lab', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
     const days = await p.evaluate(() => window.LN_COURSE.days.map((d) => d.day));
+    // each Day card's 🧪 Practice opens that day's Practice Lab (not a slide of the day's deck)
+    for (const n of days) {
+      await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');
+      await p.click(`#day-${n} .ea-dv-btn`);
+      if (!(await p.waitForSelector('.pl', { timeout: 5000 }).catch(() => null)) || !(await p.textContent('.pl-trail')).includes(`DAY ${n}`)) fail.push(`${vp.width}×${vp.height} Day ${n}: 🧪 Practice on the Day card doesn't open the day's Practice Lab`);
+    }
     for (const n of days) {
       const tag = `${vp.width}×${vp.height} Day ${n} lab`;
       const id = await p.evaluate((n) => { const d = dayByNum(n), st = stepsOf(d), k = st.findIndex((s) => s.module && s.module.kind === 'practice' && CSPractice.sims()[s.module.sim].scenarios.length > 1);
@@ -34,7 +40,7 @@ const scrolls = (p) => p.evaluate(() => {
       if (!id) { fail.push(`${tag}: no Practice Lab step`); continue; }
       await p.waitForSelector('.pl');
       await settle(p); for (const x of await scrolls(p)) fail.push(`${tag} (start): ${x}`);
-      if (!(await p.textContent('.pl-back')).includes(`Day ${n}`)) fail.push(`${tag}: the back button doesn't name Day ${n}`);
+      if ((await p.textContent('.pl-back')).trim() !== '← Back to Progress' || !(await p.$('.pl-side .pl-foot .pl-back'))) fail.push(`${tag}: ← Back to Progress isn't under the activity list`);
       await p.click('.pl button:has-text("Start the practice")');
       let k = 0;
       for (; k < 60; k++) {
@@ -61,7 +67,7 @@ const scrolls = (p) => p.evaluate(() => {
       if (SHOTS && vp.width === 1366 && n === 3) await p.screenshot({ path: `${SHOTS}/lab-d3-done.png` });
       await p.click('.pl-back'); await p.waitForSelector('.obj-list');
       const head = await p.textContent('main');
-      if (!new RegExp(`Day ${n} of`).test(head)) fail.push(`${tag}: ← Back to Day ${n} didn't open Day ${n}`);
+      if (!new RegExp(`Day ${n} of`).test(head)) fail.push(`${tag}: ← Back to Progress didn't open Day ${n}`);
     }
     if (errs.length) fail.push(`${vp.width}×${vp.height} page errors: ${errs.join(' | ')}`);
     await p.close();

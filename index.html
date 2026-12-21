@@ -649,15 +649,17 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
 <link rel="stylesheet" href="/css/cs-elite.css?v=2026.11.27b">
 <link rel="stylesheet" href="/css/cs-player.css?v=2026.11.27i">
 <link rel="stylesheet" href="/css/lsh-eapa.css?v=2026.12.03a">
-<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.11b">
+<link rel="stylesheet" href="/css/lsh-nexus.css?v=2026.12.21a">
 <script src="/js/portal-gate.js?v=2026.10.23-dashboard"></script>
-<script src="/js/cs-decks.js?v=2026.12.04a"></script>
-<script src="/js/cs-practice.js?v=2026.12.11a"></script>
+<script src="/js/cs-decks.js?v=2026.12.21a"></script>
+<script src="/js/cs-practice.js?v=2026.12.21a"></script>
 <script src="/js/fl-practice.js?v=2026.12.03a"></script>
 <script src="/js/cs-presenter.js?v=2026.11.27h-gold"></script>
 <script src="/js/cs-videos.js?v=2026.11.27k"></script>
 <script src="/js/cs-scorecard.js?v=2026.12.11b"></script>
-<script src="/js/fl-tools.js?v=2026.12.11b"></script>
+<script src="/js/fl-tools.js?v=2026.12.21a"></script>
+<script src="/js/fl-next-activity.js?v=2026.12.21a"></script>
+<script src="/js/fl-why.js?v=2026.12.21a"></script>
 <script src="/js/cs-course.js?v=2026.12.11b"></script>
 <script src="/js/ln-desk-cases.js?v=2026.11.12"></script>
 <style>html.lsh-booting #app{visibility:hidden;}</style>
@@ -959,8 +961,9 @@ function dashBanner(){
 // recorded class at the foot), then the stats band (progress, scores and My Score Card) under the cards.
 function openModule(day, id){
   const d = dayByNum(day); if(!d) return;
-  const i = d.modules.findIndex((m) => m.id === id); if(i < 0) return;
-  state.dayNum = day; state.step = i + 1; goto("player");
+  // the module's first step: a lesson deck takes one step per slide, so the module's place in the list isn't its step
+  const i = stepsOf(d).findIndex((s) => s.type === "module" && s.module.id === id); if(i < 0) return;
+  state.dayNum = day; state.step = i; goto("player");
 }
 function footModule(d){ return d.modules.find((m) => m.kind === "video") || d.modules.find((m) => m.kind === "practice"); }
 function dayStatusLine(d, st, sc){
@@ -1018,7 +1021,7 @@ function viewDashboard(){
       </div>
       <div class="mc-grid mc-n2"><button class="btn module-start-btn btn-navy" onclick="goto('day',${d.day})">${st === "done" ? "Review" : st === "open" ? "Continue" : "Start"}</button><button type="button" class="btn btn-ghost btn-sm module-finish-btn module-topics-btn" onclick="event.stopPropagation(); showTopics(${d.day})">☰ Topics <span>· ${d.topics.length}</span></button>${lab ? `<button type="button" class="btn btn-ghost btn-sm module-finish-btn ea-dv-btn dc-foot" onclick="event.stopPropagation(); openModule(${d.day},'${lab.id}')">🧪 Practice</button>` : ""}</div>
     </div>`;
-  }).join("")}</div>${statsBand(sc)}</div></div>`;
+  }).join("")}</div>${window.FLNext ? FLNext.row() : ""}${statsBand(sc)}</div></div>`;
 }
 function closeOverlay(){ const o = document.getElementById("overlay"); if(o) o.remove(); }
 function overlay(head, body){

@@ -777,7 +777,7 @@
     },
     {
      "label": "California Courts Self-Help: Discovery in family law",
-     "url": "https://selfhelp.courts.ca.gov/discovery-divorce"
+     "url": "https://selfhelp.courts.ca.gov/discovery-family-law"
     }
    ]
   },
@@ -791,11 +791,11 @@
    "sources": [
     {
      "label": "Cal. Rules of Court, rule 5.92",
-     "url": "https://courts.ca.gov/cms/rules/index.cfm?title=five&linkid=rule5_92"
+     "url": "https://courts.ca.gov/cms/rules/index/five/rule5_92"
     },
     {
      "label": "California Courts Self-Help: Request for Order",
-     "url": "https://selfhelp.courts.ca.gov/request-order"
+     "url": "https://selfhelp.courts.ca.gov/request-orders-fl-300"
     }
    ]
   },
@@ -814,7 +814,7 @@
     },
     {
      "label": "Superior Court of Marin County: Divorce and legal separation",
-     "url": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+     "url": "https://www.marin.courts.ca.gov/divisions/family/divorce-legal-separation"
     }
    ]
   },
@@ -900,7 +900,7 @@
    "sources": [
     {
      "label": "State Bar of California: Rule 1.5 (Fees for Legal Services)",
-     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+     "url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
     }
    ]
   },
@@ -914,7 +914,7 @@
    "sources": [
     {
      "label": "State Bar of California: Rule 1.5 (advance fees and flat fees)",
-     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+     "url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
     }
    ]
   },
@@ -928,7 +928,7 @@
    "sources": [
     {
      "label": "State Bar of California: Rule 1.16 (Declining or Terminating Representation)",
-     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
+     "url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
     }
    ]
   }

@@ -396,7 +396,7 @@ window.CS_DECKS = {
       },
       {
        "t": "California Courts Self-Help: Discovery in family law",
-       "u": "https://selfhelp.courts.ca.gov/discovery-divorce"
+       "u": "https://selfhelp.courts.ca.gov/discovery-family-law"
       }
      ]
     }
@@ -448,7 +448,7 @@ window.CS_DECKS = {
       },
       {
        "t": "California Courts Self-Help: Discovery in family law",
-       "u": "https://selfhelp.courts.ca.gov/discovery-divorce"
+       "u": "https://selfhelp.courts.ca.gov/discovery-family-law"
       }
      ]
     }
@@ -496,11 +496,11 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "Cal. Rules of Court, rule 5.92",
-       "u": "https://courts.ca.gov/cms/rules/index.cfm?title=five&linkid=rule5_92"
+       "u": "https://courts.ca.gov/cms/rules/index/five/rule5_92"
       },
       {
        "t": "California Courts Self-Help: Request for Order",
-       "u": "https://selfhelp.courts.ca.gov/request-order"
+       "u": "https://selfhelp.courts.ca.gov/request-orders-fl-300"
       }
      ]
     }
@@ -552,7 +552,7 @@ window.CS_DECKS = {
       },
       {
        "t": "Superior Court of Marin County: Divorce and legal separation",
-       "u": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+       "u": "https://www.marin.courts.ca.gov/divisions/family/divorce-legal-separation"
       }
      ]
     }
@@ -796,7 +796,7 @@ window.CS_DECKS = {
       },
       {
        "t": "Superior Court of Marin County: Divorce and legal separation",
-       "u": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+       "u": "https://www.marin.courts.ca.gov/divisions/family/divorce-legal-separation"
       }
      ]
     }
@@ -1112,7 +1112,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "State Bar of California: Rule 1.5 (Fees for Legal Services)",
-       "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+       "u": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
       }
      ]
     }
@@ -1220,7 +1220,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "State Bar of California: Rule 1.5 (advance fees and flat fees)",
-       "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+       "u": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
       }
      ]
     }
@@ -1292,7 +1292,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "State Bar of California: Rule 1.16 (Declining or Terminating Representation)",
-       "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
+       "u": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
       }
      ]
     }
@@ -2382,7 +2382,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "California Courts Self-Help: Serve your papers (30 days to respond)",
-       "u": "https://www.selfhelp.courts.ca.gov/node/106"
+       "u": "https://www.selfhelp.courts.ca.gov/divorce/start-divorce/serve"
       },
       {
        "t": "California Courts Self-Help: Form FL-260",
@@ -2550,7 +2550,7 @@ window.CS_DECKS = {
       },
       {
        "t": "California Rules of Court, rule 2.251 (Electronic service)",
-       "u": "https://courts.ca.gov/cms/rules/index.cfm?title=two&linkid=rule2_251"
+       "u": "https://courts.ca.gov/cms/rules/index/two/rule2_251"
       }
      ]
     }
@@ -2779,7 +2779,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "State Bar of California: Archived Paraprofessional Program Working Group",
-       "u": "https://www.calbar.ca.gov/About-Us/Who-We-Are/Committees/California-Paraprofessional-Program-Working-Group"
+       "u": "https://www.calbar.ca.gov/about-us/who-we-are/committees/archived-committees/archived-california-paraprofessional-program-working-group"
       },
       {
        "t": "Cal. Bus. & Prof. Code § 6400 (FindLaw)",
@@ -3939,7 +3939,7 @@ window.CS_DECKS = {
       },
       {
        "t": "California Courts Self-Help: Guide to Protective Orders",
-       "u": "https://selfhelp.courts.ca.gov/guide-protective-orders"
+       "u": "https://selfhelp.courts.ca.gov/protective-orders"
       }
      ]
     }
@@ -4368,7 +4368,7 @@ window.CS_DECKS = {
       },
       {
        "t": "California Courts Self-Help: Ask to renew a restraining order",
-       "u": "https://selfhelp.courts.ca.gov/renew-DV-restraining-order"
+       "u": "https://selfhelp.courts.ca.gov/DV-restraining-order/renew/ask"
       }
      ]
     }
@@ -6112,11 +6112,11 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "Judicial Council: Guideline support calculators",
-       "u": "https://www.courts.ca.gov/programs-initiatives/families-and-children/family-law/ab-1058-child-support-program/guideline-support-calculators"
+       "u": "https://courts.ca.gov/programs-initiatives/families-and-children/family-law/ab-1058-child-support-program/guideline-support-calculators"
       },
       {
        "t": "Cal. Rules of Court, rule 5.275",
-       "u": "https://www.courts.ca.gov/cms/rules/index/five/rule5_275"
+       "u": "https://courts.ca.gov/cms/rules/index/five/rule5_275"
       }
      ]
     }
@@ -6284,7 +6284,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "Judicial Council: Guideline support calculators",
-       "u": "https://www.courts.ca.gov/programs-initiatives/families-and-children/family-law/ab-1058-child-support-program/guideline-support-calculators"
+       "u": "https://courts.ca.gov/programs-initiatives/families-and-children/family-law/ab-1058-child-support-program/guideline-support-calculators"
       }
      ]
     }
@@ -6360,7 +6360,7 @@ window.CS_DECKS = {
       },
       {
        "t": "Judicial Council form FL-110, Summons (Family Law)",
-       "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+       "u": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/fl110.pdf"
       }
      ]
     }
@@ -6388,7 +6388,7 @@ window.CS_DECKS = {
       },
       {
        "t": "Judicial Council form FL-110, Summons (Family Law)",
-       "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+       "u": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/fl110.pdf"
       }
      ]
     }
@@ -6428,7 +6428,7 @@ window.CS_DECKS = {
       },
       {
        "t": "Judicial Council form FL-110, Summons (Family Law)",
-       "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+       "u": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/fl110.pdf"
       }
      ]
     }
@@ -6564,7 +6564,7 @@ window.CS_DECKS = {
       },
       {
        "t": "Judicial Council form FL-110, Summons (Family Law)",
-       "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+       "u": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/fl110.pdf"
       }
      ]
     }
@@ -6636,7 +6636,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "Judicial Council: Family Court Services",
-       "u": "https://courts.ca.gov/programs/families-and-children/family-law/family-court-services"
+       "u": "https://courts.ca.gov/programs-initiatives/families-and-children/family-law/family-court-services"
       }
      ]
     }
@@ -6696,7 +6696,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "Judicial Council form FL-110, Summons (Family Law)",
-       "u": "https://www.courts.ca.gov/documents/fl110.pdf"
+       "u": "https://courts.ca.gov/sites/default/files/courts/default/2024-11/fl110.pdf"
       }
      ]
     }
@@ -6720,7 +6720,7 @@ window.CS_DECKS = {
      "sources": [
       {
        "t": "California Courts Self-Help: Gather and share financial information",
-       "u": "https://selfhelp.courts.ca.gov/divorce-disclosures"
+       "u": "https://selfhelp.courts.ca.gov/divorce/financial-disclosures/gather-share"
       }
      ]
     }

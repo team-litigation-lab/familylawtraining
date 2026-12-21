@@ -581,7 +581,7 @@
     },
     {
      "t": "California Courts Self-Help: Discovery in family law",
-     "u": "https://selfhelp.courts.ca.gov/discovery-divorce"
+     "u": "https://selfhelp.courts.ca.gov/discovery-family-law"
     }
    ]
   },
@@ -597,7 +597,7 @@
     },
     {
      "t": "California Courts Self-Help: Discovery in family law",
-     "u": "https://selfhelp.courts.ca.gov/discovery-divorce"
+     "u": "https://selfhelp.courts.ca.gov/discovery-family-law"
     }
    ]
   },
@@ -609,11 +609,11 @@
    "sources": [
     {
      "t": "Cal. Rules of Court, rule 5.92",
-     "u": "https://courts.ca.gov/cms/rules/index.cfm?title=five&linkid=rule5_92"
+     "u": "https://courts.ca.gov/cms/rules/index/five/rule5_92"
     },
     {
      "t": "California Courts Self-Help: Request for Order",
-     "u": "https://selfhelp.courts.ca.gov/request-order"
+     "u": "https://selfhelp.courts.ca.gov/request-orders-fl-300"
     }
    ]
   },
@@ -629,7 +629,7 @@
     },
     {
      "t": "Superior Court of Marin County: Divorce and legal separation",
-     "u": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+     "u": "https://www.marin.courts.ca.gov/divisions/family/divorce-legal-separation"
     }
    ]
   },
@@ -645,7 +645,7 @@
     },
     {
      "t": "Superior Court of Marin County: Divorce and legal separation",
-     "u": "https://www.marin.courts.ca.gov/family/divorce-and-legal-separation"
+     "u": "https://www.marin.courts.ca.gov/divisions/family/divorce-legal-separation"
     }
    ]
   },
@@ -721,7 +721,7 @@
    "sources": [
     {
      "t": "State Bar of California: Rule 1.5 (Fees for Legal Services)",
-     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+     "u": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
     }
    ]
   },
@@ -733,7 +733,7 @@
    "sources": [
     {
      "t": "State Bar of California: Rule 1.5 (advance fees and flat fees)",
-     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
+     "u": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.5-Exec_Summary-Redline.pdf"
     }
    ]
   },
@@ -745,7 +745,7 @@
    "sources": [
     {
      "t": "State Bar of California: Rule 1.16 (Declining or Terminating Representation)",
-     "u": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
+     "u": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rule_1.16-Exec_Summary-Redline.pdf"
     }
    ]
   }

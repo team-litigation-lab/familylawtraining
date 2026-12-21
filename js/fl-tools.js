@@ -595,6 +595,9 @@ function modOf(id){
 function toolOf(id){ const x = modOf(id); return x ? Object.assign({ day: x.day }, x.t) : { day: 1, icon: "🧰", name: SIMS[id].title, what: "", how: "" }; }
 /* the simulators in one tools module, in the module's order (each module is its own set of activities) */
 const simsIn = (m) => ((m && m.items) || []).map((t) => t.sim).filter((id) => SIMS[id]);
+/* the kind of activity, one colour and icon each (as the CM course's Practice Lab identity): 🧰 tool, 💻 app */
+const kindOfMod = (m) => (m && /apps/.test(m.id)) ? "app" : "tool";
+const KIND = { tool: "🧰 TOOL SIMULATOR", app: "💻 APP SIMULATOR" };
 const groupOf = (id) => { const x = modOf(id); return x ? simsIn(x.m) : [id]; };
 const TAKE = {
   clientfile: ["The Client File", "the record of every matter: parties, calendar, documents and trust money."],
@@ -626,7 +629,7 @@ function overview(m){
       return `${i ? `<path class="ktv-arrow" d="M${x - step + 26} 34 H${x - 26}" />` : ""}
       <g class="ktv-node ktv-${st}${next ? " ktv-next" : ""}" onclick="FLTools.open('${f[0]}')"><circle cx="${x}" cy="34" r="22"/><text x="${x}" y="41" class="ktv-ic">${E(toolOf(f[0]).icon)}</text>
       <text x="${x}" y="80" class="ktv-lb">${E(f[1])}</text></g>`; }).join("")}</svg>`;
-  return `<div class="ktv">
+  return `<div class="ktv" data-kind="${kindOfMod(m)}">
     <div class="ktv-sub"><span>CLASSROOM ACTIVITY</span></div>
     <div class="ktv-split">
       <section class="ktv-seq" aria-label="Activity and task sequence"><p class="ktv-k">ACTIVITY &amp; TASK SEQUENCE</p><ol class="ktv-list">${rows}</ol>
@@ -651,24 +654,25 @@ function html(){
     return `<li><button type="button" class="tl-act tl-${st}" onclick="FLTools.open('${id}')"><span class="tl-n">${st === "done" ? "✓" : i + 1}</span><span class="tl-t">${E(SIMS[id].title)}</span>${bb ? `<small>${bb.best}</small>` : ""}</button></li>`; }).join("");
   const tasks = sim.tasks.map((t, i) => { const x = r && r.per[i];
     return `<li class="${x ? (x.got >= t.pts ? "ok" : x.got > 0 ? "part" : "no") : ""}"><span class="ts-tk">${x ? (x.got >= t.pts ? "✓" : x.got > 0 ? "½" : "✗") : i + 1}</span><div><b>${E(t.t)}</b> <small class="ts-pts">${x ? `${Math.round(x.got * 10) / 10}/` : ""}${t.pts} pt${t.pts === 1 ? "" : "s"}</small>${x && x.got < t.pts ? `<p>${E(t.no)}</p>` : ""}</div></li>`; }).join("");
-  return `<div class="tsim tl" data-sim="${cur.id}">
-    <div class="tl-crumb"><button type="button" class="tl-back" onclick="FLTools.close()">← Back to Day ${tool.day}</button>
-      <span class="tl-trail">PRACTICE LAB · DAY ${tool.day} · ACTIVITY ${at + 1} OF ${ORDER.length} · <b>${E(sim.title)}</b></span>
+  const kind = kindOfMod((modOf(cur.id) || {}).m);
+  return `<div class="tsim tl" data-sim="${cur.id}" data-kind="${kind}">
+    <div class="tl-crumb"><span class="tl-trail">PRACTICE LAB · DAY ${tool.day} · ACTIVITY ${at + 1} OF ${ORDER.length} · <b>${E(sim.title)}</b></span>
       <span class="tsim-best">${r ? `This run <b>${r.score}</b>` : ""}${b ? `${r ? " · " : ""}Best <b>${b.best}</b>` : ""}</span></div>
     <div class="tl-split">
       <aside class="tl-side"><p class="tl-k">DAY ${tool.day}'S ACTIVITIES</p><ol class="tl-acts">${acts}</ol></aside>
       <section class="tl-main">
-        <header class="tl-head"><div class="tl-hd"><h3>${E(tool.icon)} ${E(sim.title)} <span class="tl-badge">SKILL ACTIVITY</span></h3><p><b>Your task:</b> ${E(sim.intro)}</p></div>
+        <header class="tl-head"><div class="tl-hd"><h3>${E(tool.icon)} ${E(sim.title)} <span class="tl-badge">${KIND[kind]}</span></h3><p><b>Your task:</b> ${E(sim.intro)}</p></div>
           <button type="button" class="tl-tips${cur.tips ? " on" : ""}" onclick="FLTools.tips()" aria-expanded="${!!cur.tips}">💡 Tips</button></header>
         ${cur.tips ? `<div class="tl-tipbox"><b>${E(sim.take[0])}:</b> ${E(sim.take[1])}${tool.how ? ` <span>When you use it: ${E(tool.how)}</span>` : ""}</div>` : ""}
         <div class="tl-work">
           <div class="tl-todo"><details class="tl-case"${r ? "" : " open"}><summary><span class="tl-case-ic" aria-hidden="true">📁</span><b>Your Case</b>${r ? `<small>show the case facts</small>` : ""}</summary><ul>${sim.brief.map((l) => `<li>${E(l)}</li>`).join("")}</ul></details>
+            ${window.FLWhy ? FLWhy.card("tool-" + cur.id, false) : ""}
             <p class="tl-k">WHAT TO DO · ${total} POINTS</p><ol class="tsim-tasks">${tasks}</ol></div>
           <div class="tsim-app"><div class="tsim-chrome"><i></i><i></i><i></i><span>🔒 ${E(sim.url)}</span><em>SIMULATION</em></div><div class="tsim-screen">${sim.screen()}</div></div>
         </div>
-        <div class="tl-actions"><button type="button" class="tl-btn tl-gold" onclick="FLTools.check()">✓ Check my work</button><button type="button" class="tl-btn" onclick="FLTools.reset()">↺ Start over</button>
+        <div class="tl-actions"><button type="button" class="tl-btn tl-back" onclick="FLTools.close()" title="Back to the activity list and your scores">← Back to Progress</button><button type="button" class="tl-btn tl-gold" onclick="FLTools.check()">✓ Check my work</button><button type="button" class="tl-btn" onclick="FLTools.reset()">↺ Start over</button>
           ${tool.link ? `<a class="tl-btn" href="${E(tool.link)}" target="_blank" rel="noopener">${E(tool.icon)} Open the real site ↗</a>` : ""}
-          ${nextId ? `<button type="button" class="tl-btn tl-next" onclick="FLTools.open('${nextId}')" title="${E(SIMS[nextId].title)}">Next activity →</button>` : `<button type="button" class="tl-btn tl-next" onclick="FLTools.close()">Back to Day ${tool.day} →</button>`}</div>
+          ${nextId ? `<button type="button" class="tl-btn tl-next" onclick="FLTools.open('${nextId}')" title="${E(SIMS[nextId].title)}">Next activity →</button>` : `<button type="button" class="tl-btn tl-next" onclick="FLTools.close()">✓ Finish</button>`}</div>
       </section>
     </div></div>`;
 }

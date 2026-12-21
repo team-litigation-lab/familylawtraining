@@ -367,7 +367,7 @@ window.CS_PRACTICE = {
   function scoreOf(r){ const e = r.got.reduce((a, g) => a + g[0], 0), w = r.got.reduce((a, g) => a + g[1], 0); return w ? Math.round(100 * e / w) : 0; }
 
   /* ---------- the Practice Lab layout (a sim of several activities: the day's Practice Lab) ----------
-     The LSH Practice Lab frame: a breadcrumb bar (← Back to Day N · PRACTICE LAB · DAY N · ACTIVITY x OF y · title),
+     The LSH Practice Lab frame: a breadcrumb bar (PRACTICE LAB · DAY N · ACTIVITY x OF y · title),
      Day N's Activities down the left (each activity's status: Not started, In progress, Done with its score), and the
      lab: its title with the Activity, Step and Score chips, the case file on the left and Your Move on the right. */
   const isLab = (sim) => sim.scenarios.length > 1;
@@ -389,15 +389,15 @@ window.CS_PRACTICE = {
     const at = cur ? cur.si : r.at >= all.length ? n - 1 : 0;
     const acts = sim.scenarios.map((sc, i) => { const a = actState(sim, r, i);
       return `<li class="pl-act pl-${a.st}"><span class="pl-n">${a.st === "done" ? "✓" : i + 1}</span><span class="pl-at"><b>${E(sc.title)}</b><small>${E(a.label)}</small></span></li>`; }).join("");
-    return `<div class="pl">
-      <div class="pl-crumb">${day ? `<button type="button" class="pl-back" onclick="goto('day', ${day})">← Back to Day ${day}</button>` : ""}
-        <span class="pl-trail">PRACTICE LAB${day ? ` · DAY ${day}` : ""} · ACTIVITY ${at + 1} OF ${n} · <b>${E(sim.scenarios[at].title)}</b></span>
+    return `<div class="pl" data-kind="lab">
+      <div class="pl-crumb"><span class="pl-trail">PRACTICE LAB${day ? ` · DAY ${day}` : ""} · ACTIVITY ${at + 1} OF ${n} · <b>${E(sim.scenarios[at].title)}</b></span>
         ${prev ? `<span class="pl-best">Best so far <b>${prev.best}</b></span>` : ""}</div>
       <div class="pl-split">
         <aside class="pl-side" aria-label="${day ? `Day ${day}'s activities` : "Activities"}"><p class="pl-k">${day ? `DAY ${day}'S ACTIVITIES` : "ACTIVITIES"}</p><ol class="pl-acts">${acts}</ol>
-          <p class="pl-every">🧪 ${n} activities · ${all.length} steps · scored out of 100</p></aside>
+          <p class="pl-every">🧪 ${n} activities · ${all.length} steps · scored out of 100</p>
+          ${day ? `<div class="pl-foot"><button type="button" class="pl-back" onclick="goto('day', ${day})" title="Back to your place in Day ${day}">← Back to Progress</button></div>` : ""}</aside>
         <section class="pl-main">
-          <div class="pl-title"><h3>${E(sim.title)}</h3><div class="pl-chips">${cur ? `<span>🎯 Activity ${cur.si + 1} of ${n}</span><span class="mono">Step ${r.at + 1} of ${all.length}</span>` : ""}<span class="mono">${r.at >= all.length ? "Final score" : "Score so far"}: ${scoreOf(r)}</span></div></div>
+          <div class="pl-title"><h3><span class="pl-kind">🧪 PRACTICE LAB</span>${E(sim.title)}</h3><div class="pl-chips">${cur ? `<span>🎯 Activity ${cur.si + 1} of ${n}</span><span class="mono">Step ${r.at + 1} of ${all.length}</span>` : ""}<span class="mono">${r.at >= all.length ? "Final score" : "Score so far"}: ${scoreOf(r)}</span></div></div>
           ${body}
         </section>
       </div></div>`;
@@ -417,7 +417,7 @@ window.CS_PRACTICE = {
       const caseLen = sc.brief.join(" ").length, moveLen = (st.q || "").length + (st.line || "").length + (st.options || []).reduce((a, o) => a + o.a.length + (r.answered ? (o.fb || "").length / 3 : 0), 0) + (st.items || []).join(" ").length * 1.6 + (st.fields || []).length * 160;
       const share = Math.max(0.34, Math.min(0.7, caseLen / (caseLen + moveLen * 1.5)));
       return labFrame(m, sim, r, `<div class="pl-panes" style="--pl-c:${(share * 100).toFixed(1)}%">
-        <div class="pl-case"><p class="pl-case-h">📁 Case file · ${E(sc.title)}</p>${caseHtml(sc)}</div>
+        <div class="pl-case"><p class="pl-case-h">📁 Case file · ${E(sc.title)}</p>${caseHtml(sc)}${window.FLWhy ? FLWhy.card(m.sim + "#" + cur.si, all.findIndex((x) => x.si === cur.si) === r.at) : ""}</div>
         <div class="pl-move px-step"><p class="pl-mk">YOUR MOVE</p>${st.who ? `<div class="px-line"><span class="px-who">${E(st.who)}</span><span class="px-say">${E(st.line)}</span></div>` : ""}
           <p class="px-q">${E(st.q)}</p>${stepHtml(m, r, st)}</div></div>`, cur);
     }

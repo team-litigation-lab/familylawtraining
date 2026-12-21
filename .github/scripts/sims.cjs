@@ -136,10 +136,13 @@ const MODULES = [
     const p = await browser.newPage({ viewport: vp }), errs = [];
     p.on('pageerror', (e) => errs.push(e.message));
     await p.route(/canva\.com|drive\.google\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
-    await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Sim', last: 'Check' + vp.width, b: 'B100926', exp: Date.now() + 300000 })));
+    await p.goto(BASE + '?ticket=' + encodeURIComponent(ticket({ first: 'Sim', last: 'Check' + vp.width + '-' + Date.now(), b: 'B100926', exp: Date.now() + 300000 })));
     await p.waitForSelector('.day-card');
+    // 🧪 Next activity under the Day cards (the CM course's dashboard footer): a new trainee's is the first simulator
+    if (!/Next activity\s*Day 1: The Client File/.test(await p.textContent('.fl-next-btn').catch(() => ''))) fail.push(`${vp.width}×${vp.height} 🧪 Next activity doesn't name Day 1's first simulator`);
+    else { await p.click('.fl-next-btn'); await p.waitForSelector('.tsim[data-sim="clientfile"]'); }
     for (const M of MODULES) {
-    await p.goto(BASE); await p.waitForSelector('.day-card');
+    await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');
     await M.open(p); await p.waitForSelector('.ktv');
     await settle(p); for (const x of await scrolls(p)) fail.push(`${vp.width}×${vp.height} ${M.name} overview: ${x}`);
     if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/ktv-${M.tab.slice(-4).trim()}.png` });
@@ -162,7 +165,7 @@ const MODULES = [
       if (!/This run <b>100<\/b>/.test(best)) fail.push(`${tag}: the right work scored ${best.replace(/<[^>]+>/g, '')}; missed: ${missed.join(' | ')}`);
       await settle(p); for (const x of await scrolls(p)) fail.push(`${tag} (checked): ${x}`);
       if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/sim-${id}-checked.png` });
-      await p.click('.tl-back'); await p.waitForSelector('.ktv');
+      await p.click('.tl-actions .tl-back'); await p.waitForSelector('.ktv');
       if (!(await p.textContent(`.ktv-row[onclick="FLTools.open('${id}')"]`)).includes('100')) fail.push(`${tag}: the card doesn't show the best score`);
     }
     await p.click('.nav button:has-text("Scorecard")'); await p.waitForSelector('.sc-card');
@@ -172,6 +175,11 @@ const MODULES = [
     if (rows.length !== n || rows.some((r) => r !== '100')) fail.push(`${vp.width}×${vp.height} Scorecard ${M.tab}: ${rows.join(',')}`);
     if (SHOTS && vp.width === 1366) await p.screenshot({ path: `${SHOTS}/sim-scorecard-${n}.png` });
     }
+    // with every simulator run, 🧪 Next activity moves on to Day 1's Practice Lab
+    await p.click('.nav button:has-text("Dashboard")'); await p.waitForSelector('.day-card');
+    const nx = await p.textContent('.fl-next-btn').catch(() => '');
+    if (!/Day 1: Practice Lab: The Castellanos File/.test(nx)) fail.push(`${vp.width}×${vp.height} 🧪 Next activity after every simulator: "${nx}"`);
+    else { await p.click('.fl-next-btn'); await p.waitForSelector('.pl'); }
     if (errs.length) fail.push(`${vp.width}×${vp.height} page errors: ${errs.join(' | ')}`);
     await p.close();
   }

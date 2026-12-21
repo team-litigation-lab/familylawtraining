@@ -330,7 +330,7 @@ html:root body:not(#n1):not(#n2):not(#n3) .ts-day{min-height:32px !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .ts-dlb small{font-size:10.5px !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .ts-split{height:150px !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .tsim-tasks li:not(.no):not(.part){padding:3px 7px !important;}
-html:root body:not(#n1):not(#n2):not(#n3) .ts-split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) !important;height:172px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ts-split{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) !important;height:184px !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .ts-results{display:grid !important;grid-template-columns:1fr 1fr !important;align-content:start !important;overflow:hidden !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .ts-res{font-size:12px !important;padding:2px 6px !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;line-height:1.5 !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .tsim-tasks{gap:4px !important;}
@@ -607,3 +607,30 @@ html:root body:not(#n1):not(#n2):not(#n3) .ts-in.ts-s{max-width:110px !important
 html:root body:not(#n1):not(#n2):not(#n3) .ts-time td:nth-child(2),html:root body:not(#n1):not(#n2):not(#n3) .ts-vault td:nth-child(2){font-size:12px !important;line-height:1.3 !important;}
 html:root body:not(#n1):not(#n2):not(#n3) .ts-vault td:first-child,html:root body:not(#n1):not(#n2):not(#n3) .ts-time td:first-child{white-space:nowrap !important;}
 @media (max-width:900px){html:root body:not(#n1):not(#n2):not(#n3) .ts-mail,html:root body:not(#n1):not(#n2):not(#n3) .ts-file,html:root body:not(#n1):not(#n2):not(#n3) .ts-slot{grid-template-columns:1fr !important;}}
+
+/* ===== ← Back to Progress (the CM course's convention): under the activity, not in the top bar ===== */
+html:root body:not(#n1):not(#n2):not(#n3) .pl-foot{padding-top:10px !important;display:flex !important;justify-content:center !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl-foot .pl-back,html:root body:not(#n1):not(#n2):not(#n3) .tl-actions .tl-back{background:#fff !important;color:#0F172A !important;border:1.5px solid #0F172A !important;border-radius:999px !important;font-weight:800 !important;cursor:pointer !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl-foot .pl-back:hover,html:root body:not(#n1):not(#n2):not(#n3) .pl-foot .pl-back:focus-visible,html:root body:not(#n1):not(#n2):not(#n3) .tl-actions .tl-back:hover,html:root body:not(#n1):not(#n2):not(#n3) .tl-actions .tl-back:focus-visible{background:#0F172A !important;color:#fff !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl-foot .pl-back{padding:8px 18px !important;font-size:14px !important;}
+/* 🧪 Next activity: a row under the Day cards (the CM course's dashboard footer) */
+html:root body:not(#n1):not(#n2):not(#n3) .fl-next-foot{display:flex !important;justify-content:center !important;padding:10px 0 4px !important;grid-column:1 / -1 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .fl-next-btn{font-size:15px !important;padding:9px 22px !important;cursor:pointer !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .fl-next-btn span{font-size:14px !important;}
+/* ===== One colour and icon per kind of activity (the CM course's Practice Lab identity) =====
+   🧪 Practice Lab: emerald · 🧰 Tool simulator: amber · 💻 App simulator: sky. Frame, header pill, the current activity. */
+html:root body:not(#n1):not(#n2):not(#n3) .tl[data-kind="app"] .tl-main{border-color:#0EA5E9 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .tl[data-kind="app"] .tl-badge,html:root body:not(#n1):not(#n2):not(#n3) .tl[data-kind="app"] .tl-act.tl-on .tl-n{background:#0EA5E9 !important;color:#0F172A !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .tl[data-kind="app"] .tl-act.tl-on small{color:#7DD3FC !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .ktv[data-kind="app"] .ktv-main{border-top-color:#0EA5E9 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl[data-kind="lab"] .pl-main{border-color:#10B981 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl[data-kind="lab"] .pl-act.pl-on .pl-n{background:#10B981 !important;color:#0F172A !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl[data-kind="lab"] .pl-act.pl-on small{color:#6EE7B7 !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .pl-kind{display:inline-block !important;vertical-align:middle !important;margin:0 10px 3px 0 !important;padding:4px 10px !important;border-radius:999px !important;background:#10B981 !important;color:#0F172A !important;font:800 11px/1 'Plus Jakarta Sans','Inter',sans-serif !important;letter-spacing:.1em !important;}
+/* ===== 🎯 Why this activity (the CM course's rationale card on every practical) ===== */
+html:root body:not(#n1):not(#n2):not(#n3) .fl-why{margin:8px 0 8px !important;border:1px solid #FCD34D !important;border-left:4px solid #F59E0B !important;border-radius:10px !important;background:#FFFBEB !important;padding:6px 12px !important;color:#0F172A !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .fl-why summary{cursor:pointer !important;font:800 13.5px/1.3 'Plus Jakarta Sans','Inter',sans-serif !important;color:#0F172A !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .fl-why dl{margin:4px 0 2px !important;display:grid !important;grid-template-columns:auto minmax(0,1fr) !important;gap:3px 10px !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .fl-why dt{font:800 11px/1.5 'Plus Jakarta Sans','Inter',sans-serif !important;letter-spacing:.06em !important;text-transform:uppercase !important;color:#B45309 !important;white-space:nowrap !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .fl-why dd{margin:0 !important;font:500 13px/1.4 'Inter',sans-serif !important;color:#0F172A !important;}
+html:root body:not(#n1):not(#n2):not(#n3) .tl-todo .fl-why{margin:2px 0 8px !important;}
