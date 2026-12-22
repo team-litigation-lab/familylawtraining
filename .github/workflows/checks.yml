@@ -31,6 +31,8 @@ jobs:
         run: node .github/scripts/why.cjs
       - name: Single sign-on and storage rules (the Portal is the only way a trainee gets in; a trainee touches only their own records)
         run: node .github/scripts/sso.cjs
+      - name: The Worker's dependencies (the Anthropic SDK for the AI Coach, package-lock.json)
+        run: npm ci --ignore-scripts
       - name: The Worker builds (nothing is deployed)
         run: npx --yes wrangler@4 deploy --dry-run --outdir=/tmp/wrangler-out
       - name: Smoke test in a browser, every step fits on one screen, and colour contrast clears WCAG AA
@@ -44,3 +46,4 @@ jobs:
           node .github/scripts/sims.cjs http://localhost:8787/
           node .github/scripts/labs.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
+          node .github/scripts/ai.cjs

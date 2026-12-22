@@ -1,0 +1,8 @@
+{
+  "name": "familylawtraining",
+  "private": true,
+  "description": "The Worker's dependencies (worker.js and worker-claude.js, bundled by Wrangler). The pages load none of them.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.24.0"
+  }
+}

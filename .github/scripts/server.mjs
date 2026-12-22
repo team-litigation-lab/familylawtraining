@@ -28,7 +28,7 @@ const ASSETS = {
     }
 };
 const env = { LSH_KV: KV, ASSETS, SESSION_SECRET: 'ci-only-secret' };
-for (const k of ['MASTER_ADMIN_PASSWORD', 'PORTAL_SSO_SECRET']) if (process.env[k]) env[k] = process.env[k];
+for (const k of ['MASTER_ADMIN_PASSWORD', 'PORTAL_SSO_SECRET', 'ANTHROPIC_API_KEY', 'ANTHROPIC_BASE_URL']) if (process.env[k]) env[k] = process.env[k];
 http.createServer(async (req, res) => {
     const chunks = []; for await (const c of req) chunks.push(c);
     const r = new Request(`http://localhost:${PORT}${req.url}`, { method: req.method, headers: req.headers, body: ['GET', 'HEAD'].includes(req.method) ? undefined : Buffer.concat(chunks) });

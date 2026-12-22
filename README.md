@@ -37,6 +37,7 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Worker:** the Cloudflare Worker is `familylawtraining` (`wrangler.json`). Workers Builds deploys every push to `main`.
 - **Storage:** the shared `LSH_KV` namespace under the `fl:` prefix.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
+- **🤖 AI Coach (Claude):** the secret `ANTHROPIC_API_KEY` turns on the AI Coach in every simulator and Practice Lab (`worker-claude.js`, `js/fl-ai.js`). Optional: `ANTHROPIC_MODEL` (default `claude-opus-5-6`, which needs 30-day data retention on the Anthropic account; under zero data retention set it to `claude-opus-5-5`). The Worker bundles the Anthropic SDK from `package.json`, so the build runs `npm ci` first. `/api/version` shows whether the coach is on. Without the key the button is hidden and nothing else changes.
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks
@@ -44,3 +45,4 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
+    node .github/scripts/ai.cjs        # the AI Coach, against a stand-in for Claude (no key, no cost)

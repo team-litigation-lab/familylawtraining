@@ -468,7 +468,7 @@ window.CS_PRACTICE = {
     const s = scoreOf(r), prev = saved(m.id);
     return `<div class="px-card px-done"><h3>🎯 ${E(sim.title)}: ${s}/100</h3>
       <p>${s >= 80 ? "Well done: you're ready for the live work." : "Go back over the feedback, then practice again: aim for 80 or more."}${prev ? ` Your best: <b>${prev.best}</b> (${prev.runs} run${prev.runs === 1 ? "" : "s"}).` : ""}</p>
-      <button class="btn btn-ghost" type="button" onclick="CSPractice.reset('${m.id}')">↻ Practice again</button></div>`;
+      <div class="px-done-acts"><button class="btn btn-ghost" type="button" onclick="CSPractice.reset('${m.id}')">↻ Practice again</button>${window.FLAI ? FLAI.btn(`CSPractice.coach('${m.id}')`) : ""}</div></div>`;
   }
 
   // Draws the run again; after an answer the feedback and Next are scrolled into view, on a new step the first box is focused.
@@ -480,7 +480,7 @@ window.CS_PRACTICE = {
     else if(f) f.focus({ preventScroll: false });
     else { const st = el.querySelector(".px-step"); if(st && st.scrollIntoView) st.scrollIntoView({ block: "nearest" }); }
   }
-  function record(id, st, earned){ const r = run(id); r.got[r.at] = [earned, worth(st)]; r.answered = true; }
+  function record(id, st, earned){ const r = run(id); r.got[r.at] = [earned, worth(st)]; (r.ins || (r.ins = []))[r.at] = r.input; r.answered = true; }
   function current(id){ const m = window.moduleById(id), sim = simOf(m); return steps(sim)[run(id).at].st; }
   function finish(id){
     const m = window.moduleById(id), r = run(id), s = scoreOf(r), st = window.state;
@@ -511,6 +511,20 @@ window.CS_PRACTICE = {
       if(r.at >= n) finish(id); redraw(id); },
     reset(id){ runs[id] = { at: 0, got: [], answered: false, input: null, started: true }; redraw(id); },
     score: (id) => scoreOf(run(id)),
+    // 🤖 AI Coach (js/fl-ai.js): a finished run, step by step, for Claude to explain (the score stays the course's)
+    coach(id){
+      const m = window.moduleById(id), sim = m && simOf(m), r = run(id); if(!sim || !window.FLAI) return;
+      const all = steps(sim), ins = r.ins || [];
+      const want = (st) => st.t === "choice" ? (st.options.find((o) => o.ok) || {}).a + ". " + ((st.options.find((o) => o.ok) || {}).fb || "")
+        : st.t === "fields" ? st.fields.map((f) => `${f.label}: ${f.answer}`).join(" | ")
+        : st.t === "number" ? `${fmt(st, st.answer)}. ${st.fb || ""}` : st.t === "order" ? st.items.map((t, i) => `${i + 1}. ${t}`).join(" ") : "";
+      const gave = (st, v) => v == null ? "" : st.t === "choice" ? (st.options[v] || {}).a : st.t === "fields" ? st.fields.map((f, i) => `${f.label}: ${v[i]}`).join(" | ")
+        : st.t === "order" ? v.map((j, i) => `${i + 1}. ${st.items[j]}`).join(" ") : String(v);
+      FLAI.open(id, { kind: "lab", title: sim.title, intro: sim.intro, brief: sim.scenarios.map((sc) => `${sc.title}: ${sc.brief.filter((b) => !/^📎/.test(b)).slice(0, 3).join(" ")}`),
+        score: scoreOf(r), tasks: all.map((x, i) => { const g = r.got[i] || [0, worth(x.st)];
+          return { t: `${sim.scenarios[x.si].title}: ${x.st.q}`, pts: g[1], got: g[0], no: g[0] < g[1] ? want(x.st) : "" }; }),
+        work: all.map((x, i) => gave(x.st, ins[i])) });
+    },
     // Where a run is: the step index, how many steps, and the step itself (the checks play every sim with it).
     where(id){ const m = window.moduleById(id), all = steps(simOf(m)), r = run(id); return { at: r.at, n: all.length, started: !!r.started, step: all[r.at] ? all[r.at].st : null }; }
   };

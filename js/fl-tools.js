@@ -670,7 +670,7 @@ function html(){
             <p class="tl-k">WHAT TO DO · ${total} POINTS</p><ol class="tsim-tasks">${tasks}</ol></div>
           <div class="tsim-app"><div class="tsim-chrome"><i></i><i></i><i></i><span>🔒 ${E(sim.url)}</span><em>SIMULATION</em></div><div class="tsim-screen">${sim.screen()}</div></div>
         </div>
-        <div class="tl-actions"><button type="button" class="tl-btn tl-back" onclick="FLTools.close()" title="Back to the activity list and your scores">← Back to Progress</button><button type="button" class="tl-btn tl-gold" onclick="FLTools.check()">✓ Check my work</button><button type="button" class="tl-btn" onclick="FLTools.reset()">↺ Start over</button>
+        <div class="tl-actions"><button type="button" class="tl-btn tl-back" onclick="FLTools.close()" title="Back to the activity list and your scores">← Back to Progress</button><button type="button" class="tl-btn tl-gold" onclick="FLTools.check()">✓ Check my work</button><button type="button" class="tl-btn" onclick="FLTools.reset()">↺ Start over</button>${r && window.FLAI ? FLAI.btn("FLTools.coach()") : ""}
           ${tool.link ? `<a class="tl-btn" href="${E(tool.link)}" target="_blank" rel="noopener">${E(tool.icon)} Open the real site ↗</a>` : ""}
           ${nextId ? `<button type="button" class="tl-btn tl-next" onclick="FLTools.open('${nextId}')" title="${E(SIMS[nextId].title)}">Next activity →</button>` : `<button type="button" class="tl-btn tl-next" onclick="FLTools.close()">✓ Finish</button>`}</div>
       </section>
@@ -738,6 +738,13 @@ window.FLTools = {
   },
   unrcp(i){ cur.ui.rcp = cur.ui.rcp.filter((_, j) => j !== i); redraw(); },
   sdoc(f, on){ const s = new Set(cur.ui.sd); if(on) s.add(f); else s.delete(f); cur.ui.sd = [...s]; },
-  grade: () => cur && grade()
+  grade: () => cur && grade(),
+  // 🤖 AI Coach (js/fl-ai.js): the run as the course scored it, for Claude to explain
+  coach(){
+    if(!cur || !cur.result || !window.FLAI) return;
+    const sim = SIMS[cur.id];
+    FLAI.open("tool-" + cur.id, { kind: "tool", title: sim.title, intro: sim.intro, brief: sim.brief, score: cur.result.score,
+      tasks: sim.tasks.map((t, i) => ({ t: t.t, pts: t.pts, got: cur.result.per[i].got, no: cur.result.per[i].got < t.pts ? t.no : "" })), work: cur.ui });
+  }
 };
 })();

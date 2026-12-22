@@ -17,9 +17,14 @@
  *   PORTAL_SSO_SECRET  — the Portal sign-in secret (the same value as the Portal's). Trainees are signed in
  *                        with the Portal's ticket; until it is set no trainee can be signed in.
  *   SESSION_SECRET     — optional; signs session tokens (defaults to MASTER_ADMIN_PASSWORD).
+ *   ANTHROPIC_API_KEY  — the 🤖 AI Coach (worker-claude.js): Claude explains a simulator or Practice Lab run.
+ *                        Without it the coach button is hidden and everything else works as before.
+ *   ANTHROPIC_MODEL    — optional; the Claude model (defaults to claude-opus-5-6).
  *
  * Without MASTER_ADMIN_PASSWORD the Worker runs in open mode so nothing breaks before it is configured.
  */
+import { claudeOn, claudeModel, coach, check } from "./worker-claude.js";
+
 /* ---------- KV with the "fl:" namespace prefix ---------- */
 const KV_PREFIX = "fl:";
 function kvOf(env) {
@@ -289,7 +294,7 @@ export default {
         const html = await page.text();
         const m = html.match(/APP_BUILD = "([^"]+)"/);
         const deployment = (env.CF_VERSION_METADATA && env.CF_VERSION_METADATA.id) || "unknown";
-        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
+        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\nAI Coach (Claude): ${claudeOn(env) ? "on, " + claudeModel(env) : "off (no ANTHROPIC_API_KEY)"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
       }
       if (!path.startsWith("/api/")) {
         const res = await env.ASSETS.fetch(request);
@@ -401,6 +406,17 @@ export default {
       if (path === "/api/auth/refresh") {
         if (!secure) return json({ token: "" });
         return json({ token: await makeToken(env, tok.role, tok.id, SESSION_IDLE_HOURS) });
+      }
+
+      /* ---------- 🤖 AI Coach (worker-claude.js): Claude explains a practice run the page has already scored ---------- */
+      if (path === "/api/ai/status") return json({ on: claudeOn(env), model: claudeOn(env) ? claudeModel(env) : "" });
+      if (path === "/api/ai/coach") {
+        const r = await coach(env, kv, tok, await request.json().catch(() => ({})));
+        return json(r.body, r.status);
+      }
+      if (path === "/api/ai/check") {
+        if (tok.role !== "a") return json({ error: "Not allowed" }, 403);
+        return json(await check(env));
       }
 
       /* ---------- 🕘 automatic Time In: a trainee's first visit today (see checkIn) ---------- */
