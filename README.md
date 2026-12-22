@@ -46,3 +46,9 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
     node .github/scripts/ai.cjs        # the AI Coach, against a stand-in for Claude (no key, no cost)
+
+Three crawlers go wider (CI runs them as their own job):
+
+    node .github/scripts/crawl-api.cjs                          # the AI Coach's API: auth, input, Claude failures, daily limit, private files (CRAWL_LIVE=0 skips the live site)
+    node .github/scripts/crawl-sims.cjs                         # every control in all 15 simulators, at three laptop sizes and a phone
+    node .github/scripts/crawl-labs.cjs http://localhost:8787/  # every step of Days 1–5, each lab played right and wrong, Next activity, links

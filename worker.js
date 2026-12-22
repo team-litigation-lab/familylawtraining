@@ -294,7 +294,7 @@ export default {
         const html = await page.text();
         const m = html.match(/APP_BUILD = "([^"]+)"/);
         const deployment = (env.CF_VERSION_METADATA && env.CF_VERSION_METADATA.id) || "unknown";
-        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\nAI Coach (Claude): ${claudeOn(env) ? "on, " + claudeModel(env) : "off (no ANTHROPIC_API_KEY)"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
+        return new Response(`Build deployed: ${m ? m[1] : "unknown"}\nDeployment: ${deployment}\nWorker: secure-mode worker.js\nSecure mode: ${secure ? "ON" : "OFF"}\nAdmin password: ${adminPassStatus(env)}\nPortal sign-in secret: ${portalSecret(env) ? "set" : "not set"}\nAI Coach (Claude): ${!claudeOn(env) ? "off (no ANTHROPIC_API_KEY)" : secure ? "on, " + claudeModel(env) : "off (needs secure mode)"}\n`, { headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
       }
       if (!path.startsWith("/api/")) {
         const res = await env.ASSETS.fetch(request);
@@ -409,6 +409,8 @@ export default {
       }
 
       /* ---------- 🤖 AI Coach (worker-claude.js): Claude explains a practice run the page has already scored ---------- */
+      // only in secure mode: in open mode (no MASTER_ADMIN_PASSWORD) every caller counts as an admin, so anyone could spend the key
+      if (path.startsWith("/api/ai/") && !secure) return path === "/api/ai/status" ? json({ on: false, model: "" }) : json({ error: "The AI Coach needs the Worker's secure mode (MASTER_ADMIN_PASSWORD)." }, 403);
       if (path === "/api/ai/status") return json({ on: claudeOn(env), model: claudeOn(env) ? claudeModel(env) : "" });
       if (path === "/api/ai/coach") {
         const r = await coach(env, kv, tok, await request.json().catch(() => ({})));

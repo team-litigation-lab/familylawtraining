@@ -651,19 +651,19 @@ function html(){
   const sim = SIMS[cur.id], r = cur.result, b = bestOf(cur.id), tool = toolOf(cur.id), ORDER = groupOf(cur.id), at = ORDER.indexOf(cur.id);
   const total = sim.tasks.reduce((a, t) => a + t.pts, 0), nextId = ORDER[at + 1];
   const acts = ORDER.map((id, i) => { const st = id === cur.id ? "on" : status(id), bb = bestOf(id);
-    return `<li><button type="button" class="tl-act tl-${st}" onclick="FLTools.open('${id}')"><span class="tl-n">${st === "done" ? "✓" : i + 1}</span><span class="tl-t">${E(SIMS[id].title)}</span>${bb ? `<small>${bb.best}</small>` : ""}</button></li>`; }).join("");
+    return `<li><button type="button" class="tl-act tl-${st === "todo" ? "new" : st}" onclick="FLTools.open('${id}')"><span class="tl-n">${st === "done" ? "✓" : i + 1}</span><span class="tl-t">${E(SIMS[id].title)}</span>${bb ? `<small>${bb.best}</small>` : ""}</button></li>`; }).join("");
   const tasks = sim.tasks.map((t, i) => { const x = r && r.per[i];
     return `<li class="${x ? (x.got >= t.pts ? "ok" : x.got > 0 ? "part" : "no") : ""}"><span class="ts-tk">${x ? (x.got >= t.pts ? "✓" : x.got > 0 ? "½" : "✗") : i + 1}</span><div><b>${E(t.t)}</b> <small class="ts-pts">${x ? `${Math.round(x.got * 10) / 10}/` : ""}${t.pts} pt${t.pts === 1 ? "" : "s"}</small>${x && x.got < t.pts ? `<p>${E(t.no)}</p>` : ""}</div></li>`; }).join("");
   const kind = kindOfMod((modOf(cur.id) || {}).m);
-  return `<div class="tsim tl" data-sim="${cur.id}" data-kind="${kind}">
+  return `<div class="tsim tl" data-sim="${cur.id}" data-kind="${kind}"${r ? " data-res" : ""}>
     <div class="tl-crumb"><span class="tl-trail">PRACTICE LAB · DAY ${tool.day} · ACTIVITY ${at + 1} OF ${ORDER.length} · <b>${E(sim.title)}</b></span>
       <span class="tsim-best">${r ? `This run <b>${r.score}</b>` : ""}${b ? `${r ? " · " : ""}Best <b>${b.best}</b>` : ""}</span></div>
     <div class="tl-split">
       <aside class="tl-side"><p class="tl-k">DAY ${tool.day}'S ACTIVITIES</p><ol class="tl-acts">${acts}</ol></aside>
       <section class="tl-main">
-        <header class="tl-head"><div class="tl-hd"><h3>${E(tool.icon)} ${E(sim.title)} <span class="tl-badge">${KIND[kind]}</span></h3><p><b>Your task:</b> ${E(sim.intro)}</p></div>
-          <button type="button" class="tl-tips${cur.tips ? " on" : ""}" onclick="FLTools.tips()" aria-expanded="${!!cur.tips}">💡 Tips</button></header>
-        ${cur.tips ? `<div class="tl-tipbox"><b>${E(sim.take[0])}:</b> ${E(sim.take[1])}${tool.how ? ` <span>When you use it: ${E(tool.how)}</span>` : ""}</div>` : ""}
+        <header class="tl-head"><div class="tl-hd"><h3>${E(tool.icon)} ${E(sim.title)} <span class="tl-badge">${KIND[kind]}</span></h3>
+            ${cur.tips ? `<div class="tl-tipbox" title="Your task: ${E(sim.intro)}"><b>💡 ${E(sim.take[0])}:</b> ${E(sim.take[1])}${tool.how ? ` <span>When you use it: ${E(tool.how)}</span>` : ""}</div>` : `<p><b>Your task:</b> ${E(sim.intro)}</p>`}</div>
+          <button type="button" class="tl-tips${cur.tips ? " on" : ""}" onclick="FLTools.tips()" aria-expanded="${!!cur.tips}" title="${cur.tips ? "Back to your task" : "Show the tip for this tool"}">${cur.tips ? "📋 Your task" : "💡 Tips"}</button></header>
         <div class="tl-work">
           <div class="tl-todo"><details class="tl-case"${r ? "" : " open"}><summary><span class="tl-case-ic" aria-hidden="true">📁</span><b>Your Case</b>${r ? `<small>show the case facts</small>` : ""}</summary><ul>${sim.brief.map((l) => `<li>${E(l)}</li>`).join("")}</ul></details>
             ${window.FLWhy ? FLWhy.card("tool-" + cur.id, false) : ""}
@@ -747,4 +747,12 @@ window.FLTools = {
       tasks: sim.tasks.map((t, i) => ({ t: t.t, pts: t.pts, got: cur.result.per[i].got, no: cur.result.per[i].got < t.pts ? t.no : "" })), work: cur.ui });
   }
 };
+/* 📁 Your Case and 🎯 Why in the task column: every open or close fits the screen again. After a check the task list holds
+   the feedback, so the two open over it, one at a time (css/lsh-nexus.css), and the column still fits one screen. */
+document.addEventListener("toggle", (e) => {
+  const d = e.target;
+  if(!d || d.tagName !== "DETAILS" || !d.closest(".tl-todo")) return;
+  if(d.open && d.closest(".tl[data-res]")) d.closest(".tl-todo").querySelectorAll("details[open]").forEach((x) => { if(x !== d) x.open = false; });
+  if(typeof window.fitScreen === "function") window.fitScreen();
+}, true);
 })();

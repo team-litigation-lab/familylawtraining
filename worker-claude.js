@@ -33,17 +33,19 @@ function clientFor(Anthropic, env) {
 }
 
 /* ---------- what the page sends, cut to size (a trainee's own run; never trusted as instructions) ---------- */
-const str = (v, n) => String(v == null ? "" : v).slice(0, n);
+// only plain strings, numbers and booleans become text: an object (even one with its own "toString" key) becomes ""
+const str = (v, n) => (typeof v === "string" ? v : typeof v === "number" || typeof v === "boolean" ? String(v) : "").slice(0, n);
+const num = (v) => { const x = typeof v === "number" ? v : typeof v === "string" ? Number(v) : 0; return Number.isFinite(x) ? x : 0; };
 function cleanRun(b) {
   const tasks = (Array.isArray(b.tasks) ? b.tasks : []).slice(0, 40).map((t) => ({
-    task: str(t && t.t, 300), points: Number(t && t.pts) || 0, earned: Number(t && t.got) || 0, expected: str(t && t.no, 600) }));
+    task: str(t && t.t, 300), points: num(t && t.pts), earned: num(t && t.got), expected: str(t && t.no, 600) }));
   let work = "";
   try { work = JSON.stringify(b.work == null ? {} : b.work).slice(0, 8000); } catch (e) { work = ""; }
   return {
     kind: b.kind === "lab" ? "Practice Lab" : "simulator",
     title: str(b.title, 160), task: str(b.intro, 800),
     caseFacts: (Array.isArray(b.brief) ? b.brief : []).slice(0, 30).map((x) => str(x, 400)),
-    score: Math.max(0, Math.min(100, Number(b.score) || 0)), tasks, work
+    score: Math.max(0, Math.min(100, num(b.score))), tasks, work
   };
 }
 
@@ -99,7 +101,8 @@ async function ask(env, params) {
     if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) { console.error(`Claude refused ANTHROPIC_API_KEY (${e.status}):`, e.message); return { status: 502, error: "The AI key on this Worker was refused. A trainer should check ANTHROPIC_API_KEY in Cloudflare." }; }
     if (e instanceof Anthropic.NotFoundError) { console.error("Claude: model not found:", claudeModel(env), e.message); return { status: 502, error: `The AI model ${claudeModel(env)} isn't available to this key.` }; }
     if (e instanceof Anthropic.RateLimitError) { console.warn("Claude rate limit (429):", e.message); return { status: 429, error: "The AI is busy right now. Try again in a minute." }; }
-    if (e instanceof Anthropic.APIConnectionError) { console.warn("Claude unreachable:", e.message); return { status: 504, error: "The AI took too long to answer. Try again." }; }
+    if (e instanceof Anthropic.APIConnectionTimeoutError) { console.warn("Claude timed out:", e.message); return { status: 504, error: "The AI took too long to answer. Try again." }; }
+    if (e instanceof Anthropic.APIConnectionError) { console.warn("Claude unreachable:", e.message); return { status: 502, error: "The AI couldn't be reached. Try again." }; }
     if (e instanceof Anthropic.APIError) { console.warn(`Claude error ${e.status}:`, e.message); return { status: 502, error: e.status === 529 ? "The AI is overloaded right now. Try again shortly." : "The AI had a problem answering. Try again." }; }
     console.error("Claude call failed:", e && e.stack || e);
     return { status: 502, error: "The AI had a problem answering. Try again." };
@@ -107,38 +110,53 @@ async function ask(env, params) {
 }
 const textOf = (msg) => (msg.content || []).filter((b) => b && b.type === "text").map((b) => b.text || "").join("");
 
-/* a trainee's coaching today, counted (admins are not counted) */
+/* a trainee's coaching today (the Eastern day, as Time In): one is reserved just before Claude is asked and given back
+   when no review comes back, so a refused or failed request costs the trainee nothing. Admins are not counted. KV is not atomic, so
+   requests sent at the same moment can pass the limit by a few: it caps spending, it isn't a security boundary. */
+const dayKey = (tok) => `ai-coach:${new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" })}:${tok.id}`;
 async function underLimit(kv, tok) {
   if (!kv || tok.role !== "t") return true;
-  const k = `ai-coach:${new Date().toISOString().slice(0, 10)}:${tok.id}`, n = Number(await kv.get(k)) || 0;
-  if (n >= COACH_PER_DAY) return false;
-  await kv.put(k, String(n + 1), { expirationTtl: 2 * 86400 });
-  return true;
+  return (Number(await kv.get(dayKey(tok))) || 0) < COACH_PER_DAY;
 }
+async function countOne(kv, tok, by) {
+  if (!kv || tok.role !== "t") return;
+  const k = dayKey(tok);
+  await kv.put(k, String(Math.max(0, (Number(await kv.get(k)) || 0) + by)), { expirationTtl: 2 * 86400 });
+}
+// the run as text for Claude: < and > are escaped, so nothing a trainee types can close the <run> wrapper
+const runText = (run) => JSON.stringify(run, null, 1).replace(/</g, "\\u003c").replace(/>/g, "\\u003e");
 
 export async function coach(env, kv, tok, body) {
   if (!claudeOn(env)) return { status: 503, body: { error: "The AI Coach isn't set up on this Worker (no ANTHROPIC_API_KEY)." } };
   if (!(await underLimit(kv, tok))) return { status: 429, body: { error: `You've reached today's ${COACH_PER_DAY} AI Coach reviews. They reset tomorrow.` } };
   const run = cleanRun(body || {});
   if (!run.tasks.length) return { status: 400, body: { error: "Check your work first, then ask the AI Coach." } };
+  await countOne(kv, tok, 1);
+  const out = await review(env, run);
+  if (out.status !== 200) await countOne(kv, tok, -1);
+  return out;
+}
+
+async function review(env, run) {
   const r = await ask(env, {
     max_tokens: 16000,
     output_config: { effort: "low", format: { type: "json_schema", schema: SCHEMA } },
     system: SYSTEM,
-    messages: [{ role: "user", content: `Coach this practice run.\n\n<run>\n${JSON.stringify(run, null, 1)}\n</run>` }]
+    messages: [{ role: "user", content: `Coach this practice run.\n\n<run>\n${runText(run)}\n</run>` }]
   });
   if (r.error) return { status: r.status, body: { error: r.error } };
   const msg = r.msg;
   if (msg.stop_reason === "refusal") return { status: 502, body: { error: "The AI declined to review this run." } };
   if (msg.stop_reason !== "end_turn") { console.warn("AI Coach: no usable reply:", msg.stop_reason); return { status: 502, body: { error: "The AI's reply was cut off. Try again." } }; }
-  let c;
-  try { c = JSON.parse(textOf(msg)); } catch (e) { return { status: 502, body: { error: "The AI's reply couldn't be read. Try again." } }; }
+  let c = null;
+  try { c = JSON.parse(textOf(msg)); } catch (e) { c = null; }
+  if (!c || typeof c !== "object" || Array.isArray(c) || typeof c.summary !== "string" || !c.summary.trim()) return { status: 502, body: { error: "The AI's reply couldn't be read. Try again." } };
   const list = (a, n) => (Array.isArray(a) ? a : []).slice(0, n);
   return { status: 200, body: { model: msg.model, coach: {
     summary: str(c.summary, 800),
-    did_well: list(c.did_well, 4).map((x) => str(x, 400)),
-    fix: list(c.fix, 6).map((f) => ({ item: str(f && f.item, 200), why: str(f && f.why, 500), how: str(f && f.how, 500) })),
-    next_time: list(c.next_time, 3).map((x) => str(x, 300))
+    did_well: list(c.did_well, 4).map((x) => str(x, 400)).filter(Boolean),
+    fix: list(c.fix, 6).map((f) => ({ item: str(f && f.item, 200), why: str(f && f.why, 500), how: str(f && f.how, 500) })).filter((f) => f.item && (f.why || f.how)),
+    next_time: list(c.next_time, 3).map((x) => str(x, 300)).filter(Boolean)
   } } };
 }
 

@@ -188,7 +188,7 @@ function cardHtml(rec, prog, who){
       <div class="sc-tile"><span>Result</span>${pill(s.result)}</div>
     </div>
     ${tabs}
-    <div class="sc-sw"><table class="sc-st-t"><thead><tr><th>Activity</th><th>Score</th><th>🧾 Why this score</th><th>⭐ What you did great</th><th>❌ What was wrong</th><th>💡 What could have been done better</th></tr></thead>
+    <div class="sc-sw${onTools ? " sc-tools" : ""}"><table class="sc-st-t"><thead><tr><th>Activity</th><th>Score</th><th>🧾 Why this score</th><th>⭐ What you did great</th><th>❌ What was wrong</th><th>💡 What could have been done better</th></tr></thead>
       ${onTools ? `<tbody><tr class="sc-day"><th colspan="6" scope="rowgroup"><span class="sc-day-h"><b>${E(tm.tab || "🧰 Tools")}</b> <span class="sc-day-t">${E(tm.title)} · Simulators</span></span>
         <span class="sc-day-s">Average ${num(toolAvg(tools, prog))}</span><span class="sc-remark">Practice on each one, from Day ${tm.day} · ${E(tm.title)}. Not part of a day's score.</span></th></tr>
         ${tools.map((t) => rowHtml(practiceRow({ day: tm.day }, { id: "tool-" + t.id, title: t.title + " simulator" }, prog))).join("")}</tbody>` : ""}
