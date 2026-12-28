@@ -68,7 +68,9 @@ async function openPage(browser, vp, base, who) {
   p.on('console', (m) => { if (m.type() === 'error') p.cons.push(m.text()); });
   const o = new URL(base).origin;
   p.on('response', (r) => { const u = r.url(); if (u.startsWith(o) && r.status() >= 400) p.reqs.push(`${r.status()} ${r.request().method()} ${u.slice(o.length)}`); });
-  p.on('requestfailed', (r) => { const u = r.url(); if (u.startsWith(o)) p.reqs.push(`failed (${(r.failure() || {}).errorText}) ${u.slice(o.length)}`); });
+  // net::ERR_ABORTED is a load the page itself cancelled (a re-render replaced the element, or a reload
+  // cut it off), not a broken request: a picture that really fails is caught after load by checkStep.
+  p.on('requestfailed', (r) => { const u = r.url(), why = (r.failure() || {}).errorText || ''; if (u.startsWith(o) && !/ERR_ABORTED/.test(why)) p.reqs.push(`failed (${(r.failure() || {}).errorText}) ${u.slice(o.length)}`); });
   await p.route(/canva\.com|drive\.google\.com|docs\.google\.com|youtube\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
   await p.goto(base + '?ticket=' + encodeURIComponent(ticket({ first: 'Crawl', last: who + '-' + Date.now(), b: 'B100926', exp: Date.now() + 600000 })));
   await p.waitForSelector('.day-card');
