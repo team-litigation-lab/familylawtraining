@@ -41,7 +41,7 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser tests: smoke, fit, the simulators (`sims.cjs`), the Practice Labs (`labs.cjs`), a failed read never saving over a record (`load-fail.cjs`) and contrast. To run them locally:
+`.github/workflows/checks.yml` runs the site check, the Why this activity cards (`why.cjs`), the SSO rules, a Worker dry-run build and the browser tests: smoke, fit, the simulators (`sims.cjs`), the Practice Labs (`labs.cjs`), a failed read never saving over a record (`load-fail.cjs`), contrast and the AI Coach (`ai.cjs`). To run them locally:
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
