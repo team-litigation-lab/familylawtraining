@@ -39,6 +39,7 @@ jobs:
         run: |
           npm install --no-save playwright@1
           npx playwright install --with-deps chromium
+          sudo apt-get install -y --no-install-recommends fonts-inter   # the tests block Google Fonts; without Inter, pages fall back to the wider DejaVu Sans
           MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
           for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
           node .github/scripts/smoke.cjs http://localhost:8787/
@@ -46,6 +47,7 @@ jobs:
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/sims.cjs http://localhost:8787/
           node .github/scripts/labs.cjs http://localhost:8787/
+          node .github/scripts/load-fail.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
           node .github/scripts/ai.cjs
 
@@ -58,11 +60,12 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - name: Dependencies (the Worker's Anthropic SDK, and Playwright with Chromium)
+      - name: Dependencies (the Worker's Anthropic SDK, Playwright with Chromium, and the Inter font)
         run: |
           npm ci --ignore-scripts
           npm install --no-save playwright@1
           npx playwright install --with-deps chromium
+          sudo apt-get install -y --no-install-recommends fonts-inter   # the tests block Google Fonts; without Inter, pages fall back to the wider DejaVu Sans
       - name: The AI Coach's API (auth, input, every Claude failure, the daily limit, private files), against a stand-in for Claude
         run: CRAWL_LIVE=0 node .github/scripts/crawl-api.cjs
       - name: Every control in all 15 simulators, at three laptop sizes and a phone

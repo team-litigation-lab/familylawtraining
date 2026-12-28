@@ -34,14 +34,14 @@ Use `--no-images` to skip re-encoding the slide images and the PDF handouts when
 - **Re-render:** `python3 tools/revise_slides.py [N:K ...]`. This needs Node with Playwright, plus Pillow. Then run `tools/build_platform.py`.
 
 ## Hosting
-- **Worker:** the Cloudflare Worker is `familylawtraining` (`wrangler.json`). Workers Builds deploys every push to `main`.
+- **Worker:** the Cloudflare Worker is `familylawtraining` (`wrangler.json`). The live site serves the default branch, `claude/lucid-clarke-j4ymh2` (the repo has no `main` branch), so the Checks workflow runs on pull requests (its `push: main` trigger never fires).
 - **Storage:** the shared `LSH_KV` namespace under the `fl:` prefix.
 - **Secrets on the Worker:** `MASTER_ADMIN_PASSWORD`, and `PORTAL_SSO_SECRET` (the same value the Training Portal signs its tickets with).
 - **🤖 AI Coach (Claude):** the secret `ANTHROPIC_API_KEY` turns on the AI Coach in every simulator and Practice Lab (`worker-claude.js`, `js/fl-ai.js`). Optional: `ANTHROPIC_MODEL` (default `claude-opus-5-6`, which needs 30-day data retention on the Anthropic account; under zero data retention set it to `claude-opus-5-5`). The Worker bundles the Anthropic SDK from `package.json`, so the build runs `npm ci` first. `/api/version` shows whether the coach is on. Without the key the button is hidden and nothing else changes.
 - **The Portal side:** the Training Portal needs this course in its LSH Academy Index, pointing at the Worker's address.
 
 ## Checks
-`.github/workflows/checks.yml` runs the site check, the SSO rules, a Worker dry-run build and the browser smoke, fit and contrast tests. To run them locally:
+`.github/workflows/checks.yml` runs the site check, the Why this activity cards (`why.cjs`), the SSO rules, a Worker dry-run build and the browser tests: smoke, fit, the simulators (`sims.cjs`), the Practice Labs (`labs.cjs`), a failed read never saving over a record (`load-fail.cjs`), contrast and the AI Coach (`ai.cjs`). To run them locally:
 
     MASTER_ADMIN_PASSWORD=ci-admin PORTAL_SSO_SECRET=ci-portal node .github/scripts/server.mjs 8787 &
     node .github/scripts/smoke.cjs http://localhost:8787/
