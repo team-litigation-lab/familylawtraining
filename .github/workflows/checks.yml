@@ -45,6 +45,7 @@ jobs:
           node .github/scripts/fit.cjs http://localhost:8787/
           node .github/scripts/sims.cjs http://localhost:8787/
           node .github/scripts/labs.cjs http://localhost:8787/
+          node .github/scripts/load-fail.cjs http://localhost:8787/
           node .github/scripts/contrast.cjs http://localhost:8787/
           node .github/scripts/ai.cjs
 
