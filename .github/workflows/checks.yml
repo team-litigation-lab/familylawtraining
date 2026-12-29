@@ -1,11 +1,10 @@
-# Runs on every pull request and every push to main. A failure shows as a red
+# Runs on every push (any branch), every pull request, and by hand. A failure shows as a red
 # "Checks" status on the PR/commit with a readable log. Nothing here deploys.
 name: Checks
 
 on:
   pull_request:
   push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
