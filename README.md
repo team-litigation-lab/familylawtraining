@@ -52,3 +52,7 @@ Three crawlers go wider (CI runs them as their own job):
     node .github/scripts/crawl-api.cjs                          # the AI Coach's API: auth, input, Claude failures, daily limit, private files (CRAWL_LIVE=0 skips the live site)
     node .github/scripts/crawl-sims.cjs                         # every control in all 15 simulators, at three laptop sizes and a phone
     node .github/scripts/crawl-labs.cjs http://localhost:8787/  # every step of Days 1–5, each lab played right and wrong, Next activity, links
+
+## 🧑‍💼 Staff edition (self-paced)
+
+LSH staff take this same course from its Staff card on the LSH Training Portal: same site, nothing a trainer runs. The Portal's ticket names the topic `STAFF FAMILY LAW`; `worker.js` (`editionEnv`) then keeps their records under `flstaff:`, apart from the trainees', and `js/lsh-staff.js` opens every video, hides rankings, Batch Sheet, Presenter view and trainer feedback, and says staff / admin instead of trainee / trainer. Nothing changes for trainees and trainers. Checked by `.github/scripts/staff-records.mjs` and `staff-walk.cjs`.
