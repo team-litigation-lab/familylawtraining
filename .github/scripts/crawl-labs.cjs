@@ -27,6 +27,10 @@ const T0 = Date.now(), el = () => `${Math.round((Date.now() - T0) / 1000)}s`;
 const b64u = (b) => Buffer.from(b).toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const ticket = (t) => { const p = b64u(JSON.stringify(t)); return `${p}.${b64u(crypto.createHmac('sha256', 'portal-sso:ci-portal').update(p).digest())}`; };
 const settle = (p) => p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+// before the crawler reloads a page, the page's own requests finish: the reload would cancel them (net::ERR_ABORTED) and they'd read
+// as failures. With the routes below on, Playwright 1.66 fetches the logo again on each redraw while the image shows at once from
+// memory, so checkStep's wait for images doesn't cover that fetch.
+const quiet = async (p) => { const t = Date.now(); while (p.busy.size && Date.now() - t < 5000) await p.waitForTimeout(50); };
 const scrolls = (p) => p.evaluate(() => {
   const out = [];
   if (document.documentElement.scrollHeight > innerHeight + 2) out.push(`the page scrolls ${document.documentElement.scrollHeight - innerHeight}px`);
@@ -68,7 +72,10 @@ async function openPage(browser, vp, base, who) {
   p.on('console', (m) => { if (m.type() === 'error') p.cons.push(m.text()); });
   const o = new URL(base).origin;
   p.on('response', (r) => { const u = r.url(); if (u.startsWith(o) && r.status() >= 400) p.reqs.push(`${r.status()} ${r.request().method()} ${u.slice(o.length)}`); });
-  p.on('requestfailed', (r) => { const u = r.url(); if (u.startsWith(o)) p.reqs.push(`failed (${(r.failure() || {}).errorText}) ${u.slice(o.length)}`); });
+  p.busy = new Set();   // same-origin requests still loading (see quiet)
+  p.on('request', (r) => { if (r.url().startsWith(o)) p.busy.add(r); });
+  p.on('requestfinished', (r) => p.busy.delete(r));
+  p.on('requestfailed', (r) => { p.busy.delete(r); const u = r.url(); if (u.startsWith(o)) p.reqs.push(`failed (${(r.failure() || {}).errorText}) ${u.slice(o.length)}`); });
   await p.route(/canva\.com|drive\.google\.com|docs\.google\.com|youtube\.com|fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'stub' }));
   await p.goto(base + '?ticket=' + encodeURIComponent(ticket({ first: 'Crawl', last: who + '-' + Date.now(), b: 'B100926', exp: Date.now() + 600000 })));
   await p.waitForSelector('.day-card');
@@ -293,7 +300,7 @@ async function labsAndNext(browser, vp, C, A) {
     await checkStep(p, `${tag} Scorecard Day ${d.day}`, vp);
   }
   // the saved scores survive a reload (they come back from the server)
-  await p.reload(); await p.waitForSelector('.day-card', { timeout: 10000 }).catch(() => {});
+  await quiet(p); await p.reload(); await p.waitForSelector('.day-card', { timeout: 10000 }).catch(() => {});
   const after = await p.evaluate((ids) => ids.map((id) => ((window.state.progress || {}).practice || {})[id] || null), C.map((d) => d.lab)).catch(() => []);
   C.forEach((d, i) => { const s = after[i]; if (!s || s.best !== 100 || s.runs !== 2) fail.push(`${tag} after a reload: Day ${d.day}'s lab saved as ${JSON.stringify(s)}`); });
   if (await p.locator('.fl-next-btn').count()) await bad(p, `${tag} after a reload`, '🧪 Next activity is shown with every activity run');
