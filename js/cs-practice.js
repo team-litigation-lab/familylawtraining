@@ -388,7 +388,7 @@ window.CS_PRACTICE = {
     const n = sim.scenarios.length, all = steps(sim), day = dayOf(m), prev = saved(m.id);
     const at = cur ? cur.si : r.at >= all.length ? n - 1 : 0;
     const acts = sim.scenarios.map((sc, i) => { const a = actState(sim, r, i);
-      return `<li class="pl-act pl-${a.st}"><span class="pl-n">${a.st === "done" ? "✓" : i + 1}</span><span class="pl-at"><b>${E(sc.title)}</b><small>${E(a.label)}</small></span></li>`; }).join("");
+      return `<li class="pl-act pl-${a.st}"><span class="pl-n">${a.st === "done" ? "✓" : i + 1}</span><span class="pl-at"><b>${E(sc.title)}</b><small>${E(prev && a.st === "todo" ? "Not started this time" : a.label)}</small></span></li>`; }).join("");
     return `<div class="pl" data-kind="lab">
       <div class="pl-crumb"><span class="pl-trail">PRACTICE LAB${day ? ` · DAY ${day}` : ""} · ACTIVITY ${at + 1} OF ${n} · <b>${E(sim.scenarios[at].title)}</b></span>
         ${prev ? `<span class="pl-best">Best so far <b>${prev.best}</b></span>` : ""}</div>
